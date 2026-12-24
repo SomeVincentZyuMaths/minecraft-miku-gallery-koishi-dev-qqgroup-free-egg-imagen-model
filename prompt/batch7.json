@@ -1,0 +1,42 @@
+{
+  "batch": 7,
+  "title": "Wild Biomes & Encounters",
+  "prompts": [
+    {
+      "name": "tp_creeper_standoff",
+      "prompt": "Third-person dramatic-comic wide shot, blocky Minecraft Hatsune Miku frozen mid-step facing a hissing Charged Creeper on a mossy forest path, her shield raised and her teal twin-tails blown back, the Creeper glowing white and green with lightning-static sparks, a diamond sword in her other hand, dark stormy sky with a lightning bolt behind, grass particles and fuse smoke, high tension with a hint of humor, Minecraft screenshot with HUD"
+    },
+    {
+      "name": "tp_campfire_stars",
+      "prompt": "Third-person night shot, blocky Minecraft Hatsune Miku sitting by a crackling campfire at a forest campsite, roasting a bread on a stick, a small wool tent and lanterns behind, a cat curled up beside her, fireflies drifting, towering spruce silhouettes, a brilliant Milky Way and shooting stars across the night sky, warm firelight on her teal twin-tails versus cool blue starlight, peaceful cozy Minecraft shader screenshot"
+    },
+    {
+      "name": "tp_windswept_horse",
+      "prompt": "Third-person side tracking shot, blocky Minecraft Hatsune Miku riding a white horse with a teal saddle across a Windswept Hills ridge, her twin-tails streaming in the wind, goats climbing the rocky slope, emerald grass and wildflowers, a village and layered mountains far below, golden hour clouds, sense of freedom and motion, cinematic Minecraft shader screenshot"
+    },
+    {
+      "name": "tp_blaze_fortress",
+      "prompt": "Third-person action shot, blocky Minecraft Hatsune Miku with an enchanted bow on a Nether fortress bridge, a dozen blazing Blazes swirling fire and launching fireballs around her, blaze rods and golden armor drop, lava sea glowing far below, nether brick arches and chains above, intense orange and teal contrast, embers flying, dramatic combat composition, Minecraft screenshot with HUD"
+    },
+    {
+      "name": "fpv_brewing_stand",
+      "prompt": "First-person Minecraft screenshot in a cozy alchemist's basement, blocky hand in the foreground holding a splash potion bottle of healing, a brewing stand bubbling with blaze powder and nether wart, shelves of potions, cauldron, glowstone dust and redstone on the table, blocky Hatsune Miku with teal twin-tails in a small apron handing over another potion and smiling, warm lantern light with purple potion glow, HUD hotbar visible"
+    },
+    {
+      "name": "fpv_spyglass_stars",
+      "prompt": "First-person Minecraft screenshot on a quiet hilltop at night, blocky hands in the foreground holding a brass spyglass pointed at a starry sky, a shooting star and the Milky Way, blocky Hatsune Miku with teal twin-tails sitting beside the viewer on the grass pointing up at the sky excitedly, a lantern and a small telescope tripod nearby, fireflies, cool blue night with warm lantern accents, HUD hotbar visible"
+    },
+    {
+      "name": "tp_glow_squid_lake",
+      "prompt": "Third-person shot from behind, blocky Minecraft Hatsune Miku sitting in a wooden boat drifting across an underground lake in a huge dripstone cave, holding a lantern, dozens of glowing glow squids pulsing cyan beneath the dark water, stalactites hanging above, dripstone columns, waterfall and glowing lichen on cave walls, bioluminescent teal reflections, her twin-tails lit from below, mysterious serene atmosphere, Minecraft shaders"
+    },
+    {
+      "name": "tp_turtle_hatching",
+      "prompt": "Third-person close shot on a sandy beach at night, blocky Minecraft Hatsune Miku kneeling beside a nest of sea turtle eggs as tiny baby sea turtles hatch and crawl toward the moonlit ocean, torches and a lantern lighting the scene, adult sea turtles waiting near the waves, stars and gentle surf, Miku's teal twin-tails and an endearing protective smile, warm and wholesome, Minecraft shaders"
+    },
+    {
+      "name": "tp_shipwreck_map",
+      "prompt": "Third-person shot from the side at golden sunset, blocky Minecraft Hatsune Miku standing on a warm sandy beach beside a beached shipwreck with broken masts and torn sails, holding a treasure map and a spyglass, an open chest with gold and a heart of the sea at her feet, sugar cane and seagrass, dolphins jumping in the glowing ocean waves, footprints in the sand, adventurous warm mood, Minecraft shaders"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "batch": 8,
+  "title": "Special Moments & Fun",
+  "prompts": [
+    {
+      "name": "tp_baby_mobs_playground",
+      "prompt": "Third-person close shot in a sunny flower meadow, blocky Minecraft Hatsune Miku sitting on the grass laughing while surrounded by adorable baby Minecraft mobs, a baby pig, baby cow, baby sheep, baby chick, baby rabbit, wolf pup and a kitten, clear morning air with petals floating, warm sunbeams and soft bokeh, her teal twin-tails spread around her, extremely wholesome and cute, Minecraft shaders"
+    },
+    {
+      "name": "fpv_ice_fishing",
+      "prompt": "First-person Minecraft screenshot on a frozen ocean at crisp winter dawn, blocky hands in the foreground holding a fishing rod over a freshly cut ice hole, a fish on the line, blocky Hatsune Miku with teal twin-tails and a cozy teal scarf sitting on an ice block beside the viewer holding a bucket of salmon, a small igloo glowing warm and polar bears on distant icebergs, pink and gold sunrise on the ice, HUD hotbar visible"
+    },
+    {
+      "name": "tp_powder_snow_mishap",
+      "prompt": "Third-person comedic wide shot, blocky Minecraft Hatsune Miku stuck waist-deep in a powder snow drift on a snowy mountain slope, only her surprised face, waving arms and long teal twin-tails sticking out of the soft white snow, snow particles puffing, a smug goat standing on a rock ledge watching her, spruce trees and jagged snowy peaks around, bright winter sunlight, light-hearted funny moment, Minecraft shaders"
+    },
+    {
+      "name": "tp_beacon_pyramid",
+      "prompt": "Third-person grand wide shot at night, blocky Minecraft Hatsune Miku standing proudly on top of a massive pyramid built of iron, gold, emerald and diamond blocks, a fully powered beacon beside her shooting a towering glowing beam into the starry sky, the beam reflecting on her teal twin-tails, an ocean and illuminated base below, fireworks blooming in the distance, cool blue night and warm golden beacon glow, epic sense of achievement, Minecraft shaders"
+    },
+    {
+      "name": "tp_abandoned_mineshaft",
+      "prompt": "Third-person action shot in an abandoned mineshaft, blocky Minecraft Hatsune Miku slashing through cobwebs with an iron sword while cave spiders hiss and crawl from the dark, oak plank support beams, rails leading into darkness, a minecart chest with loot, torches flickering, silverfish and dust particles, claustrophobic tunnel with a shaft of light from above, her teal twin-tails bright in the dim warm light, Minecraft screenshot with HUD"
+    },
+    {
+      "name": "tp_warped_forest_ender",
+      "prompt": "Third-person shot, blocky Minecraft Hatsune Miku walking through a Warped Forest in the Nether with a carved pumpkin on her head, offering a grass block to curious Endermen who teleport around her among huge warped fungi, cyan glowing trees and warped vines, teal particles and purple enderman eyes, fog and blue-green luminescence, her twin-tails matching the cyan forest, playful mysterious mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_savanna_sunset",
+      "prompt": "Third-person scenic wide shot, blocky Minecraft Hatsune Miku sitting relaxed on the crooked branch of a tall acacia tree in a Savanna biome at sunset, legs dangling, watching a huge orange sun sink over golden grass and scattered acacia silhouettes, distant plains with sheep and a wandering trader with llamas below, warm dusty air and dramatic clouds, peaceful contemplative mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_dripstone_cavern",
+      "prompt": "Third-person adventurous shot, blocky Minecraft Hatsune Miku carefully balancing across a narrow natural bridge over a vast Dripstone Cave, pointed dripstone stalactites and stalagmites, a massive sinkhole with a waterfall dropping into glowing mist below, a goat on a nearby ledge, warm copper lights and cool blue cave shadows, her teal twin-tails hanging as she looks down, sense of dizzying scale, Minecraft shaders"
+    },
+    {
+      "name": "tp_birch_forest_picnic",
+      "prompt": "Third-person warm slice-of-life shot, blocky Minecraft Hatsune Miku having a picnic in a sunlit Birch Forest, sitting on a red-and-white checkered wool blanket with a cake, cookies and a jukebox playing music, white birch trunks with black marks and yellow-green leaves, rabbits and a fox peeking from the ferns, dappled sunbeams and drifting petals, Miku in a relaxed happy pose with her teal twin-tails, gentle storybook mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_dark_forest_mushrooms",
+      "prompt": "Third-person moody shot, blocky Minecraft Hatsune Miku exploring a Dark Forest with towering dark oak trees forming a dense canopy, giant red and brown mushrooms glowing faintly, ferns and podzol ground, shafts of golden light piercing the gloom, a parrot and a startled creeper silhouette in the background, her teal twin-tails standing out against the deep greens and browns, mysterious but beautiful atmosphere, Minecraft shaders"
+    }
+  ]
+}

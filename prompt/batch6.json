@@ -1,0 +1,38 @@
+{
+  "batch": 6,
+  "title": "Structures & Hidden Places",
+  "prompts": [
+    {
+      "name": "tp_stronghold_portal",
+      "prompt": "Third-person shot from behind at a low angle, blocky Minecraft Hatsune Miku standing in a Stronghold end portal room, holding an eye of ender toward a portal frame where several eyes are already placed, the green end portal glowing and swirling ahead, stone bricks, iron bars, silverfish crawling from a cracked block, torches and mossy cobblestone, her teal twin-tails lit by emerald light, mysterious atmosphere, cinematic Minecraft shaders"
+    },
+    {
+      "name": "fpv_desert_temple_trap",
+      "prompt": "First-person Minecraft screenshot inside a desert temple treasure room, blocky hand in the foreground holding an iron sword, tripwire hooked to dispensers shooting arrows across the sandstone corridor, TNT trap in the center, treasure chests with gold ingots and emeralds, blocky Hatsune Miku with teal twin-tails dodging and reaching for the chest with a determined smile, dusty sunbeams from a hole above, warm sandstone colors, HUD hotbar and hearts visible"
+    },
+    {
+      "name": "tp_bastion_barter",
+      "prompt": "Third-person medium shot, blocky Minecraft Hatsune Miku bartering with piglins in a Bastion Remnant, offering gold ingots, piglins in golden armor examining golden carrots and ender pearls, a hoglin in a pen, gilded blackstone and polished blackstone walls, lava flows and hanging chains, Nether orange-red lighting, Miku's teal twin-tails glowing against the firelight, dynamic lively composition, Minecraft screenshot"
+    },
+    {
+      "name": "tp_jungle_temple",
+      "prompt": "Third-person wide shot, blocky Minecraft Hatsune Miku exploring an overgrown jungle temple, irregular mossy cobblestone pyramid, vines hanging everywhere, tripwire and a dispenser trap, a chest with gold and cocoa beans, an ocelot and colorful parrots nearby, dense jungle trees and bamboo behind, sunbeams cutting through the canopy, humid green atmosphere, cinematic Minecraft shaders"
+    },
+    {
+      "name": "tp_ocean_monument",
+      "prompt": "Third-person underwater wide shot, blocky Minecraft Hatsune Miku swimming toward a huge Ocean Monument made of prismarine, sea lanterns and prismarine bricks, guardians with spiky orange thorns firing beams at her, dolphins swimming alongside her, kelp and bubble columns, the water glowing teal and aquamarine, beam particles, adventurous underwater Minecraft screenshot with shaders"
+    },
+    {
+      "name": "tp_amethyst_geode",
+      "prompt": "Third-person interior shot, blocky Minecraft Hatsune Miku standing inside an open amethyst geode, huge purple amethyst crystal clusters and budding amethyst blocks sparkling all around, white calcite and smooth basalt shell, she holds a glowing amethyst shard and looks around in wonder, magical purple light reflecting on her teal twin-tails and outfit, floating sparkle particles, Minecraft shader lighting"
+    },
+    {
+      "name": "tp_end_city",
+      "prompt": "Third-person wide shot, blocky Minecraft Hatsune Miku exploring an End City in the End dimension, tall purpur towers and end stone brick bridges, shulkers opening their shells and shooting homing projectiles, glowing end rods and magenta-purple void sky, she holds shulker shells with her teal twin-tails flowing, otherworldly elegant architecture, dramatic violet lighting, Minecraft shaders"
+    },
+    {
+      "name": "tp_mangrove_frogs",
+      "prompt": "Third-person warm dusk shot, blocky Minecraft Hatsune Miku hopping across mangrove roots and mud blocks in a Mangrove Swamp, frogs of different colors sitting on lily pads and mud, tadpoles in the shallow water, hanging mangrove roots, fireflies glowing, a warm pink and orange sunset reflecting on the water, lush greenery, cozy magical atmosphere, Minecraft shaders"
+    }
+  ]
+}
