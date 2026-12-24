@@ -1,0 +1,34 @@
+{
+  "batch": 10,
+  "title": "Hearth & Harvest",
+  "prompts": [
+    {
+      "name": "tp_farm_sunrise_harvest",
+      "prompt": "Third-person warm sunrise shot, blocky Minecraft Hatsune Miku harvesting ripe wheat in a golden field, holding a bundle of wheat, a woven basket and bread nearby, hay bales stacked beside a scarecrow made from an armor stand with a carved pumpkin head, chickens pecking and a friendly iron golem watching over, village houses and chimney smoke in the background, low golden sun rays and drifting pollen, idyllic farm life, Minecraft shaders"
+    },
+    {
+      "name": "sp_bakery_kitchen",
+      "prompt": "Second-person point-of-view shot through the eyes of a customer at a bakery counter: blocky Minecraft Hatsune Miku leans across a rustic wooden counter toward the viewer, offering a freshly baked pumpkin pie with both hands and a proud warm smile, warm oven glow on her face, a bakery kitchen with a stone furnace and smoker behind her, cake and cookies on wooden trays, barrels of flour and sugar, hanging lanterns and flower boxes by a sunny window, her teal twin-tails tied back with a little apron over her outfit, cozy morning light, Minecraft shaders"
+    },
+    {
+      "name": "tp_trading_hall",
+      "prompt": "Third-person interior shot, blocky Minecraft Hatsune Miku trading emeralds with a librarian villager in a cozy trading hall, rows of bookshelves and lecterns, villagers in robes, emeralds and an enchanted book held up between them, cats lounging on carpets, lanterns and windows with flower pots, warm honey-colored light, her teal twin-tails and happy satisfied smile, lively village commerce atmosphere, Minecraft shaders"
+    },
+    {
+      "name": "tp_storage_room",
+      "prompt": "Third-person interior shot, blocky Minecraft Hatsune Miku organizing a huge tidy storage room, a wall of labeled chests with item frames showing diamonds, saplings, cobblestone and carrots, shulker boxes stacked on shelves, barrels and crafting tables, she reaches up to place a stack of emeralds into a chest, a cat weaving between her legs, warm lantern light, satisfying organized cozy Minecraft base, her teal twin-tails swinging, Minecraft shaders"
+    },
+    {
+      "name": "tp_trophy_room",
+      "prompt": "Third-person interior shot, blocky Minecraft Hatsune Miku standing proudly in a grand trophy room, a dragon egg on a pedestal, netherite sword and enchanted diamond armor on armor stands, an elytra displayed on the wall, item frames with a nether star, totem of undying, heart of the sea and wither skeleton skull, red carpet and dark oak shelves, golden warm museum lighting, her teal twin-tails glowing in the spotlight, achievement and wonder, Minecraft shaders"
+    },
+    {
+      "name": "fpv_smithing_table",
+      "prompt": "First-person Minecraft screenshot at a smithing table inside a warm blacksmith forge, blocky hands in the foreground holding a glowing netherite ingot over a diamond chestplate with a golden armor trim, hammer and tongs on the table, anvils, grindstones and a roaring lava furnace behind, blocky Hatsune Miku with teal twin-tails wearing a small leather apron beside the viewer smiling proudly, orange forge sparks and cool blue diamond shine, HUD hotbar visible"
+    },
+    {
+      "name": "tp_sunflower_golden_hour",
+      "prompt": "Third-person cinematic shot, blocky Minecraft Hatsune Miku walking along a narrow path through an endless sunflower plains at golden hour, towering sunflowers taller than her turning toward the low sun, warm golden backlight through the petals, distant oak tree and rolling hills, a bee or two drifting, her teal twin-tails glowing at the edges in the sunset light, peaceful hopeful mood, Minecraft shaders"
+    }
+  ]
+}

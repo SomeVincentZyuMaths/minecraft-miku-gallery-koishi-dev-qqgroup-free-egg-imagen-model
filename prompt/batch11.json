@@ -1,0 +1,30 @@
+{
+  "batch": 11,
+  "title": "Field Days & Small Joys",
+  "prompts": [
+    {
+      "name": "tp_meadow_clouds",
+      "prompt": "Third-person wide scenic shot, blocky Minecraft Hatsune Miku lying back in tall wildflower meadow grass on a hilltop, arms spread, eyes closed with a gentle smile, sheep and rabbits grazing nearby, tiny white and pink flowers, a vast green valley and huge fluffy blocky clouds stretching to the horizon, soft breeze in her teal twin-tails, bright clear blue sky, deeply peaceful summer feeling, Minecraft shaders"
+    },
+    {
+      "name": "tp_old_growth_taiga",
+      "prompt": "Third-person shot, blocky Minecraft Hatsune Miku gathering sweet berries from a sweet berry bush in an Old Growth Pine Taiga, towering giant spruce trees with podzol ground, ferns and mossy boulders, a red fox watching from a fallen log, shafts of warm afternoon sunlight cutting through the misty forest, woven basket with red berries, her teal twin-tails bright against the deep green and brown tones, ancient forest atmosphere, Minecraft shaders"
+    },
+    {
+      "name": "sp_wolf_armor_pov",
+      "prompt": "Second-person point-of-view shot from the eyes of a tamed wolf looking up at blocky Minecraft Hatsune Miku kneeling close in a sunlit savanna biome, she gently fastens a brown wolf armor around the viewer with a loving smile, her face filling the upper frame, the wolf's nose and paws at the bottom edge, an armadillo rolled into a cube nearby, acacia trees and golden grass, floating dust motes in warm light, her teal twin-tails resting over her shoulder, sweet friendship mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_honey_harvest",
+      "prompt": "First-person Minecraft screenshot at a bee nest on a flowering oak tree in a sunlit meadow, blocky hand in the foreground holding shears and a bottle of honey, honeycomb dripping golden honey, blocky Hatsune Miku with teal twin-tails wearing a cute beekeeper hat beside the viewer holding a honey bottle and smiling, bees buzzing around, a campfire smoking gently below the nest, flowers and warm spring light, HUD hotbar visible"
+    },
+    {
+      "name": "fpv_cartography_table",
+      "prompt": "First-person Minecraft screenshot at a cartography table in a cozy map room, blocky hands in the foreground holding a freshly drawn treasure map and a compass, paper and ink sac on the table, a wall covered in item frames with maps behind, blocky Hatsune Miku with teal twin-tails leaning in and pointing at the map with excitement, warm lantern light, sense of adventure and discovery, HUD hotbar visible"
+    },
+    {
+      "name": "tp_fireworks_festival",
+      "prompt": "Third-person night festival shot, blocky Minecraft Hatsune Miku on a lakeside dock launching colorful firework rockets from a crossbow, red, gold, cyan and pink fireworks bursting across the starry sky, villagers and an iron golem watching from the shore with lanterns, reflections of fireworks and lanterns shimmering on the lake, a small boat tied to the dock, festive joyful atmosphere, Minecraft shaders"
+    }
+  ]
+}

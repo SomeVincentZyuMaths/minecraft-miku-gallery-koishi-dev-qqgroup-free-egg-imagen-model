@@ -1,0 +1,34 @@
+{
+  "batch": 12,
+  "title": "Dungeons & Contraptions",
+  "prompts": [
+    {
+      "name": "fpv_dungeon_chest",
+      "prompt": "First-person Minecraft screenshot inside a mossy cobblestone dungeon, blocky hand in the foreground reaching toward a loot chest with iron ingots and bread inside, a monster spawner behind spinning with flames as zombies and skeletons appear, torches on the walls casting flickering shadows, blocky Hatsune Miku with teal twin-tails fighting a zombie with an iron sword beside the viewer, tense adventurous mood, low hearts on the HUD"
+    },
+    {
+      "name": "fpv_archery_range",
+      "prompt": "First-person Minecraft screenshot at a forest archery range, blocky hands in the foreground drawing a bow aimed at a target block on a hay bale, several arrows already stuck around the bullseye, blocky Hatsune Miku with teal twin-tails beside the viewer drawing her own bow and smiling competitively, straw targets at different distances, sunbeams through spruce trees, HUD hotbar and bow charge visible"
+    },
+    {
+      "name": "tp_bubble_column",
+      "prompt": "Third-person shot, blocky Minecraft Hatsune Miku rising inside a tall glass bubble column elevator underwater, soul sand at the bottom sending up streams of bubbles, excited delighted expression with twin-tails floating upward, dolphins and sea lanterns outside the glass, prismarine and quartz base structures, sunbeams refracting through the water and glass, playful sense of wonder, Minecraft shaders"
+    },
+    {
+      "name": "tp_phantom_night_ocean",
+      "prompt": "Third-person dramatic night shot, blocky Minecraft Hatsune Miku in a small wooden boat on a dark ocean under a huge full moon, several phantoms with glowing green eyes swooping down from the sky, she raises a sword and shield while her teal twin-tails whip in the sea wind, a lantern on the boat casting warm light, bioluminescent waves and stars reflecting on the water, suspenseful night atmosphere, Minecraft screenshot with HUD"
+    },
+    {
+      "name": "tp_dragon_egg_altar",
+      "prompt": "Third-person wide shot at the End exit portal, blocky Minecraft Hatsune Miku standing on the end stone edge placing the dragon egg on the bedrock altar, glowing portal light beneath, obsidian pillars and the remains of the end fountain in the background, fireworks from her victory bursting in the dark End sky, her teal twin-tails luminous in the portal glow, triumphant and magical mood, Minecraft shaders"
+    },
+    {
+      "name": "sp_pig_race_pov",
+      "prompt": "Second-person point-of-view shot from the eyes of a villager riding a racing pig: blocky Minecraft Hatsune Miku on her pink pig surges alongside the viewer on a sunny plains village path, leaning forward with a big competitive grin and holding a carrot on a stick out front, her teal twin-tails streaming behind, the viewer's own pig snout and carrot-on-stick visible at the bottom of the frame, other saddled pigs racing nearby, wheat fields and cheering villagers behind, dust particles and flowers kicked up, comedic playful Minecraft screenshot with HUD"
+    },
+    {
+      "name": "tp_ruined_portal",
+      "prompt": "Third-person shot at golden hour, blocky Minecraft Hatsune Miku standing beside a Ruined Portal, half-built obsidian frame with crying obsidian and gold blocks, glowing purple portal light spilling onto the grass, a loot chest and sparking magma blocks nearby, netherrack and stone bricks scattered around, overgrown vines, misty forest behind, her teal twin-tails and face lit by purple portal glow, mysterious adventurous mood, Minecraft shaders"
+    }
+  ]
+}

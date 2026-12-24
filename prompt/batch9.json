@@ -1,0 +1,34 @@
+{
+  "batch": 9,
+  "title": "Far Frontiers",
+  "prompts": [
+    {
+      "name": "tp_basalt_deltas_magma",
+      "prompt": "Third-person dynamic action shot, blocky Minecraft Hatsune Miku leaping between tall basalt columns in the Basalt Deltas biome, several bouncing magma cubes splashing lava below her, glowing orange lava falls and deltas, drifting white ash particles and fog, gray-black basalt pillars and blackstone shores, her teal twin-tails trailing through the ash, fiery orange light against cool gray stone, exciting movement, cinematic Minecraft shaders"
+    },
+    {
+      "name": "sp_crimson_hoglin",
+      "prompt": "Second-person point-of-view shot from the eyes of a hoglin: camera at hoglin eye level looking directly at blocky Minecraft Hatsune Miku standing on crimson planks in the Crimson Forest, she leans toward the viewer holding out a crimson fungus with a warm friendly smile, baby hoglins nudging the bottom of the frame, towering crimson fungi with glowing shroomlights, weeping vines and netherwart blocks, piglins watching curiously from a ridge, warm magenta-red glow and floating spores, her teal twin-tails vivid against the crimson forest, heartwarming adventurous mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_chorus_forest_end",
+      "prompt": "Third-person wide shot, blocky Minecraft Hatsune Miku standing in an End highlands chorus forest on the outer End island, tall purple chorus plants and chorus flowers all around, Endermen in the distance teleporting with purple particles, she holds up a glowing ender pearl while holding chorus fruit in her other hand, end stone terrain, pale yellow End sky fading to violet void, ethereal otherworldly atmosphere, her teal twin-tails and purple reflections, Minecraft shaders"
+    },
+    {
+      "name": "tp_pillager_outpost_stealth",
+      "prompt": "Third-person over-the-shoulder sneaking shot, blocky Minecraft Hatsune Miku crouched in tall grass at dusk near a tall pillager outpost tower, holding a bow with an arrow nocked, pillagers with crossbows patrolling the wooden walkways above, a captured iron golem in a cage beside the tower, dark oak logs and cobblestone, dramatic clouds and warm torch light from the windows, tense stealth mood, her teal twin-tails low to the ground, Minecraft screenshot with HUD"
+    },
+    {
+      "name": "tp_witch_hut_moon",
+      "prompt": "Third-person night shot, blocky Minecraft Hatsune Miku standing on a wooden walkway outside a crooked witch hut on stilts in a misty swamp, a witch stirring a bubbling green cauldron while a black cat watches, glowing mushrooms and giant lily pads, swamp oaks draped in vines, a huge full moon behind the hut and fireflies drifting, green potion glow on Miku's face and teal twin-tails, playful spooky Halloween-like atmosphere, Minecraft shaders"
+    },
+    {
+      "name": "tp_slime_trampoline",
+      "prompt": "Third-person joyful action shot, blocky Minecraft Hatsune Miku bouncing high into the air off a pile of bright green slime blocks in a sunny swamp clearing, arms spread wide and twin-tails flying, happy open-mouthed smile, several green slimes hopping and squishing around, bounce particles and white clouds, swamp trees and lily pads behind, bright midday light, playful energetic mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_ocean_ruins_drowned",
+      "prompt": "First-person underwater Minecraft screenshot, blocky hand in the foreground gripping a glowing trident, swimming through overgrown ocean ruins with stone bricks and cracked stone bricks, three drowned with tridents emerging from the murky blue water, blocky Hatsune Miku with teal twin-tails swimming beside the viewer with her own trident ready, sea pickles and kelp glowing faintly, bubbles and god rays from the surface, HUD oxygen bar and hotbar visible"
+    }
+  ]
+}

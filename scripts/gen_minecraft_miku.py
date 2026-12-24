@@ -98,6 +98,7 @@ def main() -> int:
     ap.add_argument("--fallback-model", default="gpt-image-2")
     ap.add_argument("--size", default="1024x1024")
     ap.add_argument("--timeout", type=int, default=300)
+    ap.add_argument("--delay", type=float, default=0.0, help="seconds to wait between API requests (helps avoid rate limits)")
     ap.add_argument("--only", nargs="*", help="only generate these prompt names")
     ap.add_argument("--batch", default="all", help="batch number(s), e.g. 3 or 1,2, or all")
     ap.add_argument("--dry-run", action="store_true", help="print selected prompts without calling the API")
@@ -130,16 +131,27 @@ def main() -> int:
         for entry in json.loads(manifest_path.read_text(encoding="utf-8")):
             manifest[entry["name"]] = entry
 
+    api_calls = 0
+
+    def wait_before_request() -> None:
+        nonlocal api_calls
+        if api_calls and args.delay > 0:
+            print(f"    waiting {args.delay:g}s before next request...")
+            time.sleep(args.delay)
+        api_calls += 1
+
     for batch in batches:
         for item in batch["prompts"]:
             name, prompt = item["name"], item["prompt"]
             if args.only and name not in args.only:
                 continue
             model = args.model
+            wait_before_request()
             status, raw, dt = generate(key, args.base, proxy, model, prompt, args.size, args.timeout)
             if status != 200 and args.fallback_model and args.fallback_model != model:
                 print(f"[warn] {name} failed with {model} (HTTP {status}), retrying with {args.fallback_model}")
                 model = args.fallback_model
+                wait_before_request()
                 status, raw, dt = generate(key, args.base, proxy, model, prompt, args.size, args.timeout)
 
             print(f"=== {name} [{model}] HTTP {status} in {dt:.1f}s, {len(raw)} bytes")

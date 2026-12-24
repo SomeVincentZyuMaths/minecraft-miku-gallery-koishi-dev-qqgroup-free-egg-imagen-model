@@ -1,0 +1,30 @@
+{
+  "batch": 13,
+  "title": "Golden Hour Finale",
+  "prompts": [
+    {
+      "name": "tp_cloud_sea_sunrise",
+      "prompt": "Third-person epic scenic shot, blocky Minecraft Hatsune Miku standing on the summit of a jagged high mountain peak above a vast sea of clouds at sunrise, arms spread wide as her teal twin-tails billow in the wind, the sun rising over the cloud horizon in pink and gold, other snowy peaks poking through like islands, tiny valley and forest far below, sense of freedom and awe, cinematic Minecraft shaders"
+    },
+    {
+      "name": "tp_mine_exit_sunrise",
+      "prompt": "Third-person cinematic shot, blocky Minecraft Hatsune Miku emerging from a dark mine entrance in a hillside into warm sunrise light, holding up a handful of sparkling diamonds and a glowing pickaxe, her face and outfit smudged with a little coal dust, minecart rails and lanterns behind her in the dark tunnel, wooden support beams framing the bright golden valley and trees outside, triumphant relieved smile, her teal twin-tails catching the sunrise, Minecraft shaders"
+    },
+    {
+      "name": "fpv_minecart_ride",
+      "prompt": "First-person Minecraft screenshot riding a minecart through a winding underground mine tunnel, blocky hands gripping the minecart edge in the foreground, rails curving ahead with glowing powered rails and torches rushing past, iron ore and diamond ore sparkling in the stone walls, a bat fluttering overhead, warm torchlight streaking by, blocky Hatsune Miku with teal twin-tails in the minecart right in front of the viewer turning back and laughing, HUD hotbar visible"
+    },
+    {
+      "name": "tp_jungle_waterfall",
+      "prompt": "Third-person shot, blocky Minecraft Hatsune Miku standing on wet mossy rocks at the base of a tall jungle waterfall, arms out and laughing as cool mist swirls around her, a rainbow forming in the spray, dense jungle trees, ferns, vines and colorful flowers around the pool, parrots flying overhead, shafts of sunlight through the canopy, her teal twin-tails damp and sparkling, refreshing adventurous mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_coastal_lighthouse",
+      "prompt": "Third-person scenic dusk shot, blocky Minecraft Hatsune Miku standing on the balcony of a tall white-and-red player-built lighthouse on a rocky coast, a bright beacon beam shining from the top into the twilight sky, lanterns lighting the spiral stairs, waves crashing on rocks below, a small fishing boat sailing near the shore, purple-orange sunset over the ocean, her teal twin-tails flowing in the sea breeze, peaceful guiding light mood, Minecraft shaders"
+    },
+    {
+      "name": "sp_sandcastle_pov",
+      "prompt": "Second-person point-of-view shot from the eyes of a tiny sea turtle resting on the sand, looking up at blocky Minecraft Hatsune Miku kneeling close on a bright midday beach, she proudly presents an elaborate sandcastle built from sandstone blocks with towers, a shell and a little flag on top, smiling gently toward the viewer, a bucket and shovel beside her, the turtle's little flippers at the bottom edge of the frame, waves foaming at the shore, a dolphin leaping in the distant waves, bright blue sky with fluffy clouds, brilliant summer sunlight, her teal twin-tails tied back, playful summer vacation mood, Minecraft shaders"
+    }
+  ]
+}
