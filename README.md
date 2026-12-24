@@ -1,4 +1,4 @@
-# Minecraft × 初音未来 · AI 生图画廊
+# 🌸 Minecraft × 初音未来 · AI 生图画廊
 
 用 AI 图像模型生成的 **Minecraft 风格初音未来（Hatsune Miku）** 主题图集，共 40 张，全部按批次归档，附完整提示词与可复现脚本。
 
@@ -10,7 +10,7 @@
 
 > 所有图片均由 AI 生成，与 Minecraft（Mojang / Microsoft）及初音未来（Crypton Future Media）官方无关。
 
-## 目录结构
+## 📁 目录结构
 
 ```text
 .
@@ -30,7 +30,7 @@
 └── README.md
 ```
 
-## 复现
+## 🛠️ 复现
 
 脚本不会在仓库里保存任何密钥。先通过环境变量或 `private/apikey.txt` 提供 API key：
 
@@ -53,9 +53,9 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 
 当前 `output/` 中共 40 张 PNG，`output/manifest.json` 记录每张图的提示词、模型、尺寸与 token 用量。
 
-## 画廊
+## 🖼️ 画廊
 
-### Batch 1 · Scene & Stage（6 张）
+### 🎤 Batch 1 · Scene & Stage（6 张）
 
 首批场景与舞台，以第三人称为主，先确立 Minecraft × 初音未来的视觉基调。
 
@@ -67,7 +67,7 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 | <img src="output/isometric_diorama.png" alt="等距视角：初音头像造型的浮岛舞台" width="480"><br><sub><b>等距视角：初音头像造型的浮岛舞台</b><br><code>isometric_diorama</code></sub> | <img src="output/pixel_portrait.png" alt="樱花林中的像素风初音特写" width="480"><br><sub><b>樱花林中的像素风初音特写</b><br><code>pixel_portrait</code></sub> |
 | <img src="output/ghast_ride.png" alt="骑着快乐恶魂飞跃夕阳下的方块世界" width="480"><br><sub><b>骑着快乐恶魂飞跃夕阳下的方块世界</b><br><code>ghast_ride</code></sub> | <img src="output/redstone_music_box.png" alt="在橡木工坊里搭建红石点唱机" width="480"><br><sub><b>在橡木工坊里搭建红石点唱机</b><br><code>redstone_music_box</code></sub> |
 
-### Batch 2 · First-person & Third-person（8 张）
+### 🎬 Batch 2 · First-person & Third-person（8 张）
 
 机位实验：第一人称（POV 手持物 + HUD）与第三人称多机位（跟随、侧拍、低角度、俯拍）。
 
@@ -80,7 +80,7 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 | <img src="output/tp_elytra_flight.png" alt="第三人称：鞘翅飞越巨型初音像素画" width="480"><br><sub><b>第三人称：鞘翅飞越巨型初音像素画</b><br><code>tp_elytra_flight</code></sub> | <img src="output/tp_minecart_side.png" alt="第三人称：矿车侧拍，后挂一车大葱" width="480"><br><sub><b>第三人称：矿车侧拍，后挂一车大葱</b><br><code>tp_minecart_side</code></sub> |
 | <img src="output/tp_ender_dragon_low_angle.png" alt="第三人称：末地低角度仰视末影龙" width="480"><br><sub><b>第三人称：末地低角度仰视末影龙</b><br><code>tp_ender_dragon_low_angle</code></sub> | <img src="output/tp_aerial_build.png" alt="第三人称：高空俯视建造中的巨型初音雕像" width="480"><br><sub><b>第三人称：高空俯视建造中的巨型初音雕像</b><br><code>tp_aerial_build</code></sub> |
 
-### Batch 3 · Biomes Tour（10 张）
+### 🌍 Batch 3 · Biomes Tour（10 张）
 
 群系巡游：蘑菇岛、下界、深暗之域、雪针叶林、珊瑚礁、恶地、竹林、苍白之园、试炼密室、沼泽。
 
@@ -94,7 +94,7 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 | <img src="output/bamboo_jungle_tp.png" alt="第三人称：竹林里荡藤蔓，鹦鹉环绕" width="480"><br><sub><b>第三人称：竹林里荡藤蔓，鹦鹉环绕</b><br><code>bamboo_jungle_tp</code></sub> | <img src="output/pale_garden_tp.png" alt="第三人称：苍白之园浓雾中的嘎枝" width="480"><br><sub><b>第三人称：苍白之园浓雾中的嘎枝</b><br><code>pale_garden_tp</code></sub> |
 | <img src="output/trial_chamber_fpv.png" alt="第一人称：试炼密室铜灯与旋风人" width="480"><br><sub><b>第一人称：试炼密室铜灯与旋风人</b><br><code>trial_chamber_fpv</code></sub> | <img src="output/swamp_boat_dusk.png" alt="第三人称：薄暮沼泽里划船" width="480"><br><sub><b>第三人称：薄暮沼泽里划船</b><br><code>swamp_boat_dusk</code></sub> |
 
-### Batch 4 · Adventures & Slices of Life（8 张）
+### 🧭 Batch 4 · Adventures & Slices of Life（8 张）
 
 冒险与日常：传送门、钓鱼、村庄集市、蓝冰飙船、花海蜜蜂、林地府邸、红石实验室、雨夜小屋。
 
@@ -107,7 +107,7 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 | <img src="output/tp_bee_meadow.png" alt="第三人称：繁花森林与蜜蜂、蜂蜜瓶" width="480"><br><sub><b>第三人称：繁花森林与蜜蜂、蜂蜜瓶</b><br><code>tp_bee_meadow</code></sub> | <img src="output/tp_woodland_mansion.png" alt="第三人称：林地府邸图书馆遇唤魔者" width="480"><br><sub><b>第三人称：林地府邸图书馆遇唤魔者</b><br><code>tp_woodland_mansion</code></sub> |
 | <img src="output/fpv_redstone_lab.png" alt="第一人称：红石实验室里铺红石线" width="480"><br><sub><b>第一人称：红石实验室里铺红石线</b><br><code>fpv_redstone_lab</code></sub> | <img src="output/tp_cozy_cabin_rain.png" alt="第三人称：雨夜小木屋壁炉旁撸猫" width="480"><br><sub><b>第三人称：雨夜小木屋壁炉旁撸猫</b><br><code>tp_cozy_cabin_rain</code></sub> |
 
-### Batch 5 · Epic Encounters & Hidden Gems（8 张）
+### ⚔️ Batch 5 · Epic Encounters & Hidden Gems（8 张）
 
 史诗与隐藏玩法：繁茂洞穴、天空过山车、凋灵 Boss 战、村庄保卫战、附魔、考古、南瓜田、树屋村。
 
@@ -120,7 +120,7 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 | <img src="output/fpv_enchanting_table.png" alt="第一人称：附魔台前手持附魔钻石剑" width="480"><br><sub><b>第一人称：附魔台前手持附魔钻石剑</b><br><code>fpv_enchanting_table</code></sub> | <img src="output/tp_archaeology_sniffer.png" alt="第三人称：海滩考古刷可疑的沙子，嗅探兽作伴" width="480"><br><sub><b>第三人称：海滩考古刷可疑的沙子，嗅探兽作伴</b><br><code>tp_archaeology_sniffer</code></sub> |
 | <img src="output/tp_pumpkin_patch.png" alt="第三人称：黄昏南瓜田提南瓜灯" width="480"><br><sub><b>第三人称：黄昏南瓜田提南瓜灯</b><br><code>tp_pumpkin_patch</code></sub> | <img src="output/tp_giant_treehouse.png" alt="第三人称：参天大树树屋村的吊桥" width="480"><br><sub><b>第三人称：参天大树树屋村的吊桥</b><br><code>tp_giant_treehouse</code></sub> |
 
-## 说明与免责声明
+## 📜 说明与免责声明
 
 - 图片由 AI 生成，仅用于学习、欣赏与演示；角色与游戏相关权利归各自权利人所有。
 - 仓库不包含任何 API key；`private/`、`temp/` 已加入 `.gitignore`，提交前仍建议自查密钥泄露。
