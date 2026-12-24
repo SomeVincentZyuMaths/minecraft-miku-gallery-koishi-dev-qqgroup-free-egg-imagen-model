@@ -1,0 +1,15 @@
+# Normalize text line endings; treat images as binary
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+
+# Force documentation/data/code into GitHub language statistics.
+# Markdown (incl. README.md) is otherwise treated as documentation:
+# JSON is a data language; PNGs are excluded as binary assets.
+*.md linguist-detectable=true linguist-documentation=false linguist-vendored=false linguist-generated=false linguist-language=Markdown
+*.json linguist-detectable=true linguist-documentation=false linguist-vendored=false linguist-generated=false linguist-language=JSON
+*.py linguist-detectable=true linguist-documentation=false linguist-vendored=false linguist-generated=false linguist-language=Python

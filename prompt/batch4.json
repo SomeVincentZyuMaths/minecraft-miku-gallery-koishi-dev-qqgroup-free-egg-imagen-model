@@ -1,0 +1,38 @@
+{
+  "batch": 4,
+  "title": "Adventures & Slices of Life",
+  "prompts": [
+    {
+      "name": "nether_portal_exit",
+      "prompt": "Third-person front-side shot, blocky Minecraft Hatsune Miku stepping out of a glowing Nether portal in an oak forest clearing, black obsidian frame with swirling purple portal particles around her, her teal twin-tails glowing in the purple light, a ruined portal chest and gold blocks nearby, campfire and lanterns, lush green forest and sunset rays behind, cinematic Minecraft screenshot with shaders"
+    },
+    {
+      "name": "fpv_fishing_sunrise",
+      "prompt": "First-person Minecraft screenshot at sunrise, blocky right hand holding a fishing rod with the line cast into a calm lake, bobber floating, blocky Hatsune Miku sitting on the wooden dock beside the viewer holding a bucket of cod and a leek, mist over the water, cherry trees and mountains in the background, golden sunrise reflection, HUD hotbar and hearts visible, relaxing atmosphere"
+    },
+    {
+      "name": "tp_village_market",
+      "prompt": "Third-person medium shot, blocky Minecraft Hatsune Miku trading with villagers at a bustling plains village market, holding emeralds and a basket of bread and carrots, farmer villagers and a wandering trader with llamas, market stalls with striped awnings, lanterns, cobblestone well and farms, bright sunny day with shaders, lively cozy atmosphere, Minecraft screenshot"
+    },
+    {
+      "name": "tp_ice_boat_race",
+      "prompt": "Third-person dynamic tracking shot, blocky Minecraft Hatsune Miku racing a boat on a blue ice track through an ice spikes biome, speed lines and frost particles, packed ice arches and turns ahead, frozen ocean with icebergs and a polar bear in the background, her teal twin-tails flying behind, bright winter sunlight, action-packed Minecraft screenshot with shaders"
+    },
+    {
+      "name": "tp_bee_meadow",
+      "prompt": "Third-person close shot, blocky Minecraft Hatsune Miku in a sunny flower forest meadow surrounded by friendly bees, holding a honey bottle, beehives and bee nests on oak trees, honey blocks and wildflowers, big cute blocky bees flying around her, dandelion and poppy petals in the air, warm spring light, shader lighting, Minecraft screenshot"
+    },
+    {
+      "name": "tp_woodland_mansion",
+      "prompt": "Third-person shot from behind, blocky Minecraft Hatsune Miku exploring the dark oak library of a Woodland Mansion, holding a lantern, dusty bookshelves, cobwebs, red carpet, a loot chest and an evoker with vexes lurking in the shadows ahead, long corridor perspective, warm lantern light against cool shadows, mysterious atmosphere, Minecraft screenshot"
+    },
+    {
+      "name": "fpv_redstone_lab",
+      "prompt": "First-person Minecraft screenshot inside a big redstone laboratory, blocky hand holding a redstone torch and placing redstone dust on the floor, a huge contraption of pistons, observers, dispensers, hoppers and chests filling the room, blocky Hatsune Miku with goggles on her forehead standing across the machine and giving a thumbs up, glowing redstone lines, warm lamp light and teal accents, HUD hotbar visible"
+    },
+    {
+      "name": "tp_cozy_cabin_rain",
+      "prompt": "Third-person interior shot, blocky Minecraft Hatsune Miku relaxing in a cozy wooden cabin at night while rain falls outside the window, sitting on a rug by a stone fireplace with a cat on her lap, hot cocoa on a table, bookshelf with a Miku plush, flower pots, warm lanterns, a crafting table and furnace in the corner, soft warm lighting, slice-of-life atmosphere, Minecraft shaders"
+    }
+  ]
+}

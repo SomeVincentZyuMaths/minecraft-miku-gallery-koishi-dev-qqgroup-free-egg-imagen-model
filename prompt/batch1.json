@@ -1,0 +1,30 @@
+{
+  "batch": 1,
+  "title": "Scene & Stage",
+  "prompts": [
+    {
+      "name": "voxel_miku_meadow",
+      "prompt": "Minecraft screenshot, a cute blocky voxel Hatsune Miku character with long teal twin-tails built from cubes, standing in a bright grass-block meadow with cherry blossom trees, holding a pixelated leek, wearing her classic grey-and-teal outfit made of blocks, Minecraft shaders with soft sunlight and volumetric clouds, third-person view, crisp pixel textures, game screenshot style"
+    },
+    {
+      "name": "anime_miku_concert",
+      "prompt": "Hatsune Miku as a 3D Minecraft-style character on a stage made of diamond and redstone blocks, singing into a blocky microphone, giant pixel-art screen behind her, glowing redstone lamps and note blocks, crowd of blocky players, vibrant teal and magenta stage lighting, detailed Minecraft render, cinematic"
+    },
+    {
+      "name": "isometric_diorama",
+      "prompt": "Isometric diorama of a Minecraft concert stage shaped like a giant Hatsune Miku head, blocky teal twin-tails waterfalls, note-block speakers, redstone lamp spotlights, tiny Minecraft players in the crowd, floating island with grass blocks, clean white background, toy-like voxel art, high detail"
+    },
+    {
+      "name": "pixel_portrait",
+      "prompt": "Close-up portrait of Hatsune Miku reimagined as a Minecraft character, blocky cubic head with teal pixel twin-tails, big expressive teal pixel eyes, wearing a Minecraft diamond helmet and her signature grey collar with teal tie, standing in a cherry grove biome, bokeh voxel background, shader lighting, mixed anime and voxel style"
+    },
+    {
+      "name": "ghast_ride",
+      "prompt": "A blocky Minecraft Hatsune Miku riding a giant happy ghast across a sunset sky, her long teal blocky twin-tails flowing in the wind, holding a leek like a wand, below a vast voxel world with a giant pixel art concert arena and note-block towers, cinematic Minecraft screenshot with shaders, warm orange and purple sky"
+    },
+    {
+      "name": "redstone_music_box",
+      "prompt": "Minecraft Hatsune Miku building a huge redstone jukebox music machine in a cozy oak workshop, blocky teal twin-tails, wearing a crafting apron over her outfit, note blocks and redstone dust glowing on the floor, warm lantern light, isometric Minecraft scene, shader lighting, cute and detailed"
+    }
+  ]
+}

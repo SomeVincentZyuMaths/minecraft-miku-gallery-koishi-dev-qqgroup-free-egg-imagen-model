@@ -1,0 +1,24 @@
+# Secrets & local-only files
+private/
+*.key
+*.pem
+.env
+.env.*
+
+# Local scratch: exploration scripts, logs, experiments
+temp/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+uv.lock
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

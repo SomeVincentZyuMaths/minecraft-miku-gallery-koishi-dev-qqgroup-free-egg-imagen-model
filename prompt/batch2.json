@@ -1,0 +1,38 @@
+{
+  "batch": 2,
+  "title": "First-person & Third-person",
+  "prompts": [
+    {
+      "name": "fpv_holding_leek",
+      "prompt": "First-person Minecraft screenshot, blocky right hand in the foreground holding a pixelated leek like a sword, Minecraft HUD at the bottom with hearts, hunger and hotbar, a blocky Hatsune Miku character with teal twin-tails standing on a cherry-grove path in front of the camera, turning around and smiling, reaching her blocky hand toward the viewer, shader lighting, petals in the air, bright daytime"
+    },
+    {
+      "name": "fpv_concert_crowd",
+      "prompt": "First-person view from inside a Minecraft concert crowd, the player's blocky hands in the foreground holding glowing teal glowsticks, in front a huge block stage where a blocky Hatsune Miku sings into a microphone, giant pixel-art screen behind her, glowing redstone lamps, note blocks and fireworks above the stage, teal and magenta lights, night sky, HUD hotbar visible"
+    },
+    {
+      "name": "fpv_mining_torch",
+      "prompt": "First-person Minecraft POV inside a cozy cave mineshaft, left blocky hand holding a torch, right hand holding a diamond pickaxe, blocky Hatsune Miku with teal twin-tails wearing a miner helmet with a headlamp, mining diamond ore and smiling at the viewer, warm torchlight, rails and chests in the background, Minecraft HUD hotbar at the bottom"
+    },
+    {
+      "name": "fpv_holding_hands",
+      "prompt": "First-person Minecraft screenshot, the player's blocky hand in the foreground holding the blocky hand of Hatsune Miku, walking together through a cherry blossom grove at golden sunset, her long teal twin-tails trailing behind, pink petals falling, soft shader lighting, warm and romantic atmosphere, Minecraft HUD at the bottom"
+    },
+    {
+      "name": "tp_elytra_flight",
+      "prompt": "Third-person view from behind and slightly above, blocky Minecraft Hatsune Miku gliding through the sky with an elytra, firework boost trail behind her, long teal twin-tails streaming in the wind, below a vast blocky landscape with a giant pixel-art portrait of her face built on the ground, rivers, villages and cherry biomes, sunset clouds, cinematic Minecraft screenshot"
+    },
+    {
+      "name": "tp_minecart_side",
+      "prompt": "Third-person side tracking shot, blocky Minecraft Hatsune Miku riding in a minecart on powered rails through an underground tunnel, a second minecart full of pixelated leeks behind her, glowing redstone torches, lava falls and dripstone in the background, motion blur on the rails, teal glow on her twin-tails, dynamic action shot, HUD hotbar visible"
+    },
+    {
+      "name": "tp_ender_dragon_low_angle",
+      "prompt": "Low-angle third-person shot from behind, blocky Minecraft Hatsune Miku standing on an obsidian pillar in the End dimension, holding a pixelated leek like a sword up toward the sky, facing the Ender Dragon flying overhead, endermen watching in the distance, purple end crystals glowing, dramatic purple sky, epic boss battle composition, HUD hotbar visible"
+    },
+    {
+      "name": "tp_aerial_build",
+      "prompt": "High aerial third-person camera looking down at a Minecraft creative-mode player, blocky Hatsune Miku floating with a scaffold while building a giant blocky statue of herself in a grassy biome, villages, cherry grove, river and mountains around, build grid visible, shader lighting, daytime with soft clouds, creative mode HUD"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "batch": 3,
+  "title": "Biomes Tour",
+  "prompts": [
+    {
+      "name": "mushroom_island_fpv",
+      "prompt": "First-person Minecraft screenshot on a mushroom island biome, blocky right hand in the foreground holding a lead attached to a happy mooshroom, giant red and brown mushroom trees, purple mycelium ground and stone shores, blocky Hatsune Miku with teal twin-tails walking beside the mooshroom and smiling, mycelium particles and soft shader lighting, HUD hotbar at the bottom, whimsical atmosphere"
+    },
+    {
+      "name": "nether_strider_tp",
+      "prompt": "Third-person side-angle shot, blocky Minecraft Hatsune Miku riding a strider across a glowing lava lake in the Nether, holding a warped fungus on a stick, her teal twin-tails glowing in the orange light, crimson forest biome with huge crimson fungi on the shore, a Nether fortress and bastion silhouette in the distance, floating embers, dramatic lava lighting, cinematic Minecraft screenshot"
+    },
+    {
+      "name": "deep_dark_ancient_city",
+      "prompt": "Third-person over-the-shoulder shot, blocky Minecraft Hatsune Miku sneaking through a Deep Dark ancient city, holding a soul lantern that casts teal light, sculk sensors and a sculk shrieker glowing on the ground, dark stone ruins and candles, a huge Warden looming in the fog behind her with glowing teal soul core, tense atmosphere, volumetric fog, dark teal and black palette, Minecraft screenshot, HUD visible, low angle"
+    },
+    {
+      "name": "snowy_taiga_aurora",
+      "prompt": "Wide third-person shot, blocky Minecraft Hatsune Miku standing in a snowy taiga biome at night, wearing a cozy teal scarf, building a snow golem, spruce trees covered in snow, a wolf and fox nearby, frozen lake reflecting green and purple aurora borealis, warm lantern glow in the snow, falling snowflakes, shader lighting, cinematic Minecraft screenshot"
+    },
+    {
+      "name": "coral_reef_fpv",
+      "prompt": "First-person underwater Minecraft screenshot, the player's blocky hand holding a trident in the foreground, swimming over a colorful coral reef biome, sea turtles, axolotls, tropical fish and glowing sea pickles, a conduit in the distance with a glowing aura, blocky Hatsune Miku with teal twin-tails diving beside the viewer and waving, sunbeams piercing the water, bubbles, HUD with oxygen bar visible"
+    },
+    {
+      "name": "badlands_mesa_tp",
+      "prompt": "Third-person tracking shot from the front-side, blocky Minecraft Hatsune Miku riding a camel through a Badlands mesa biome at golden sunset, layered orange and red terracotta mesas, desert temple silhouette on the horizon, cacti and dead bushes, dust particles in warm light, her teal twin-tails flowing in the wind, cinematic Minecraft screenshot with shaders"
+    },
+    {
+      "name": "bamboo_jungle_tp",
+      "prompt": "Third-person shot from below, blocky Minecraft Hatsune Miku swinging on a vine through a bamboo jungle biome, colorful parrots flying around her, pandas munching bamboo on the ground, towering bamboo stalks, a mossy jungle temple and waterfall in the background, dappled sunlight through the canopy, lush green tones, dynamic action pose, Minecraft screenshot with shaders"
+    },
+    {
+      "name": "pale_garden_tp",
+      "prompt": "Third-person shot from behind at a slight distance, blocky Minecraft Hatsune Miku walking through the Pale Garden biome at dusk, pale oak trees with hanging pale moss, thick grey fog, desaturated eerie colors with her teal hair as the only vivid accent, a Creaking tree-like monster with glowing orange eyes watching from between the trunks, wooden lantern, haunting atmosphere, Minecraft screenshot"
+    },
+    {
+      "name": "trial_chamber_fpv",
+      "prompt": "First-person Minecraft screenshot inside a Trial Chamber, blocky hand holding a wind charge in the foreground, copper bulbs, copper grates, chiseled copper and a trial spawner vault glowing in front, a Breeze mob swirling with wind, blocky Hatsune Miku with teal twin-tails exploring beside the viewer and pointing forward, warm copper and teal lighting, HUD hotbar visible"
+    },
+    {
+      "name": "swamp_boat_dusk",
+      "prompt": "Third-person aerial-ish shot from behind, blocky Minecraft Hatsune Miku sitting in a wooden boat with a hanging lantern drifting through a misty swamp biome at dusk, lily pads, vines hanging from swamp oak trees, a witch hut on stilts in the background, slimes hopping and fireflies glowing, moonrise through the fog, calm eerie atmosphere, reflections on the water, shaders, Minecraft screenshot"
+    }
+  ]
+}
