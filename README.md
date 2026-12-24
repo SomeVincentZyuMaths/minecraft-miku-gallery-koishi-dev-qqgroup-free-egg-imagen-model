@@ -2,6 +2,7 @@
 
 用 AI 图像模型生成的 **Minecraft 风格初音未来（Hatsune Miku）** 主题图集，共 100 张，全部按批次归档，附完整提示词与可复现脚本。
 
+- 在线画廊（GitHub Pages）：<https://somevincentzyumaths.github.io/minecraft-miku-gallery-koishi-dev-qqgroup-free-egg-imagen-model/>
 - 生成模型：`gpt-image-2.6-sunburst`（New API 兼容网关 `claudeflare.top`）
 - 模型来源：20261224 koishi 开发群（koishi dev QQ group）群友发放的免费鸡蛋生图模型（free egg imagen model）
 - 画面风格：方块/体素化的 Minecraft 世界；初音保留标志性的青色双马尾与 `01` 臂章
@@ -30,7 +31,9 @@
 │   ├── batch13.json         # Golden Hour Finale（6 张）
 ├── scripts/
 │   └── gen_minecraft_miku.py   # 正式出图脚本，读取 prompt/*.json
-├── output/                 # 生成结果（PNG + manifest.json 元数据）
+├── output/                 # 生成结果：batch1..batch13 子目录（PNG）+ manifest.json 元数据
+├── site/                   # GitHub Pages 画廊前端（index.html / data.json / thumbs）
+├── .github/workflows/      # GitHub Pages 自动部署 workflow
 ├── temp/                   # 临时探索脚本与日志（已 gitignore）
 ├── private/                # API key 等本地私密文件（已 gitignore）
 ├── .gitattributes          # 换行、二进制与 GitHub 语言统计规则
@@ -71,9 +74,9 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 
 | | |
 | :---: | :---: |
-| <img src="output/voxel_miku_meadow.png" alt="樱花林草地上的方块初音，手举大葱" width="480"><br><sub><b>樱花林草地上的方块初音，手举大葱</b><br><code>voxel_miku_meadow</code></sub> | <img src="output/anime_miku_concert.png" alt="钻石与红石块搭成的演唱会舞台" width="480"><br><sub><b>钻石与红石块搭成的演唱会舞台</b><br><code>anime_miku_concert</code></sub> |
-| <img src="output/isometric_diorama.png" alt="等距视角：初音头像造型的浮岛舞台" width="480"><br><sub><b>等距视角：初音头像造型的浮岛舞台</b><br><code>isometric_diorama</code></sub> | <img src="output/pixel_portrait.png" alt="樱花林中的像素风初音特写" width="480"><br><sub><b>樱花林中的像素风初音特写</b><br><code>pixel_portrait</code></sub> |
-| <img src="output/ghast_ride.png" alt="骑着快乐恶魂飞跃夕阳下的方块世界" width="480"><br><sub><b>骑着快乐恶魂飞跃夕阳下的方块世界</b><br><code>ghast_ride</code></sub> | <img src="output/redstone_music_box.png" alt="在橡木工坊里搭建红石点唱机" width="480"><br><sub><b>在橡木工坊里搭建红石点唱机</b><br><code>redstone_music_box</code></sub> |
+| <img src="output/batch1/voxel_miku_meadow.png" alt="樱花林草地上的方块初音，手举大葱" width="480"><br><sub><b>樱花林草地上的方块初音，手举大葱</b><br><code>voxel_miku_meadow</code></sub> | <img src="output/batch1/anime_miku_concert.png" alt="钻石与红石块搭成的演唱会舞台" width="480"><br><sub><b>钻石与红石块搭成的演唱会舞台</b><br><code>anime_miku_concert</code></sub> |
+| <img src="output/batch1/isometric_diorama.png" alt="等距视角：初音头像造型的浮岛舞台" width="480"><br><sub><b>等距视角：初音头像造型的浮岛舞台</b><br><code>isometric_diorama</code></sub> | <img src="output/batch1/pixel_portrait.png" alt="樱花林中的像素风初音特写" width="480"><br><sub><b>樱花林中的像素风初音特写</b><br><code>pixel_portrait</code></sub> |
+| <img src="output/batch1/ghast_ride.png" alt="骑着快乐恶魂飞跃夕阳下的方块世界" width="480"><br><sub><b>骑着快乐恶魂飞跃夕阳下的方块世界</b><br><code>ghast_ride</code></sub> | <img src="output/batch1/redstone_music_box.png" alt="在橡木工坊里搭建红石点唱机" width="480"><br><sub><b>在橡木工坊里搭建红石点唱机</b><br><code>redstone_music_box</code></sub> |
 
 ### 🎬 Batch 2 · First-person & Third-person（8 张）
 
@@ -83,10 +86,10 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 
 | | |
 | :---: | :---: |
-| <img src="output/fpv_holding_leek.png" alt="第一人称：手持大葱，初音回眸伸手" width="480"><br><sub><b>第一人称：手持大葱，初音回眸伸手</b><br><code>fpv_holding_leek</code></sub> | <img src="output/fpv_concert_crowd.png" alt="第一人称：演唱会内场挥舞荧光棒" width="480"><br><sub><b>第一人称：演唱会内场挥舞荧光棒</b><br><code>fpv_concert_crowd</code></sub> |
-| <img src="output/fpv_mining_torch.png" alt="第一人称：矿洞里火把照明挖钻石" width="480"><br><sub><b>第一人称：矿洞里火把照明挖钻石</b><br><code>fpv_mining_torch</code></sub> | <img src="output/fpv_holding_hands.png" alt="第一人称：夕阳樱花林里牵手散步" width="480"><br><sub><b>第一人称：夕阳樱花林里牵手散步</b><br><code>fpv_holding_hands</code></sub> |
-| <img src="output/tp_elytra_flight.png" alt="第三人称：鞘翅飞越巨型初音像素画" width="480"><br><sub><b>第三人称：鞘翅飞越巨型初音像素画</b><br><code>tp_elytra_flight</code></sub> | <img src="output/tp_minecart_side.png" alt="第三人称：矿车侧拍，后挂一车大葱" width="480"><br><sub><b>第三人称：矿车侧拍，后挂一车大葱</b><br><code>tp_minecart_side</code></sub> |
-| <img src="output/tp_ender_dragon_low_angle.png" alt="第三人称：末地低角度仰视末影龙" width="480"><br><sub><b>第三人称：末地低角度仰视末影龙</b><br><code>tp_ender_dragon_low_angle</code></sub> | <img src="output/tp_aerial_build.png" alt="第三人称：高空俯视建造中的巨型初音雕像" width="480"><br><sub><b>第三人称：高空俯视建造中的巨型初音雕像</b><br><code>tp_aerial_build</code></sub> |
+| <img src="output/batch2/fpv_holding_leek.png" alt="第一人称：手持大葱，初音回眸伸手" width="480"><br><sub><b>第一人称：手持大葱，初音回眸伸手</b><br><code>fpv_holding_leek</code></sub> | <img src="output/batch2/fpv_concert_crowd.png" alt="第一人称：演唱会内场挥舞荧光棒" width="480"><br><sub><b>第一人称：演唱会内场挥舞荧光棒</b><br><code>fpv_concert_crowd</code></sub> |
+| <img src="output/batch2/fpv_mining_torch.png" alt="第一人称：矿洞里火把照明挖钻石" width="480"><br><sub><b>第一人称：矿洞里火把照明挖钻石</b><br><code>fpv_mining_torch</code></sub> | <img src="output/batch2/fpv_holding_hands.png" alt="第一人称：夕阳樱花林里牵手散步" width="480"><br><sub><b>第一人称：夕阳樱花林里牵手散步</b><br><code>fpv_holding_hands</code></sub> |
+| <img src="output/batch2/tp_elytra_flight.png" alt="第三人称：鞘翅飞越巨型初音像素画" width="480"><br><sub><b>第三人称：鞘翅飞越巨型初音像素画</b><br><code>tp_elytra_flight</code></sub> | <img src="output/batch2/tp_minecart_side.png" alt="第三人称：矿车侧拍，后挂一车大葱" width="480"><br><sub><b>第三人称：矿车侧拍，后挂一车大葱</b><br><code>tp_minecart_side</code></sub> |
+| <img src="output/batch2/tp_ender_dragon_low_angle.png" alt="第三人称：末地低角度仰视末影龙" width="480"><br><sub><b>第三人称：末地低角度仰视末影龙</b><br><code>tp_ender_dragon_low_angle</code></sub> | <img src="output/batch2/tp_aerial_build.png" alt="第三人称：高空俯视建造中的巨型初音雕像" width="480"><br><sub><b>第三人称：高空俯视建造中的巨型初音雕像</b><br><code>tp_aerial_build</code></sub> |
 
 ### 🌍 Batch 3 · Biomes Tour（10 张）
 
@@ -96,11 +99,11 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 
 | | |
 | :---: | :---: |
-| <img src="output/mushroom_island_fpv.png" alt="第一人称：蘑菇岛牵着哞菇散步" width="480"><br><sub><b>第一人称：蘑菇岛牵着哞菇散步</b><br><code>mushroom_island_fpv</code></sub> | <img src="output/nether_strider_tp.png" alt="第三人称：下界岩浆湖上骑炽足兽" width="480"><br><sub><b>第三人称：下界岩浆湖上骑炽足兽</b><br><code>nether_strider_tp</code></sub> |
-| <img src="output/deep_dark_ancient_city.png" alt="第三人称：深暗之域潜行，监守者逼近" width="480"><br><sub><b>第三人称：深暗之域潜行，监守者逼近</b><br><code>deep_dark_ancient_city</code></sub> | <img src="output/snowy_taiga_aurora.png" alt="第三人称：雪针叶林极光下堆雪傀儡" width="480"><br><sub><b>第三人称：雪针叶林极光下堆雪傀儡</b><br><code>snowy_taiga_aurora</code></sub> |
-| <img src="output/coral_reef_fpv.png" alt="第一人称：珊瑚礁海底潜水" width="480"><br><sub><b>第一人称：珊瑚礁海底潜水</b><br><code>coral_reef_fpv</code></sub> | <img src="output/badlands_mesa_tp.png" alt="第三人称：恶地骑骆驼看日落" width="480"><br><sub><b>第三人称：恶地骑骆驼看日落</b><br><code>badlands_mesa_tp</code></sub> |
-| <img src="output/bamboo_jungle_tp.png" alt="第三人称：竹林里荡藤蔓，鹦鹉环绕" width="480"><br><sub><b>第三人称：竹林里荡藤蔓，鹦鹉环绕</b><br><code>bamboo_jungle_tp</code></sub> | <img src="output/pale_garden_tp.png" alt="第三人称：苍白之园浓雾中的嘎枝" width="480"><br><sub><b>第三人称：苍白之园浓雾中的嘎枝</b><br><code>pale_garden_tp</code></sub> |
-| <img src="output/trial_chamber_fpv.png" alt="第一人称：试炼密室铜灯与旋风人" width="480"><br><sub><b>第一人称：试炼密室铜灯与旋风人</b><br><code>trial_chamber_fpv</code></sub> | <img src="output/swamp_boat_dusk.png" alt="第三人称：薄暮沼泽里划船" width="480"><br><sub><b>第三人称：薄暮沼泽里划船</b><br><code>swamp_boat_dusk</code></sub> |
+| <img src="output/batch3/mushroom_island_fpv.png" alt="第一人称：蘑菇岛牵着哞菇散步" width="480"><br><sub><b>第一人称：蘑菇岛牵着哞菇散步</b><br><code>mushroom_island_fpv</code></sub> | <img src="output/batch3/nether_strider_tp.png" alt="第三人称：下界岩浆湖上骑炽足兽" width="480"><br><sub><b>第三人称：下界岩浆湖上骑炽足兽</b><br><code>nether_strider_tp</code></sub> |
+| <img src="output/batch3/deep_dark_ancient_city.png" alt="第三人称：深暗之域潜行，监守者逼近" width="480"><br><sub><b>第三人称：深暗之域潜行，监守者逼近</b><br><code>deep_dark_ancient_city</code></sub> | <img src="output/batch3/snowy_taiga_aurora.png" alt="第三人称：雪针叶林极光下堆雪傀儡" width="480"><br><sub><b>第三人称：雪针叶林极光下堆雪傀儡</b><br><code>snowy_taiga_aurora</code></sub> |
+| <img src="output/batch3/coral_reef_fpv.png" alt="第一人称：珊瑚礁海底潜水" width="480"><br><sub><b>第一人称：珊瑚礁海底潜水</b><br><code>coral_reef_fpv</code></sub> | <img src="output/batch3/badlands_mesa_tp.png" alt="第三人称：恶地骑骆驼看日落" width="480"><br><sub><b>第三人称：恶地骑骆驼看日落</b><br><code>badlands_mesa_tp</code></sub> |
+| <img src="output/batch3/bamboo_jungle_tp.png" alt="第三人称：竹林里荡藤蔓，鹦鹉环绕" width="480"><br><sub><b>第三人称：竹林里荡藤蔓，鹦鹉环绕</b><br><code>bamboo_jungle_tp</code></sub> | <img src="output/batch3/pale_garden_tp.png" alt="第三人称：苍白之园浓雾中的嘎枝" width="480"><br><sub><b>第三人称：苍白之园浓雾中的嘎枝</b><br><code>pale_garden_tp</code></sub> |
+| <img src="output/batch3/trial_chamber_fpv.png" alt="第一人称：试炼密室铜灯与旋风人" width="480"><br><sub><b>第一人称：试炼密室铜灯与旋风人</b><br><code>trial_chamber_fpv</code></sub> | <img src="output/batch3/swamp_boat_dusk.png" alt="第三人称：薄暮沼泽里划船" width="480"><br><sub><b>第三人称：薄暮沼泽里划船</b><br><code>swamp_boat_dusk</code></sub> |
 
 ### 🧭 Batch 4 · Adventures & Slices of Life（8 张）
 
@@ -110,10 +113,10 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 
 | | |
 | :---: | :---: |
-| <img src="output/nether_portal_exit.png" alt="第三人称：从下界传送门走出，紫色粒子环绕" width="480"><br><sub><b>第三人称：从下界传送门走出，紫色粒子环绕</b><br><code>nether_portal_exit</code></sub> | <img src="output/fpv_fishing_sunrise.png" alt="第一人称：日出湖边钓鱼，初音坐在旁边" width="480"><br><sub><b>第一人称：日出湖边钓鱼，初音坐在旁边</b><br><code>fpv_fishing_sunrise</code></sub> |
-| <img src="output/tp_village_market.png" alt="第三人称：平原村庄集市用绿宝石交易" width="480"><br><sub><b>第三人称：平原村庄集市用绿宝石交易</b><br><code>tp_village_market</code></sub> | <img src="output/tp_ice_boat_race.png" alt="第三人称：冰刺之地蓝冰赛道飙船" width="480"><br><sub><b>第三人称：冰刺之地蓝冰赛道飙船</b><br><code>tp_ice_boat_race</code></sub> |
-| <img src="output/tp_bee_meadow.png" alt="第三人称：繁花森林与蜜蜂、蜂蜜瓶" width="480"><br><sub><b>第三人称：繁花森林与蜜蜂、蜂蜜瓶</b><br><code>tp_bee_meadow</code></sub> | <img src="output/tp_woodland_mansion.png" alt="第三人称：林地府邸图书馆遇唤魔者" width="480"><br><sub><b>第三人称：林地府邸图书馆遇唤魔者</b><br><code>tp_woodland_mansion</code></sub> |
-| <img src="output/fpv_redstone_lab.png" alt="第一人称：红石实验室里铺红石线" width="480"><br><sub><b>第一人称：红石实验室里铺红石线</b><br><code>fpv_redstone_lab</code></sub> | <img src="output/tp_cozy_cabin_rain.png" alt="第三人称：雨夜小木屋壁炉旁撸猫" width="480"><br><sub><b>第三人称：雨夜小木屋壁炉旁撸猫</b><br><code>tp_cozy_cabin_rain</code></sub> |
+| <img src="output/batch4/nether_portal_exit.png" alt="第三人称：从下界传送门走出，紫色粒子环绕" width="480"><br><sub><b>第三人称：从下界传送门走出，紫色粒子环绕</b><br><code>nether_portal_exit</code></sub> | <img src="output/batch4/fpv_fishing_sunrise.png" alt="第一人称：日出湖边钓鱼，初音坐在旁边" width="480"><br><sub><b>第一人称：日出湖边钓鱼，初音坐在旁边</b><br><code>fpv_fishing_sunrise</code></sub> |
+| <img src="output/batch4/tp_village_market.png" alt="第三人称：平原村庄集市用绿宝石交易" width="480"><br><sub><b>第三人称：平原村庄集市用绿宝石交易</b><br><code>tp_village_market</code></sub> | <img src="output/batch4/tp_ice_boat_race.png" alt="第三人称：冰刺之地蓝冰赛道飙船" width="480"><br><sub><b>第三人称：冰刺之地蓝冰赛道飙船</b><br><code>tp_ice_boat_race</code></sub> |
+| <img src="output/batch4/tp_bee_meadow.png" alt="第三人称：繁花森林与蜜蜂、蜂蜜瓶" width="480"><br><sub><b>第三人称：繁花森林与蜜蜂、蜂蜜瓶</b><br><code>tp_bee_meadow</code></sub> | <img src="output/batch4/tp_woodland_mansion.png" alt="第三人称：林地府邸图书馆遇唤魔者" width="480"><br><sub><b>第三人称：林地府邸图书馆遇唤魔者</b><br><code>tp_woodland_mansion</code></sub> |
+| <img src="output/batch4/fpv_redstone_lab.png" alt="第一人称：红石实验室里铺红石线" width="480"><br><sub><b>第一人称：红石实验室里铺红石线</b><br><code>fpv_redstone_lab</code></sub> | <img src="output/batch4/tp_cozy_cabin_rain.png" alt="第三人称：雨夜小木屋壁炉旁撸猫" width="480"><br><sub><b>第三人称：雨夜小木屋壁炉旁撸猫</b><br><code>tp_cozy_cabin_rain</code></sub> |
 
 ### ⚔️ Batch 5 · Epic Encounters & Hidden Gems（8 张）
 
@@ -123,10 +126,10 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 
 | | |
 | :---: | :---: |
-| <img src="output/fpv_lush_cave.png" alt="第一人称：繁茂洞穴提美西螈桶" width="480"><br><sub><b>第一人称：繁茂洞穴提美西螈桶</b><br><code>fpv_lush_cave</code></sub> | <img src="output/tp_sky_rollercoaster.png" alt="第三人称：落日天空矿车过山车" width="480"><br><sub><b>第三人称：落日天空矿车过山车</b><br><code>tp_sky_rollercoaster</code></sub> |
-| <img src="output/tp_wither_battle.png" alt="第三人称：灵魂沙峡谷仰射凋灵" width="480"><br><sub><b>第三人称：灵魂沙峡谷仰射凋灵</b><br><code>tp_wither_battle</code></sub> | <img src="output/tp_raid_village.png" alt="第三人称：村庄袭击战，与铁傀儡并肩" width="480"><br><sub><b>第三人称：村庄袭击战，与铁傀儡并肩</b><br><code>tp_raid_village</code></sub> |
-| <img src="output/fpv_enchanting_table.png" alt="第一人称：附魔台前手持附魔钻石剑" width="480"><br><sub><b>第一人称：附魔台前手持附魔钻石剑</b><br><code>fpv_enchanting_table</code></sub> | <img src="output/tp_archaeology_sniffer.png" alt="第三人称：海滩考古刷可疑的沙子，嗅探兽作伴" width="480"><br><sub><b>第三人称：海滩考古刷可疑的沙子，嗅探兽作伴</b><br><code>tp_archaeology_sniffer</code></sub> |
-| <img src="output/tp_pumpkin_patch.png" alt="第三人称：黄昏南瓜田提南瓜灯" width="480"><br><sub><b>第三人称：黄昏南瓜田提南瓜灯</b><br><code>tp_pumpkin_patch</code></sub> | <img src="output/tp_giant_treehouse.png" alt="第三人称：参天大树树屋村的吊桥" width="480"><br><sub><b>第三人称：参天大树树屋村的吊桥</b><br><code>tp_giant_treehouse</code></sub> |
+| <img src="output/batch5/fpv_lush_cave.png" alt="第一人称：繁茂洞穴提美西螈桶" width="480"><br><sub><b>第一人称：繁茂洞穴提美西螈桶</b><br><code>fpv_lush_cave</code></sub> | <img src="output/batch5/tp_sky_rollercoaster.png" alt="第三人称：落日天空矿车过山车" width="480"><br><sub><b>第三人称：落日天空矿车过山车</b><br><code>tp_sky_rollercoaster</code></sub> |
+| <img src="output/batch5/tp_wither_battle.png" alt="第三人称：灵魂沙峡谷仰射凋灵" width="480"><br><sub><b>第三人称：灵魂沙峡谷仰射凋灵</b><br><code>tp_wither_battle</code></sub> | <img src="output/batch5/tp_raid_village.png" alt="第三人称：村庄袭击战，与铁傀儡并肩" width="480"><br><sub><b>第三人称：村庄袭击战，与铁傀儡并肩</b><br><code>tp_raid_village</code></sub> |
+| <img src="output/batch5/fpv_enchanting_table.png" alt="第一人称：附魔台前手持附魔钻石剑" width="480"><br><sub><b>第一人称：附魔台前手持附魔钻石剑</b><br><code>fpv_enchanting_table</code></sub> | <img src="output/batch5/tp_archaeology_sniffer.png" alt="第三人称：海滩考古刷可疑的沙子，嗅探兽作伴" width="480"><br><sub><b>第三人称：海滩考古刷可疑的沙子，嗅探兽作伴</b><br><code>tp_archaeology_sniffer</code></sub> |
+| <img src="output/batch5/tp_pumpkin_patch.png" alt="第三人称：黄昏南瓜田提南瓜灯" width="480"><br><sub><b>第三人称：黄昏南瓜田提南瓜灯</b><br><code>tp_pumpkin_patch</code></sub> | <img src="output/batch5/tp_giant_treehouse.png" alt="第三人称：参天大树树屋村的吊桥" width="480"><br><sub><b>第三人称：参天大树树屋村的吊桥</b><br><code>tp_giant_treehouse</code></sub> |
 
 ### 🏛️ Batch 6 · Structures & Hidden Places（8 张）
 
@@ -136,10 +139,10 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 
 | | |
 | :---: | :---: |
-| <img src="output/tp_stronghold_portal.png" alt="第三人称：要塞末地传送门房间" width="480"><br><sub><b>第三人称：要塞末地传送门房间</b><br><code>tp_stronghold_portal</code></sub> | <img src="output/fpv_desert_temple_trap.png" alt="第一人称：沙漠神殿拆陷阱拿宝箱" width="480"><br><sub><b>第一人称：沙漠神殿拆陷阱拿宝箱</b><br><code>fpv_desert_temple_trap</code></sub> |
-| <img src="output/tp_bastion_barter.png" alt="第三人称：堡垒遗迹与猪灵以物易物" width="480"><br><sub><b>第三人称：堡垒遗迹与猪灵以物易物</b><br><code>tp_bastion_barter</code></sub> | <img src="output/tp_jungle_temple.png" alt="第三人称：丛林神庙与藤蔓机关" width="480"><br><sub><b>第三人称：丛林神庙与藤蔓机关</b><br><code>tp_jungle_temple</code></sub> |
-| <img src="output/tp_ocean_monument.png" alt="第三人称：海底神殿与守卫者" width="480"><br><sub><b>第三人称：海底神殿与守卫者</b><br><code>tp_ocean_monument</code></sub> | <img src="output/tp_amethyst_geode.png" alt="第三人称：紫水晶洞内部探索" width="480"><br><sub><b>第三人称：紫水晶洞内部探索</b><br><code>tp_amethyst_geode</code></sub> |
-| <img src="output/tp_end_city.png" alt="第三人称：末地城与潜影贝" width="480"><br><sub><b>第三人称：末地城与潜影贝</b><br><code>tp_end_city</code></sub> | <img src="output/tp_mangrove_frogs.png" alt="第三人称：红树林沼泽与青蛙" width="480"><br><sub><b>第三人称：红树林沼泽与青蛙</b><br><code>tp_mangrove_frogs</code></sub> |
+| <img src="output/batch6/tp_stronghold_portal.png" alt="第三人称：要塞末地传送门房间" width="480"><br><sub><b>第三人称：要塞末地传送门房间</b><br><code>tp_stronghold_portal</code></sub> | <img src="output/batch6/fpv_desert_temple_trap.png" alt="第一人称：沙漠神殿拆陷阱拿宝箱" width="480"><br><sub><b>第一人称：沙漠神殿拆陷阱拿宝箱</b><br><code>fpv_desert_temple_trap</code></sub> |
+| <img src="output/batch6/tp_bastion_barter.png" alt="第三人称：堡垒遗迹与猪灵以物易物" width="480"><br><sub><b>第三人称：堡垒遗迹与猪灵以物易物</b><br><code>tp_bastion_barter</code></sub> | <img src="output/batch6/tp_jungle_temple.png" alt="第三人称：丛林神庙与藤蔓机关" width="480"><br><sub><b>第三人称：丛林神庙与藤蔓机关</b><br><code>tp_jungle_temple</code></sub> |
+| <img src="output/batch6/tp_ocean_monument.png" alt="第三人称：海底神殿与守卫者" width="480"><br><sub><b>第三人称：海底神殿与守卫者</b><br><code>tp_ocean_monument</code></sub> | <img src="output/batch6/tp_amethyst_geode.png" alt="第三人称：紫水晶洞内部探索" width="480"><br><sub><b>第三人称：紫水晶洞内部探索</b><br><code>tp_amethyst_geode</code></sub> |
+| <img src="output/batch6/tp_end_city.png" alt="第三人称：末地城与潜影贝" width="480"><br><sub><b>第三人称：末地城与潜影贝</b><br><code>tp_end_city</code></sub> | <img src="output/batch6/tp_mangrove_frogs.png" alt="第三人称：红树林沼泽与青蛙" width="480"><br><sub><b>第三人称：红树林沼泽与青蛙</b><br><code>tp_mangrove_frogs</code></sub> |
 
 ### 🌄 Batch 7 · Wild Biomes & Encounters（9 张）
 
@@ -149,11 +152,11 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 
 | | |
 | :---: | :---: |
-| <img src="output/tp_creeper_standoff.png" alt="第三人称：与高压苦力怕对峙" width="480"><br><sub><b>第三人称：与高压苦力怕对峙</b><br><code>tp_creeper_standoff</code></sub> | <img src="output/tp_campfire_stars.png" alt="第三人称：星空下森林露营烤面包" width="480"><br><sub><b>第三人称：星空下森林露营烤面包</b><br><code>tp_campfire_stars</code></sub> |
-| <img src="output/tp_windswept_horse.png" alt="第三人称：风袭丘陵骑马，山羊作伴" width="480"><br><sub><b>第三人称：风袭丘陵骑马，山羊作伴</b><br><code>tp_windswept_horse</code></sub> | <img src="output/tp_blaze_fortress.png" alt="第三人称：下界要塞迎战烈焰人" width="480"><br><sub><b>第三人称：下界要塞迎战烈焰人</b><br><code>tp_blaze_fortress</code></sub> |
-| <img src="output/fpv_brewing_stand.png" alt="第一人称：炼药锅与酿造台旁递药水" width="480"><br><sub><b>第一人称：炼药锅与酿造台旁递药水</b><br><code>fpv_brewing_stand</code></sub> | <img src="output/fpv_spyglass_stars.png" alt="第一人称：山顶用望远镜看流星" width="480"><br><sub><b>第一人称：山顶用望远镜看流星</b><br><code>fpv_spyglass_stars</code></sub> |
-| <img src="output/tp_glow_squid_lake.png" alt="第三人称：地下湖划船看发光鱿鱼" width="480"><br><sub><b>第三人称：地下湖划船看发光鱿鱼</b><br><code>tp_glow_squid_lake</code></sub> | <img src="output/tp_turtle_hatching.png" alt="第三人称：月夜海滩小海龟破壳" width="480"><br><sub><b>第三人称：月夜海滩小海龟破壳</b><br><code>tp_turtle_hatching</code></sub> |
-| <img src="output/tp_shipwreck_map.png" alt="第三人称：沉船海滩看藏宝图" width="480"><br><sub><b>第三人称：沉船海滩看藏宝图</b><br><code>tp_shipwreck_map</code></sub> |  |
+| <img src="output/batch7/tp_creeper_standoff.png" alt="第三人称：与高压苦力怕对峙" width="480"><br><sub><b>第三人称：与高压苦力怕对峙</b><br><code>tp_creeper_standoff</code></sub> | <img src="output/batch7/tp_campfire_stars.png" alt="第三人称：星空下森林露营烤面包" width="480"><br><sub><b>第三人称：星空下森林露营烤面包</b><br><code>tp_campfire_stars</code></sub> |
+| <img src="output/batch7/tp_windswept_horse.png" alt="第三人称：风袭丘陵骑马，山羊作伴" width="480"><br><sub><b>第三人称：风袭丘陵骑马，山羊作伴</b><br><code>tp_windswept_horse</code></sub> | <img src="output/batch7/tp_blaze_fortress.png" alt="第三人称：下界要塞迎战烈焰人" width="480"><br><sub><b>第三人称：下界要塞迎战烈焰人</b><br><code>tp_blaze_fortress</code></sub> |
+| <img src="output/batch7/fpv_brewing_stand.png" alt="第一人称：炼药锅与酿造台旁递药水" width="480"><br><sub><b>第一人称：炼药锅与酿造台旁递药水</b><br><code>fpv_brewing_stand</code></sub> | <img src="output/batch7/fpv_spyglass_stars.png" alt="第一人称：山顶用望远镜看流星" width="480"><br><sub><b>第一人称：山顶用望远镜看流星</b><br><code>fpv_spyglass_stars</code></sub> |
+| <img src="output/batch7/tp_glow_squid_lake.png" alt="第三人称：地下湖划船看发光鱿鱼" width="480"><br><sub><b>第三人称：地下湖划船看发光鱿鱼</b><br><code>tp_glow_squid_lake</code></sub> | <img src="output/batch7/tp_turtle_hatching.png" alt="第三人称：月夜海滩小海龟破壳" width="480"><br><sub><b>第三人称：月夜海滩小海龟破壳</b><br><code>tp_turtle_hatching</code></sub> |
+| <img src="output/batch7/tp_shipwreck_map.png" alt="第三人称：沉船海滩看藏宝图" width="480"><br><sub><b>第三人称：沉船海滩看藏宝图</b><br><code>tp_shipwreck_map</code></sub> |  |
 
 ### ✨ Batch 8 · Special Moments & Fun（10 张）
 
@@ -163,11 +166,11 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 
 | | |
 | :---: | :---: |
-| <img src="output/tp_baby_mobs_playground.png" alt="第三人称：花海被幼年小动物包围" width="480"><br><sub><b>第三人称：花海被幼年小动物包围</b><br><code>tp_baby_mobs_playground</code></sub> | <img src="output/fpv_ice_fishing.png" alt="第一人称：冰封海面凿洞钓鱼" width="480"><br><sub><b>第一人称：冰封海面凿洞钓鱼</b><br><code>fpv_ice_fishing</code></sub> |
-| <img src="output/tp_powder_snow_mishap.png" alt="第三人称：陷进细雪，山羊看戏" width="480"><br><sub><b>第三人称：陷进细雪，山羊看戏</b><br><code>tp_powder_snow_mishap</code></sub> | <img src="output/tp_beacon_pyramid.png" alt="第三人称：金字塔顶的信标光柱" width="480"><br><sub><b>第三人称：金字塔顶的信标光柱</b><br><code>tp_beacon_pyramid</code></sub> |
-| <img src="output/tp_abandoned_mineshaft.png" alt="第三人称：废弃矿井劈蜘蛛网" width="480"><br><sub><b>第三人称：废弃矿井劈蜘蛛网</b><br><code>tp_abandoned_mineshaft</code></sub> | <img src="output/tp_warped_forest_ender.png" alt="第三人称：诡异森林戴南瓜送方块" width="480"><br><sub><b>第三人称：诡异森林戴南瓜送方块</b><br><code>tp_warped_forest_ender</code></sub> |
-| <img src="output/tp_savanna_sunset.png" alt="第三人称：金合欢树上看热带草原日落" width="480"><br><sub><b>第三人称：金合欢树上看热带草原日落</b><br><code>tp_savanna_sunset</code></sub> | <img src="output/tp_dripstone_cavern.png" alt="第三人称：滴水石洞穴天然石桥" width="480"><br><sub><b>第三人称：滴水石洞穴天然石桥</b><br><code>tp_dripstone_cavern</code></sub> |
-| <img src="output/tp_birch_forest_picnic.png" alt="第三人称：白桦林草地野餐" width="480"><br><sub><b>第三人称：白桦林草地野餐</b><br><code>tp_birch_forest_picnic</code></sub> | <img src="output/tp_dark_forest_mushrooms.png" alt="第三人称：黑森林巨型蘑菇与光柱" width="480"><br><sub><b>第三人称：黑森林巨型蘑菇与光柱</b><br><code>tp_dark_forest_mushrooms</code></sub> |
+| <img src="output/batch8/tp_baby_mobs_playground.png" alt="第三人称：花海被幼年小动物包围" width="480"><br><sub><b>第三人称：花海被幼年小动物包围</b><br><code>tp_baby_mobs_playground</code></sub> | <img src="output/batch8/fpv_ice_fishing.png" alt="第一人称：冰封海面凿洞钓鱼" width="480"><br><sub><b>第一人称：冰封海面凿洞钓鱼</b><br><code>fpv_ice_fishing</code></sub> |
+| <img src="output/batch8/tp_powder_snow_mishap.png" alt="第三人称：陷进细雪，山羊看戏" width="480"><br><sub><b>第三人称：陷进细雪，山羊看戏</b><br><code>tp_powder_snow_mishap</code></sub> | <img src="output/batch8/tp_beacon_pyramid.png" alt="第三人称：金字塔顶的信标光柱" width="480"><br><sub><b>第三人称：金字塔顶的信标光柱</b><br><code>tp_beacon_pyramid</code></sub> |
+| <img src="output/batch8/tp_abandoned_mineshaft.png" alt="第三人称：废弃矿井劈蜘蛛网" width="480"><br><sub><b>第三人称：废弃矿井劈蜘蛛网</b><br><code>tp_abandoned_mineshaft</code></sub> | <img src="output/batch8/tp_warped_forest_ender.png" alt="第三人称：诡异森林戴南瓜送方块" width="480"><br><sub><b>第三人称：诡异森林戴南瓜送方块</b><br><code>tp_warped_forest_ender</code></sub> |
+| <img src="output/batch8/tp_savanna_sunset.png" alt="第三人称：金合欢树上看热带草原日落" width="480"><br><sub><b>第三人称：金合欢树上看热带草原日落</b><br><code>tp_savanna_sunset</code></sub> | <img src="output/batch8/tp_dripstone_cavern.png" alt="第三人称：滴水石洞穴天然石桥" width="480"><br><sub><b>第三人称：滴水石洞穴天然石桥</b><br><code>tp_dripstone_cavern</code></sub> |
+| <img src="output/batch8/tp_birch_forest_picnic.png" alt="第三人称：白桦林草地野餐" width="480"><br><sub><b>第三人称：白桦林草地野餐</b><br><code>tp_birch_forest_picnic</code></sub> | <img src="output/batch8/tp_dark_forest_mushrooms.png" alt="第三人称：黑森林巨型蘑菇与光柱" width="480"><br><sub><b>第三人称：黑森林巨型蘑菇与光柱</b><br><code>tp_dark_forest_mushrooms</code></sub> |
 
 ### 🌌 Batch 9 · Far Frontiers（7 张）
 
@@ -177,10 +180,10 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 
 | | |
 | :---: | :---: |
-| <img src="output/tp_basalt_deltas_magma.png" alt="第三人称：玄武岩三角洲跳过岩浆块" width="480"><br><sub><b>第三人称：玄武岩三角洲跳过岩浆块</b><br><code>tp_basalt_deltas_magma</code></sub> | <img src="output/sp_crimson_hoglin.png" alt="第二人称：以疣猪兽视角看初音递绯红菌" width="480"><br><sub><b>第二人称：以疣猪兽视角看初音递绯红菌</b><br><code>sp_crimson_hoglin</code></sub> |
-| <img src="output/tp_chorus_forest_end.png" alt="第三人称：末地外岛紫颂森林与末影人" width="480"><br><sub><b>第三人称：末地外岛紫颂森林与末影人</b><br><code>tp_chorus_forest_end</code></sub> | <img src="output/tp_pillager_outpost_stealth.png" alt="第三人称：潜行掠袭者前哨站，铁傀儡被囚" width="480"><br><sub><b>第三人称：潜行掠袭者前哨站，铁傀儡被囚</b><br><code>tp_pillager_outpost_stealth</code></sub> |
-| <img src="output/tp_witch_hut_moon.png" alt="第三人称：满月沼泽女巫小屋熬药" width="480"><br><sub><b>第三人称：满月沼泽女巫小屋熬药</b><br><code>tp_witch_hut_moon</code></sub> | <img src="output/tp_slime_trampoline.png" alt="第三人称：史莱姆块蹦床，开心起飞" width="480"><br><sub><b>第三人称：史莱姆块蹦床，开心起飞</b><br><code>tp_slime_trampoline</code></sub> |
-| <img src="output/fpv_ocean_ruins_drowned.png" alt="第一人称：海底废墟持三叉戟战溺尸" width="480"><br><sub><b>第一人称：海底废墟持三叉戟战溺尸</b><br><code>fpv_ocean_ruins_drowned</code></sub> |  |
+| <img src="output/batch9/tp_basalt_deltas_magma.png" alt="第三人称：玄武岩三角洲跳过岩浆块" width="480"><br><sub><b>第三人称：玄武岩三角洲跳过岩浆块</b><br><code>tp_basalt_deltas_magma</code></sub> | <img src="output/batch9/sp_crimson_hoglin.png" alt="第二人称：以疣猪兽视角看初音递绯红菌" width="480"><br><sub><b>第二人称：以疣猪兽视角看初音递绯红菌</b><br><code>sp_crimson_hoglin</code></sub> |
+| <img src="output/batch9/tp_chorus_forest_end.png" alt="第三人称：末地外岛紫颂森林与末影人" width="480"><br><sub><b>第三人称：末地外岛紫颂森林与末影人</b><br><code>tp_chorus_forest_end</code></sub> | <img src="output/batch9/tp_pillager_outpost_stealth.png" alt="第三人称：潜行掠袭者前哨站，铁傀儡被囚" width="480"><br><sub><b>第三人称：潜行掠袭者前哨站，铁傀儡被囚</b><br><code>tp_pillager_outpost_stealth</code></sub> |
+| <img src="output/batch9/tp_witch_hut_moon.png" alt="第三人称：满月沼泽女巫小屋熬药" width="480"><br><sub><b>第三人称：满月沼泽女巫小屋熬药</b><br><code>tp_witch_hut_moon</code></sub> | <img src="output/batch9/tp_slime_trampoline.png" alt="第三人称：史莱姆块蹦床，开心起飞" width="480"><br><sub><b>第三人称：史莱姆块蹦床，开心起飞</b><br><code>tp_slime_trampoline</code></sub> |
+| <img src="output/batch9/fpv_ocean_ruins_drowned.png" alt="第一人称：海底废墟持三叉戟战溺尸" width="480"><br><sub><b>第一人称：海底废墟持三叉戟战溺尸</b><br><code>fpv_ocean_ruins_drowned</code></sub> |  |
 
 ### 🌾 Batch 10 · Hearth & Harvest（7 张）
 
@@ -190,10 +193,10 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 
 | | |
 | :---: | :---: |
-| <img src="output/tp_farm_sunrise_harvest.png" alt="第三人称：日出麦田收割，铁傀儡守望" width="480"><br><sub><b>第三人称：日出麦田收割，铁傀儡守望</b><br><code>tp_farm_sunrise_harvest</code></sub> | <img src="output/sp_bakery_kitchen.png" alt="第二人称：以顾客视角接过初音烤的南瓜派" width="480"><br><sub><b>第二人称：以顾客视角接过初音烤的南瓜派</b><br><code>sp_bakery_kitchen</code></sub> |
-| <img src="output/tp_trading_hall.png" alt="第三人称：村庄交易大厅用绿宝石换书" width="480"><br><sub><b>第三人称：村庄交易大厅用绿宝石换书</b><br><code>tp_trading_hall</code></sub> | <img src="output/tp_storage_room.png" alt="第三人称：整理满墙箱子与展示框的仓库" width="480"><br><sub><b>第三人称：整理满墙箱子与展示框的仓库</b><br><code>tp_storage_room</code></sub> |
-| <img src="output/tp_trophy_room.png" alt="第三人称：战利品陈列室，龙蛋与下界之星" width="480"><br><sub><b>第三人称：战利品陈列室，龙蛋与下界之星</b><br><code>tp_trophy_room</code></sub> | <img src="output/fpv_smithing_table.png" alt="第一人称：锻造台把下界合金锭镶上钻石胸甲" width="480"><br><sub><b>第一人称：锻造台把下界合金锭镶上钻石胸甲</b><br><code>fpv_smithing_table</code></sub> |
-| <img src="output/tp_sunflower_golden_hour.png" alt="第三人称：金色时刻的向日葵平原" width="480"><br><sub><b>第三人称：金色时刻的向日葵平原</b><br><code>tp_sunflower_golden_hour</code></sub> |  |
+| <img src="output/batch10/tp_farm_sunrise_harvest.png" alt="第三人称：日出麦田收割，铁傀儡守望" width="480"><br><sub><b>第三人称：日出麦田收割，铁傀儡守望</b><br><code>tp_farm_sunrise_harvest</code></sub> | <img src="output/batch10/sp_bakery_kitchen.png" alt="第二人称：以顾客视角接过初音烤的南瓜派" width="480"><br><sub><b>第二人称：以顾客视角接过初音烤的南瓜派</b><br><code>sp_bakery_kitchen</code></sub> |
+| <img src="output/batch10/tp_trading_hall.png" alt="第三人称：村庄交易大厅用绿宝石换书" width="480"><br><sub><b>第三人称：村庄交易大厅用绿宝石换书</b><br><code>tp_trading_hall</code></sub> | <img src="output/batch10/tp_storage_room.png" alt="第三人称：整理满墙箱子与展示框的仓库" width="480"><br><sub><b>第三人称：整理满墙箱子与展示框的仓库</b><br><code>tp_storage_room</code></sub> |
+| <img src="output/batch10/tp_trophy_room.png" alt="第三人称：战利品陈列室，龙蛋与下界之星" width="480"><br><sub><b>第三人称：战利品陈列室，龙蛋与下界之星</b><br><code>tp_trophy_room</code></sub> | <img src="output/batch10/fpv_smithing_table.png" alt="第一人称：锻造台把下界合金锭镶上钻石胸甲" width="480"><br><sub><b>第一人称：锻造台把下界合金锭镶上钻石胸甲</b><br><code>fpv_smithing_table</code></sub> |
+| <img src="output/batch10/tp_sunflower_golden_hour.png" alt="第三人称：金色时刻的向日葵平原" width="480"><br><sub><b>第三人称：金色时刻的向日葵平原</b><br><code>tp_sunflower_golden_hour</code></sub> |  |
 
 ### 🌼 Batch 11 · Field Days & Small Joys（6 张）
 
@@ -203,9 +206,9 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 
 | | |
 | :---: | :---: |
-| <img src="output/tp_meadow_clouds.png" alt="第三人称：草甸花丛仰躺看云" width="480"><br><sub><b>第三人称：草甸花丛仰躺看云</b><br><code>tp_meadow_clouds</code></sub> | <img src="output/tp_old_growth_taiga.png" alt="第三人称：原始松木针叶林采甜浆果" width="480"><br><sub><b>第三人称：原始松木针叶林采甜浆果</b><br><code>tp_old_growth_taiga</code></sub> |
-| <img src="output/sp_wolf_armor_pov.png" alt="第二人称：以狼的视角看初音给穿狼铠" width="480"><br><sub><b>第二人称：以狼的视角看初音给穿狼铠</b><br><code>sp_wolf_armor_pov</code></sub> | <img src="output/fpv_honey_harvest.png" alt="第一人称：蜂巢下剪蜜脾收蜂蜜" width="480"><br><sub><b>第一人称：蜂巢下剪蜜脾收蜂蜜</b><br><code>fpv_honey_harvest</code></sub> |
-| <img src="output/fpv_cartography_table.png" alt="第一人称：制图台前看藏宝图与指南针" width="480"><br><sub><b>第一人称：制图台前看藏宝图与指南针</b><br><code>fpv_cartography_table</code></sub> | <img src="output/tp_fireworks_festival.png" alt="第三人称：湖畔码头放烟花庆典" width="480"><br><sub><b>第三人称：湖畔码头放烟花庆典</b><br><code>tp_fireworks_festival</code></sub> |
+| <img src="output/batch11/tp_meadow_clouds.png" alt="第三人称：草甸花丛仰躺看云" width="480"><br><sub><b>第三人称：草甸花丛仰躺看云</b><br><code>tp_meadow_clouds</code></sub> | <img src="output/batch11/tp_old_growth_taiga.png" alt="第三人称：原始松木针叶林采甜浆果" width="480"><br><sub><b>第三人称：原始松木针叶林采甜浆果</b><br><code>tp_old_growth_taiga</code></sub> |
+| <img src="output/batch11/sp_wolf_armor_pov.png" alt="第二人称：以狼的视角看初音给穿狼铠" width="480"><br><sub><b>第二人称：以狼的视角看初音给穿狼铠</b><br><code>sp_wolf_armor_pov</code></sub> | <img src="output/batch11/fpv_honey_harvest.png" alt="第一人称：蜂巢下剪蜜脾收蜂蜜" width="480"><br><sub><b>第一人称：蜂巢下剪蜜脾收蜂蜜</b><br><code>fpv_honey_harvest</code></sub> |
+| <img src="output/batch11/fpv_cartography_table.png" alt="第一人称：制图台前看藏宝图与指南针" width="480"><br><sub><b>第一人称：制图台前看藏宝图与指南针</b><br><code>fpv_cartography_table</code></sub> | <img src="output/batch11/tp_fireworks_festival.png" alt="第三人称：湖畔码头放烟花庆典" width="480"><br><sub><b>第三人称：湖畔码头放烟花庆典</b><br><code>tp_fireworks_festival</code></sub> |
 
 ### 🎯 Batch 12 · Dungeons & Contraptions（7 张）
 
@@ -215,10 +218,10 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 
 | | |
 | :---: | :---: |
-| <img src="output/fpv_dungeon_chest.png" alt="第一人称：地牢刷怪笼旁伸手开箱" width="480"><br><sub><b>第一人称：地牢刷怪笼旁伸手开箱</b><br><code>fpv_dungeon_chest</code></sub> | <img src="output/fpv_archery_range.png" alt="第一人称：森林靶场拉弓射靶" width="480"><br><sub><b>第一人称：森林靶场拉弓射靶</b><br><code>fpv_archery_range</code></sub> |
-| <img src="output/tp_bubble_column.png" alt="第三人称：玻璃气泡柱电梯升上海底基地" width="480"><br><sub><b>第三人称：玻璃气泡柱电梯升上海底基地</b><br><code>tp_bubble_column</code></sub> | <img src="output/tp_phantom_night_ocean.png" alt="第三人称：满月海面小船上挥剑挡幻翼" width="480"><br><sub><b>第三人称：满月海面小船上挥剑挡幻翼</b><br><code>tp_phantom_night_ocean</code></sub> |
-| <img src="output/tp_dragon_egg_altar.png" alt="第三人称：末地返回传送门安放龙蛋" width="480"><br><sub><b>第三人称：末地返回传送门安放龙蛋</b><br><code>tp_dragon_egg_altar</code></sub> | <img src="output/sp_pig_race_pov.png" alt="第二人称：以骑猪村民视角看初音飙猪" width="480"><br><sub><b>第二人称：以骑猪村民视角看初音飙猪</b><br><code>sp_pig_race_pov</code></sub> |
-| <img src="output/tp_ruined_portal.png" alt="第三人称：黄昏废弃传送门与紫色光晕" width="480"><br><sub><b>第三人称：黄昏废弃传送门与紫色光晕</b><br><code>tp_ruined_portal</code></sub> |  |
+| <img src="output/batch12/fpv_dungeon_chest.png" alt="第一人称：地牢刷怪笼旁伸手开箱" width="480"><br><sub><b>第一人称：地牢刷怪笼旁伸手开箱</b><br><code>fpv_dungeon_chest</code></sub> | <img src="output/batch12/fpv_archery_range.png" alt="第一人称：森林靶场拉弓射靶" width="480"><br><sub><b>第一人称：森林靶场拉弓射靶</b><br><code>fpv_archery_range</code></sub> |
+| <img src="output/batch12/tp_bubble_column.png" alt="第三人称：玻璃气泡柱电梯升上海底基地" width="480"><br><sub><b>第三人称：玻璃气泡柱电梯升上海底基地</b><br><code>tp_bubble_column</code></sub> | <img src="output/batch12/tp_phantom_night_ocean.png" alt="第三人称：满月海面小船上挥剑挡幻翼" width="480"><br><sub><b>第三人称：满月海面小船上挥剑挡幻翼</b><br><code>tp_phantom_night_ocean</code></sub> |
+| <img src="output/batch12/tp_dragon_egg_altar.png" alt="第三人称：末地返回传送门安放龙蛋" width="480"><br><sub><b>第三人称：末地返回传送门安放龙蛋</b><br><code>tp_dragon_egg_altar</code></sub> | <img src="output/batch12/sp_pig_race_pov.png" alt="第二人称：以骑猪村民视角看初音飙猪" width="480"><br><sub><b>第二人称：以骑猪村民视角看初音飙猪</b><br><code>sp_pig_race_pov</code></sub> |
+| <img src="output/batch12/tp_ruined_portal.png" alt="第三人称：黄昏废弃传送门与紫色光晕" width="480"><br><sub><b>第三人称：黄昏废弃传送门与紫色光晕</b><br><code>tp_ruined_portal</code></sub> |  |
 
 ### 🌅 Batch 13 · Golden Hour Finale（6 张）
 
@@ -228,9 +231,9 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 
 | | |
 | :---: | :---: |
-| <img src="output/tp_cloud_sea_sunrise.png" alt="第三人称：云海之上山巅迎日出" width="480"><br><sub><b>第三人称：云海之上山巅迎日出</b><br><code>tp_cloud_sea_sunrise</code></sub> | <img src="output/tp_mine_exit_sunrise.png" alt="第三人称：带着钻石走出矿洞迎朝阳" width="480"><br><sub><b>第三人称：带着钻石走出矿洞迎朝阳</b><br><code>tp_mine_exit_sunrise</code></sub> |
-| <img src="output/fpv_minecart_ride.png" alt="第一人称：乘矿车穿过矿洞隧道" width="480"><br><sub><b>第一人称：乘矿车穿过矿洞隧道</b><br><code>fpv_minecart_ride</code></sub> | <img src="output/tp_jungle_waterfall.png" alt="第三人称：丛林瀑布水潭与彩虹" width="480"><br><sub><b>第三人称：丛林瀑布水潭与彩虹</b><br><code>tp_jungle_waterfall</code></sub> |
-| <img src="output/tp_coastal_lighthouse.png" alt="第三人称：海岸灯塔阳台与信标光柱" width="480"><br><sub><b>第三人称：海岸灯塔阳台与信标光柱</b><br><code>tp_coastal_lighthouse</code></sub> | <img src="output/sp_sandcastle_pov.png" alt="第二人称：以海龟视角看初音堆沙堡" width="480"><br><sub><b>第二人称：以海龟视角看初音堆沙堡</b><br><code>sp_sandcastle_pov</code></sub> |
+| <img src="output/batch13/tp_cloud_sea_sunrise.png" alt="第三人称：云海之上山巅迎日出" width="480"><br><sub><b>第三人称：云海之上山巅迎日出</b><br><code>tp_cloud_sea_sunrise</code></sub> | <img src="output/batch13/tp_mine_exit_sunrise.png" alt="第三人称：带着钻石走出矿洞迎朝阳" width="480"><br><sub><b>第三人称：带着钻石走出矿洞迎朝阳</b><br><code>tp_mine_exit_sunrise</code></sub> |
+| <img src="output/batch13/fpv_minecart_ride.png" alt="第一人称：乘矿车穿过矿洞隧道" width="480"><br><sub><b>第一人称：乘矿车穿过矿洞隧道</b><br><code>fpv_minecart_ride</code></sub> | <img src="output/batch13/tp_jungle_waterfall.png" alt="第三人称：丛林瀑布水潭与彩虹" width="480"><br><sub><b>第三人称：丛林瀑布水潭与彩虹</b><br><code>tp_jungle_waterfall</code></sub> |
+| <img src="output/batch13/tp_coastal_lighthouse.png" alt="第三人称：海岸灯塔阳台与信标光柱" width="480"><br><sub><b>第三人称：海岸灯塔阳台与信标光柱</b><br><code>tp_coastal_lighthouse</code></sub> | <img src="output/batch13/sp_sandcastle_pov.png" alt="第二人称：以海龟视角看初音堆沙堡" width="480"><br><sub><b>第二人称：以海龟视角看初音堆沙堡</b><br><code>sp_sandcastle_pov</code></sub> |
 
 ## 📜 说明与免责声明
 

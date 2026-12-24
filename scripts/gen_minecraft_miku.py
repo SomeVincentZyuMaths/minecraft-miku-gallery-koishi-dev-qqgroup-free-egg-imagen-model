@@ -181,9 +181,11 @@ def main() -> int:
                 if result.get("b64_json"):
                     img = base64.b64decode(result["b64_json"])
                     suffix = "" if len(data.get("data", [])) == 1 else f"_{i}"
-                    out = OUT_DIR / f"{name}{suffix}.png"
+                    batch_dir = OUT_DIR / f"batch{batch.get('batch')}"
+                    batch_dir.mkdir(parents=True, exist_ok=True)
+                    out = batch_dir / f"{name}{suffix}.png"
                     out.write_bytes(img)
-                    entry["file"] = out.name
+                    entry["file"] = out.relative_to(OUT_DIR).as_posix()
                     entry["bytes"] = len(img)
                     print(f"    saved {out} ({len(img)} bytes)")
                 elif result.get("url"):

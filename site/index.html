@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minecraft × 初音未来 · AI 生图画廊</title>
+  <meta name="description" content="Minecraft × 初音未来 AI 生图画廊：100 张图片，按 13 个 Batch 分组，支持第一、第二、第三人称筛选与单张查看。">
+  <meta name="theme-color" content="#061018">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#gallery">跳到画廊</a>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-top">
+        <span class="pixel-badge">AI GALLERY · MINECRAFT</span>
+        <a class="repo-link" id="repoLink" target="_blank" rel="noopener">GitHub 仓库 ↗</a>
+      </div>
+      <h1 class="hero-title">Minecraft <span class="x">×</span> 初音未来</h1>
+      <p class="hero-sub" id="heroSub">AI 生图画廊 · 100 张方块世界里的初音未来</p>
+      <p class="hero-source" id="modelSource"></p>
+      <div class="stats" id="stats" aria-label="图集统计"></div>
+    </div>
+  </header>
+
+  <div class="toolbar-wrap">
+    <div class="toolbar" role="region" aria-label="筛选与搜索">
+      <div class="batch-nav" id="batchNav" role="tablist" aria-label="按 Batch 筛选"></div>
+      <div class="filters">
+        <div class="persp-tabs" id="perspTabs" role="group" aria-label="按机位筛选"></div>
+        <label class="search-box" for="searchInput">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="搜索标题 / 代码名 / 提示词…" autocomplete="off" spellcheck="false" aria-label="搜索图片">
+          <button id="clearSearch" class="clear-search" type="button" aria-label="清空搜索" hidden>✕</button>
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <main id="gallery" class="gallery" aria-live="polite"></main>
+  <div id="emptyState" class="empty" hidden>
+    <div class="empty-icon" aria-hidden="true">🧊</div>
+    <p>没有符合条件的图片</p>
+    <button id="resetFilters" class="btn primary" type="button">重置筛选</button>
+  </div>
+
+  <footer class="footer">
+    <p>所有图片均由 AI 生成，仅用于学习、欣赏与演示；与 Minecraft（Mojang / Microsoft）及初音未来（Crypton Future Media）官方无关。</p>
+    <p>
+      <span id="footerSource"></span>
+      <span class="dot">·</span>
+      <a id="footerRepo" target="_blank" rel="noopener">GitHub 仓库</a>
+    </p>
+  </footer>
+
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lbCaption">
+    <div class="lb-backdrop" data-close></div>
+    <div class="lb-shell">
+      <div class="lb-top">
+        <div class="lb-title"><span id="lbBatch"></span><span class="lb-dot">·</span><span id="lbCounter"></span></div>
+        <button class="icon-btn" id="lbClose" type="button" aria-label="关闭 (Esc)">✕</button>
+      </div>
+      <button class="lb-nav prev" id="lbPrev" type="button" aria-label="上一张 (←)">‹</button>
+      <div class="lb-stage" id="lbStage">
+        <div class="lb-loading" id="lbLoading">加载原图中…</div>
+        <img id="lbImage" alt="" draggable="false">
+      </div>
+      <button class="lb-nav next" id="lbNext" type="button" aria-label="下一张 (→)">›</button>
+      <div class="lb-info">
+        <div class="lb-caption-row">
+          <div class="lb-caption-main">
+            <div class="lb-caption" id="lbCaption"></div>
+            <div class="lb-meta">
+              <code id="lbName"></code>
+              <span id="lbPersp" class="pill"></span>
+              <span id="lbModel" class="pill subtle"></span>
+            </div>
+          </div>
+          <div class="lb-actions">
+            <a id="lbOriginal" class="btn" target="_blank" rel="noopener">打开原图 ↗</a>
+            <button id="lbCopyPrompt" class="btn" type="button">复制提示词</button>
+          </div>
+        </div>
+        <details class="lb-prompt" id="lbPromptBox">
+          <summary>查看提示词</summary>
+          <p id="lbPrompt"></p>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

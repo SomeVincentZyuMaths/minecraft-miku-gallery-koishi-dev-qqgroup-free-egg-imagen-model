@@ -20,7 +20,7 @@
       },
       "total_tokens": 381
     },
-    "file": "voxel_miku_meadow.png",
+    "file": "batch1/voxel_miku_meadow.png",
     "bytes": 2486629
   },
   {
@@ -44,7 +44,7 @@
       },
       "total_tokens": 372
     },
-    "file": "anime_miku_concert.png",
+    "file": "batch1/anime_miku_concert.png",
     "bytes": 2243160
   },
   {
@@ -68,7 +68,7 @@
       },
       "total_tokens": 1439
     },
-    "file": "isometric_diorama.png",
+    "file": "batch1/isometric_diorama.png",
     "bytes": 2627870
   },
   {
@@ -92,7 +92,7 @@
       },
       "total_tokens": 545
     },
-    "file": "pixel_portrait.png",
+    "file": "batch1/pixel_portrait.png",
     "bytes": 1862313
   },
   {
@@ -116,7 +116,7 @@
       },
       "total_tokens": 1231
     },
-    "file": "ghast_ride.png",
+    "file": "batch1/ghast_ride.png",
     "bytes": 2471394
   },
   {
@@ -140,7 +140,7 @@
       },
       "total_tokens": 668
     },
-    "file": "redstone_music_box.png",
+    "file": "batch1/redstone_music_box.png",
     "bytes": 2291847
   },
   {
@@ -164,7 +164,7 @@
       },
       "total_tokens": 396
     },
-    "file": "tp_farm_sunrise_harvest.png",
+    "file": "batch10/tp_farm_sunrise_harvest.png",
     "bytes": 2234581
   },
   {
@@ -188,7 +188,7 @@
       },
       "total_tokens": 635
     },
-    "file": "sp_bakery_kitchen.png",
+    "file": "batch10/sp_bakery_kitchen.png",
     "bytes": 1995541
   },
   {
@@ -212,7 +212,7 @@
       },
       "total_tokens": 1248
     },
-    "file": "tp_trading_hall.png",
+    "file": "batch10/tp_trading_hall.png",
     "bytes": 2139031
   },
   {
@@ -236,7 +236,7 @@
       },
       "total_tokens": 1257
     },
-    "file": "tp_storage_room.png",
+    "file": "batch10/tp_storage_room.png",
     "bytes": 2098475
   },
   {
@@ -260,7 +260,7 @@
       },
       "total_tokens": 621
     },
-    "file": "tp_trophy_room.png",
+    "file": "batch10/tp_trophy_room.png",
     "bytes": 2045646
   },
   {
@@ -284,7 +284,7 @@
       },
       "total_tokens": 1260
     },
-    "file": "fpv_smithing_table.png",
+    "file": "batch10/fpv_smithing_table.png",
     "bytes": 1888167
   },
   {
@@ -308,7 +308,7 @@
       },
       "total_tokens": 386
     },
-    "file": "tp_sunflower_golden_hour.png",
+    "file": "batch10/tp_sunflower_golden_hour.png",
     "bytes": 2026304
   },
   {
@@ -332,7 +332,7 @@
       },
       "total_tokens": 391
     },
-    "file": "tp_meadow_clouds.png",
+    "file": "batch11/tp_meadow_clouds.png",
     "bytes": 2378518
   },
   {
@@ -356,7 +356,7 @@
       },
       "total_tokens": 399
     },
-    "file": "tp_old_growth_taiga.png",
+    "file": "batch11/tp_old_growth_taiga.png",
     "bytes": 2073784
   },
   {
@@ -380,7 +380,7 @@
       },
       "total_tokens": 631
     },
-    "file": "sp_wolf_armor_pov.png",
+    "file": "batch11/sp_wolf_armor_pov.png",
     "bytes": 1927485
   },
   {
@@ -404,7 +404,7 @@
       },
       "total_tokens": 611
     },
-    "file": "fpv_honey_harvest.png",
+    "file": "batch11/fpv_honey_harvest.png",
     "bytes": 2203938
   },
   {
@@ -428,7 +428,7 @@
       },
       "total_tokens": 605
     },
-    "file": "fpv_cartography_table.png",
+    "file": "batch11/fpv_cartography_table.png",
     "bytes": 2039897
   },
   {
@@ -452,7 +452,7 @@
       },
       "total_tokens": 389
     },
-    "file": "tp_fireworks_festival.png",
+    "file": "batch11/tp_fireworks_festival.png",
     "bytes": 2370586
   },
   {
@@ -476,7 +476,7 @@
       },
       "total_tokens": 1252
     },
-    "file": "fpv_dungeon_chest.png",
+    "file": "batch12/fpv_dungeon_chest.png",
     "bytes": 1796867
   },
   {
@@ -500,7 +500,7 @@
       },
       "total_tokens": 604
     },
-    "file": "fpv_archery_range.png",
+    "file": "batch12/fpv_archery_range.png",
     "bytes": 2029186
   },
   {
@@ -524,7 +524,7 @@
       },
       "total_tokens": 554
     },
-    "file": "tp_bubble_column.png",
+    "file": "batch12/tp_bubble_column.png",
     "bytes": 2317448
   },
   {
@@ -548,7 +548,7 @@
       },
       "total_tokens": 1256
     },
-    "file": "tp_phantom_night_ocean.png",
+    "file": "batch12/tp_phantom_night_ocean.png",
     "bytes": 1905577
   },
   {
@@ -572,7 +572,7 @@
       },
       "total_tokens": 1246
     },
-    "file": "tp_dragon_egg_altar.png",
+    "file": "batch12/tp_dragon_egg_altar.png",
     "bytes": 2057872
   },
   {
@@ -596,7 +596,7 @@
       },
       "total_tokens": 633
     },
-    "file": "sp_pig_race_pov.png",
+    "file": "batch12/sp_pig_race_pov.png",
     "bytes": 2054584
   },
   {
@@ -620,7 +620,7 @@
       },
       "total_tokens": 398
     },
-    "file": "tp_ruined_portal.png",
+    "file": "batch12/tp_ruined_portal.png",
     "bytes": 2084570
   },
   {
@@ -644,7 +644,7 @@
       },
       "total_tokens": 606
     },
-    "file": "tp_cloud_sea_sunrise.png",
+    "file": "batch13/tp_cloud_sea_sunrise.png",
     "bytes": 2029127
   },
   {
@@ -668,7 +668,7 @@
       },
       "total_tokens": 614
     },
-    "file": "tp_mine_exit_sunrise.png",
+    "file": "batch13/tp_mine_exit_sunrise.png",
     "bytes": 2019471
   },
   {
@@ -692,7 +692,7 @@
       },
       "total_tokens": 1259
     },
-    "file": "fpv_minecart_ride.png",
+    "file": "batch13/fpv_minecart_ride.png",
     "bytes": 1820136
   },
   {
@@ -716,7 +716,7 @@
       },
       "total_tokens": 694
     },
-    "file": "tp_jungle_waterfall.png",
+    "file": "batch13/tp_jungle_waterfall.png",
     "bytes": 2713154
   },
   {
@@ -740,7 +740,7 @@
       },
       "total_tokens": 612
     },
-    "file": "tp_coastal_lighthouse.png",
+    "file": "batch13/tp_coastal_lighthouse.png",
     "bytes": 2170010
   },
   {
@@ -764,7 +764,7 @@
       },
       "total_tokens": 651
     },
-    "file": "sp_sandcastle_pov.png",
+    "file": "batch13/sp_sandcastle_pov.png",
     "bytes": 2082617
   },
   {
@@ -788,7 +788,7 @@
       },
       "total_tokens": 391
     },
-    "file": "fpv_holding_leek.png",
+    "file": "batch2/fpv_holding_leek.png",
     "bytes": 2291001
   },
   {
@@ -812,7 +812,7 @@
       },
       "total_tokens": 1240
     },
-    "file": "fpv_concert_crowd.png",
+    "file": "batch2/fpv_concert_crowd.png",
     "bytes": 2264272
   },
   {
@@ -836,7 +836,7 @@
       },
       "total_tokens": 1240
     },
-    "file": "fpv_mining_torch.png",
+    "file": "batch2/fpv_mining_torch.png",
     "bytes": 1782029
   },
   {
@@ -860,7 +860,7 @@
       },
       "total_tokens": 369
     },
-    "file": "fpv_holding_hands.png",
+    "file": "batch2/fpv_holding_hands.png",
     "bytes": 2055738
   },
   {
@@ -884,7 +884,7 @@
       },
       "total_tokens": 1242
     },
-    "file": "tp_elytra_flight.png",
+    "file": "batch2/tp_elytra_flight.png",
     "bytes": 2556939
   },
   {
@@ -908,7 +908,7 @@
       },
       "total_tokens": 1240
     },
-    "file": "tp_minecart_side.png",
+    "file": "batch2/tp_minecart_side.png",
     "bytes": 1915259
   },
   {
@@ -932,7 +932,7 @@
       },
       "total_tokens": 593
     },
-    "file": "tp_ender_dragon_low_angle.png",
+    "file": "batch2/tp_ender_dragon_low_angle.png",
     "bytes": 1907330
   },
   {
@@ -956,7 +956,7 @@
       },
       "total_tokens": 1227
     },
-    "file": "tp_aerial_build.png",
+    "file": "batch2/tp_aerial_build.png",
     "bytes": 3056405
   },
   {
@@ -980,7 +980,7 @@
       },
       "total_tokens": 603
     },
-    "file": "mushroom_island_fpv.png",
+    "file": "batch3/mushroom_island_fpv.png",
     "bytes": 1951790
   },
   {
@@ -1004,7 +1004,7 @@
       },
       "total_tokens": 385
     },
-    "file": "nether_strider_tp.png",
+    "file": "batch3/nether_strider_tp.png",
     "bytes": 1973234
   },
   {
@@ -1028,7 +1028,7 @@
       },
       "total_tokens": 613
     },
-    "file": "deep_dark_ancient_city.png",
+    "file": "batch3/deep_dark_ancient_city.png",
     "bytes": 1613828
   },
   {
@@ -1052,7 +1052,7 @@
       },
       "total_tokens": 595
     },
-    "file": "snowy_taiga_aurora.png",
+    "file": "batch3/snowy_taiga_aurora.png",
     "bytes": 2261893
   },
   {
@@ -1076,7 +1076,7 @@
       },
       "total_tokens": 606
     },
-    "file": "coral_reef_fpv.png",
+    "file": "batch3/coral_reef_fpv.png",
     "bytes": 2177832
   },
   {
@@ -1100,7 +1100,7 @@
       },
       "total_tokens": 592
     },
-    "file": "badlands_mesa_tp.png",
+    "file": "batch3/badlands_mesa_tp.png",
     "bytes": 1883734
   },
   {
@@ -1124,7 +1124,7 @@
       },
       "total_tokens": 381
     },
-    "file": "bamboo_jungle_tp.png",
+    "file": "batch3/bamboo_jungle_tp.png",
     "bytes": 2542274
   },
   {
@@ -1148,7 +1148,7 @@
       },
       "total_tokens": 598
     },
-    "file": "pale_garden_tp.png",
+    "file": "batch3/pale_garden_tp.png",
     "bytes": 1631867
   },
   {
@@ -1172,7 +1172,7 @@
       },
       "total_tokens": 1241
     },
-    "file": "trial_chamber_fpv.png",
+    "file": "batch3/trial_chamber_fpv.png",
     "bytes": 1917295
   },
   {
@@ -1196,7 +1196,7 @@
       },
       "total_tokens": 1245
     },
-    "file": "swamp_boat_dusk.png",
+    "file": "batch3/swamp_boat_dusk.png",
     "bytes": 1837918
   },
   {
@@ -1220,7 +1220,7 @@
       },
       "total_tokens": 598
     },
-    "file": "nether_portal_exit.png",
+    "file": "batch4/nether_portal_exit.png",
     "bytes": 2159323
   },
   {
@@ -1244,7 +1244,7 @@
       },
       "total_tokens": 598
     },
-    "file": "fpv_fishing_sunrise.png",
+    "file": "batch4/fpv_fishing_sunrise.png",
     "bytes": 2014364
   },
   {
@@ -1268,7 +1268,7 @@
       },
       "total_tokens": 593
     },
-    "file": "tp_village_market.png",
+    "file": "batch4/tp_village_market.png",
     "bytes": 2203762
   },
   {
@@ -1292,7 +1292,7 @@
       },
       "total_tokens": 378
     },
-    "file": "tp_ice_boat_race.png",
+    "file": "batch4/tp_ice_boat_race.png",
     "bytes": 2106909
   },
   {
@@ -1316,7 +1316,7 @@
       },
       "total_tokens": 594
     },
-    "file": "tp_bee_meadow.png",
+    "file": "batch4/tp_bee_meadow.png",
     "bytes": 2218999
   },
   {
@@ -1340,7 +1340,7 @@
       },
       "total_tokens": 591
     },
-    "file": "tp_woodland_mansion.png",
+    "file": "batch4/tp_woodland_mansion.png",
     "bytes": 1737356
   },
   {
@@ -1364,7 +1364,7 @@
       },
       "total_tokens": 1251
     },
-    "file": "fpv_redstone_lab.png",
+    "file": "batch4/fpv_redstone_lab.png",
     "bytes": 2209064
   },
   {
@@ -1388,7 +1388,7 @@
       },
       "total_tokens": 389
     },
-    "file": "tp_cozy_cabin_rain.png",
+    "file": "batch4/tp_cozy_cabin_rain.png",
     "bytes": 1880641
   },
   {
@@ -1412,7 +1412,7 @@
       },
       "total_tokens": 1255
     },
-    "file": "fpv_lush_cave.png",
+    "file": "batch5/fpv_lush_cave.png",
     "bytes": 2084545
   },
   {
@@ -1436,7 +1436,7 @@
       },
       "total_tokens": 1245
     },
-    "file": "tp_sky_rollercoaster.png",
+    "file": "batch5/tp_sky_rollercoaster.png",
     "bytes": 2355963
   },
   {
@@ -1460,7 +1460,7 @@
       },
       "total_tokens": 1254
     },
-    "file": "tp_wither_battle.png",
+    "file": "batch5/tp_wither_battle.png",
     "bytes": 2107520
   },
   {
@@ -1484,7 +1484,7 @@
       },
       "total_tokens": 1248
     },
-    "file": "tp_raid_village.png",
+    "file": "batch5/tp_raid_village.png",
     "bytes": 2206084
   },
   {
@@ -1508,7 +1508,7 @@
       },
       "total_tokens": 1244
     },
-    "file": "fpv_enchanting_table.png",
+    "file": "batch5/fpv_enchanting_table.png",
     "bytes": 1766252
   },
   {
@@ -1532,7 +1532,7 @@
       },
       "total_tokens": 595
     },
-    "file": "tp_archaeology_sniffer.png",
+    "file": "batch5/tp_archaeology_sniffer.png",
     "bytes": 1861329
   },
   {
@@ -1556,7 +1556,7 @@
       },
       "total_tokens": 385
     },
-    "file": "tp_pumpkin_patch.png",
+    "file": "batch5/tp_pumpkin_patch.png",
     "bytes": 2015940
   },
   {
@@ -1580,7 +1580,7 @@
       },
       "total_tokens": 591
     },
-    "file": "tp_giant_treehouse.png",
+    "file": "batch5/tp_giant_treehouse.png",
     "bytes": 2548256
   },
   {
@@ -1604,7 +1604,7 @@
       },
       "total_tokens": 398
     },
-    "file": "tp_stronghold_portal.png",
+    "file": "batch6/tp_stronghold_portal.png",
     "bytes": 1907764
   },
   {
@@ -1628,7 +1628,7 @@
       },
       "total_tokens": 1258
     },
-    "file": "fpv_desert_temple_trap.png",
+    "file": "batch6/fpv_desert_temple_trap.png",
     "bytes": 1954835
   },
   {
@@ -1652,7 +1652,7 @@
       },
       "total_tokens": 610
     },
-    "file": "tp_bastion_barter.png",
+    "file": "batch6/tp_bastion_barter.png",
     "bytes": 1925982
   },
   {
@@ -1676,7 +1676,7 @@
       },
       "total_tokens": 385
     },
-    "file": "tp_jungle_temple.png",
+    "file": "batch6/tp_jungle_temple.png",
     "bytes": 2516459
   },
   {
@@ -1700,7 +1700,7 @@
       },
       "total_tokens": 1237
     },
-    "file": "tp_ocean_monument.png",
+    "file": "batch6/tp_ocean_monument.png",
     "bytes": 2351375
   },
   {
@@ -1724,7 +1724,7 @@
       },
       "total_tokens": 598
     },
-    "file": "tp_amethyst_geode.png",
+    "file": "batch6/tp_amethyst_geode.png",
     "bytes": 2016292
   },
   {
@@ -1748,7 +1748,7 @@
       },
       "total_tokens": 1244
     },
-    "file": "tp_end_city.png",
+    "file": "batch6/tp_end_city.png",
     "bytes": 2095144
   },
   {
@@ -1772,7 +1772,7 @@
       },
       "total_tokens": 1240
     },
-    "file": "tp_mangrove_frogs.png",
+    "file": "batch6/tp_mangrove_frogs.png",
     "bytes": 2040554
   },
   {
@@ -1796,7 +1796,7 @@
       },
       "total_tokens": 614
     },
-    "file": "tp_creeper_standoff.png",
+    "file": "batch7/tp_creeper_standoff.png",
     "bytes": 2168894
   },
   {
@@ -1820,7 +1820,7 @@
       },
       "total_tokens": 396
     },
-    "file": "tp_campfire_stars.png",
+    "file": "batch7/tp_campfire_stars.png",
     "bytes": 2083390
   },
   {
@@ -1844,7 +1844,7 @@
       },
       "total_tokens": 379
     },
-    "file": "tp_windswept_horse.png",
+    "file": "batch7/tp_windswept_horse.png",
     "bytes": 2330148
   },
   {
@@ -1868,7 +1868,7 @@
       },
       "total_tokens": 596
     },
-    "file": "tp_blaze_fortress.png",
+    "file": "batch7/tp_blaze_fortress.png",
     "bytes": 2171984
   },
   {
@@ -1892,7 +1892,7 @@
       },
       "total_tokens": 1255
     },
-    "file": "fpv_brewing_stand.png",
+    "file": "batch7/fpv_brewing_stand.png",
     "bytes": 1804109
   },
   {
@@ -1916,7 +1916,7 @@
       },
       "total_tokens": 1253
     },
-    "file": "fpv_spyglass_stars.png",
+    "file": "batch7/fpv_spyglass_stars.png",
     "bytes": 1970791
   },
   {
@@ -1940,7 +1940,7 @@
       },
       "total_tokens": 610
     },
-    "file": "tp_glow_squid_lake.png",
+    "file": "batch7/tp_glow_squid_lake.png",
     "bytes": 2134513
   },
   {
@@ -1964,7 +1964,7 @@
       },
       "total_tokens": 690
     },
-    "file": "tp_turtle_hatching.png",
+    "file": "batch7/tp_turtle_hatching.png",
     "bytes": 2030523
   },
   {
@@ -1988,7 +1988,7 @@
       },
       "total_tokens": 608
     },
-    "file": "tp_shipwreck_map.png",
+    "file": "batch7/tp_shipwreck_map.png",
     "bytes": 2274520
   },
   {
@@ -2012,7 +2012,7 @@
       },
       "total_tokens": 691
     },
-    "file": "tp_baby_mobs_playground.png",
+    "file": "batch8/tp_baby_mobs_playground.png",
     "bytes": 2154659
   },
   {
@@ -2036,7 +2036,7 @@
       },
       "total_tokens": 613
     },
-    "file": "fpv_ice_fishing.png",
+    "file": "batch8/fpv_ice_fishing.png",
     "bytes": 1923933
   },
   {
@@ -2060,7 +2060,7 @@
       },
       "total_tokens": 393
     },
-    "file": "tp_powder_snow_mishap.png",
+    "file": "batch8/tp_powder_snow_mishap.png",
     "bytes": 2252905
   },
   {
@@ -2084,7 +2084,7 @@
       },
       "total_tokens": 611
     },
-    "file": "tp_beacon_pyramid.png",
+    "file": "batch8/tp_beacon_pyramid.png",
     "bytes": 2248489
   },
   {
@@ -2108,7 +2108,7 @@
       },
       "total_tokens": 1258
     },
-    "file": "tp_abandoned_mineshaft.png",
+    "file": "batch8/tp_abandoned_mineshaft.png",
     "bytes": 1892247
   },
   {
@@ -2132,7 +2132,7 @@
       },
       "total_tokens": 604
     },
-    "file": "tp_warped_forest_ender.png",
+    "file": "batch8/tp_warped_forest_ender.png",
     "bytes": 1905475
   },
   {
@@ -2156,7 +2156,7 @@
       },
       "total_tokens": 385
     },
-    "file": "tp_savanna_sunset.png",
+    "file": "batch8/tp_savanna_sunset.png",
     "bytes": 2081012
   },
   {
@@ -2180,7 +2180,7 @@
       },
       "total_tokens": 608
     },
-    "file": "tp_dripstone_cavern.png",
+    "file": "batch8/tp_dripstone_cavern.png",
     "bytes": 2295724
   },
   {
@@ -2204,7 +2204,7 @@
       },
       "total_tokens": 408
     },
-    "file": "tp_birch_forest_picnic.png",
+    "file": "batch8/tp_birch_forest_picnic.png",
     "bytes": 2244411
   },
   {
@@ -2228,7 +2228,7 @@
       },
       "total_tokens": 393
     },
-    "file": "tp_dark_forest_mushrooms.png",
+    "file": "batch8/tp_dark_forest_mushrooms.png",
     "bytes": 1757085
   },
   {
@@ -2252,7 +2252,7 @@
       },
       "total_tokens": 606
     },
-    "file": "tp_basalt_deltas_magma.png",
+    "file": "batch9/tp_basalt_deltas_magma.png",
     "bytes": 1945493
   },
   {
@@ -2276,7 +2276,7 @@
       },
       "total_tokens": 429
     },
-    "file": "sp_crimson_hoglin.png",
+    "file": "batch9/sp_crimson_hoglin.png",
     "bytes": 1896279
   },
   {
@@ -2300,7 +2300,7 @@
       },
       "total_tokens": 402
     },
-    "file": "tp_chorus_forest_end.png",
+    "file": "batch9/tp_chorus_forest_end.png",
     "bytes": 2045780
   },
   {
@@ -2324,7 +2324,7 @@
       },
       "total_tokens": 411
     },
-    "file": "tp_pillager_outpost_stealth.png",
+    "file": "batch9/tp_pillager_outpost_stealth.png",
     "bytes": 1828906
   },
   {
@@ -2348,7 +2348,7 @@
       },
       "total_tokens": 402
     },
-    "file": "tp_witch_hut_moon.png",
+    "file": "batch9/tp_witch_hut_moon.png",
     "bytes": 2029285
   },
   {
@@ -2372,7 +2372,7 @@
       },
       "total_tokens": 602
     },
-    "file": "tp_slime_trampoline.png",
+    "file": "batch9/tp_slime_trampoline.png",
     "bytes": 2162013
   },
   {
@@ -2396,7 +2396,7 @@
       },
       "total_tokens": 1256
     },
-    "file": "fpv_ocean_ruins_drowned.png",
+    "file": "batch9/fpv_ocean_ruins_drowned.png",
     "bytes": 1865152
   }
 ]

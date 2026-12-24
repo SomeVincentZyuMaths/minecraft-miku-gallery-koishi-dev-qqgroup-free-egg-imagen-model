@@ -1,0 +1,2534 @@
+{
+ "title": "Minecraft × 初音未来 · AI 生图画廊",
+ "subtitle": "用 AI 图像模型生成的 Minecraft 风格初音未来主题图集",
+ "repo": "https://github.com/SomeVincentZyuMaths/minecraft-miku-gallery-koishi-dev-qqgroup-free-egg-imagen-model",
+ "model": "gpt-image-2.6-sunburst",
+ "modelSource": "20261224 koishi 开发群（koishi dev QQ group）群友发放的免费鸡蛋生图模型（free egg imagen model）",
+ "total": 100,
+ "batchCount": 13,
+ "updated": "2026-12-24",
+ "perspectiveCounts": {
+  "first": 22,
+  "second": 5,
+  "third": 73
+ },
+ "batches": [
+  {
+   "batch": 1,
+   "title": "Scene & Stage",
+   "emoji": "🎤",
+   "intro": "首批场景与舞台，以第三人称为主，先确立 Minecraft × 初音未来的视觉基调。",
+   "count": 6,
+   "items": [
+    {
+     "name": "voxel_miku_meadow",
+     "caption": "樱花林草地上的方块初音，手举大葱",
+     "file": "output/batch1/voxel_miku_meadow.png",
+     "thumb": "thumbs/voxel_miku_meadow.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Minecraft screenshot, a cute blocky voxel Hatsune Miku character with long teal twin-tails built from cubes, standing in a bright grass-block meadow with cherry blossom trees, holding a pixelated leek, wearing her classic grey-and-teal outfit made of blocks, Minecraft shaders with soft sunlight and volumetric clouds, third-person view, crisp pixel textures, game screenshot style",
+     "usage": {
+      "input_tokens": 80,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 80
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 381
+     },
+     "bytes": 2486629
+    },
+    {
+     "name": "anime_miku_concert",
+     "caption": "钻石与红石块搭成的演唱会舞台",
+     "file": "output/batch1/anime_miku_concert.png",
+     "thumb": "thumbs/anime_miku_concert.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Hatsune Miku as a 3D Minecraft-style character on a stage made of diamond and redstone blocks, singing into a blocky microphone, giant pixel-art screen behind her, glowing redstone lamps and note blocks, crowd of blocky players, vibrant teal and magenta stage lighting, detailed Minecraft render, cinematic",
+     "usage": {
+      "input_tokens": 71,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 71
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 372
+     },
+     "bytes": 2243160
+    },
+    {
+     "name": "isometric_diorama",
+     "caption": "等距视角：初音头像造型的浮岛舞台",
+     "file": "output/batch1/isometric_diorama.png",
+     "thumb": "thumbs/isometric_diorama.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Isometric diorama of a Minecraft concert stage shaped like a giant Hatsune Miku head, blocky teal twin-tails waterfalls, note-block speakers, redstone lamp spotlights, tiny Minecraft players in the crowd, floating island with grass blocks, clean white background, toy-like voxel art, high detail",
+     "usage": {
+      "input_tokens": 67,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 67
+      },
+      "output_tokens": 1372,
+      "output_tokens_details": {
+       "image_tokens": 1372,
+       "text_tokens": 0
+      },
+      "total_tokens": 1439
+     },
+     "bytes": 2627870
+    },
+    {
+     "name": "pixel_portrait",
+     "caption": "樱花林中的像素风初音特写",
+     "file": "output/batch1/pixel_portrait.png",
+     "thumb": "thumbs/pixel_portrait.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Close-up portrait of Hatsune Miku reimagined as a Minecraft character, blocky cubic head with teal pixel twin-tails, big expressive teal pixel eyes, wearing a Minecraft diamond helmet and her signature grey collar with teal tie, standing in a cherry grove biome, bokeh voxel background, shader lighting, mixed anime and voxel style",
+     "usage": {
+      "input_tokens": 73,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 73
+      },
+      "output_tokens": 472,
+      "output_tokens_details": {
+       "image_tokens": 472,
+       "text_tokens": 0
+      },
+      "total_tokens": 545
+     },
+     "bytes": 1862313
+    },
+    {
+     "name": "ghast_ride",
+     "caption": "骑着快乐恶魂飞跃夕阳下的方块世界",
+     "file": "output/batch1/ghast_ride.png",
+     "thumb": "thumbs/ghast_ride.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "A blocky Minecraft Hatsune Miku riding a giant happy ghast across a sunset sky, her long teal blocky twin-tails flowing in the wind, holding a leek like a wand, below a vast voxel world with a giant pixel art concert arena and note-block towers, cinematic Minecraft screenshot with shaders, warm orange and purple sky",
+     "usage": {
+      "input_tokens": 73,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 73
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1231
+     },
+     "bytes": 2471394
+    },
+    {
+     "name": "redstone_music_box",
+     "caption": "在橡木工坊里搭建红石点唱机",
+     "file": "output/batch1/redstone_music_box.png",
+     "thumb": "thumbs/redstone_music_box.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Minecraft Hatsune Miku building a huge redstone jukebox music machine in a cozy oak workshop, blocky teal twin-tails, wearing a crafting apron over her outfit, note blocks and redstone dust glowing on the floor, warm lantern light, isometric Minecraft scene, shader lighting, cute and detailed",
+     "usage": {
+      "input_tokens": 67,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 67
+      },
+      "output_tokens": 601,
+      "output_tokens_details": {
+       "image_tokens": 601,
+       "text_tokens": 0
+      },
+      "total_tokens": 668
+     },
+     "bytes": 2291847
+    }
+   ]
+  },
+  {
+   "batch": 2,
+   "title": "First-person & Third-person",
+   "emoji": "🎬",
+   "intro": "机位实验：第一人称（POV 手持物 + HUD）与第三人称多机位（跟随、侧拍、低角度、俯拍）。",
+   "count": 8,
+   "items": [
+    {
+     "name": "fpv_holding_leek",
+     "caption": "第一人称：手持大葱，初音回眸伸手",
+     "file": "output/batch2/fpv_holding_leek.png",
+     "thumb": "thumbs/fpv_holding_leek.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot, blocky right hand in the foreground holding a pixelated leek like a sword, Minecraft HUD at the bottom with hearts, hunger and hotbar, a blocky Hatsune Miku character with teal twin-tails standing on a cherry-grove path in front of the camera, turning around and smiling, reaching her blocky hand toward the viewer, shader lighting, petals in the air, bright daytime",
+     "usage": {
+      "input_tokens": 90,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 90
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 391
+     },
+     "bytes": 2291001
+    },
+    {
+     "name": "fpv_concert_crowd",
+     "caption": "第一人称：演唱会内场挥舞荧光棒",
+     "file": "output/batch2/fpv_concert_crowd.png",
+     "thumb": "thumbs/fpv_concert_crowd.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person view from inside a Minecraft concert crowd, the player's blocky hands in the foreground holding glowing teal glowsticks, in front a huge block stage where a blocky Hatsune Miku sings into a microphone, giant pixel-art screen behind her, glowing redstone lamps, note blocks and fireworks above the stage, teal and magenta lights, night sky, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 82,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 82
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1240
+     },
+     "bytes": 2264272
+    },
+    {
+     "name": "fpv_mining_torch",
+     "caption": "第一人称：矿洞里火把照明挖钻石",
+     "file": "output/batch2/fpv_mining_torch.png",
+     "thumb": "thumbs/fpv_mining_torch.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft POV inside a cozy cave mineshaft, left blocky hand holding a torch, right hand holding a diamond pickaxe, blocky Hatsune Miku with teal twin-tails wearing a miner helmet with a headlamp, mining diamond ore and smiling at the viewer, warm torchlight, rails and chests in the background, Minecraft HUD hotbar at the bottom",
+     "usage": {
+      "input_tokens": 82,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 82
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1240
+     },
+     "bytes": 1782029
+    },
+    {
+     "name": "fpv_holding_hands",
+     "caption": "第一人称：夕阳樱花林里牵手散步",
+     "file": "output/batch2/fpv_holding_hands.png",
+     "thumb": "thumbs/fpv_holding_hands.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot, the player's blocky hand in the foreground holding the blocky hand of Hatsune Miku, walking together through a cherry blossom grove at golden sunset, her long teal twin-tails trailing behind, pink petals falling, soft shader lighting, warm and romantic atmosphere, Minecraft HUD at the bottom",
+     "usage": {
+      "input_tokens": 68,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 68
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 369
+     },
+     "bytes": 2055738
+    },
+    {
+     "name": "tp_elytra_flight",
+     "caption": "第三人称：鞘翅飞越巨型初音像素画",
+     "file": "output/batch2/tp_elytra_flight.png",
+     "thumb": "thumbs/tp_elytra_flight.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person view from behind and slightly above, blocky Minecraft Hatsune Miku gliding through the sky with an elytra, firework boost trail behind her, long teal twin-tails streaming in the wind, below a vast blocky landscape with a giant pixel-art portrait of her face built on the ground, rivers, villages and cherry biomes, sunset clouds, cinematic Minecraft screenshot",
+     "usage": {
+      "input_tokens": 84,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 84
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1242
+     },
+     "bytes": 2556939
+    },
+    {
+     "name": "tp_minecart_side",
+     "caption": "第三人称：矿车侧拍，后挂一车大葱",
+     "file": "output/batch2/tp_minecart_side.png",
+     "thumb": "thumbs/tp_minecart_side.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person side tracking shot, blocky Minecraft Hatsune Miku riding in a minecart on powered rails through an underground tunnel, a second minecart full of pixelated leeks behind her, glowing redstone torches, lava falls and dripstone in the background, motion blur on the rails, teal glow on her twin-tails, dynamic action shot, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 82,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 82
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1240
+     },
+     "bytes": 1915259
+    },
+    {
+     "name": "tp_ender_dragon_low_angle",
+     "caption": "第三人称：末地低角度仰视末影龙",
+     "file": "output/batch2/tp_ender_dragon_low_angle.png",
+     "thumb": "thumbs/tp_ender_dragon_low_angle.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Low-angle third-person shot from behind, blocky Minecraft Hatsune Miku standing on an obsidian pillar in the End dimension, holding a pixelated leek like a sword up toward the sky, facing the Ender Dragon flying overhead, endermen watching in the distance, purple end crystals glowing, dramatic purple sky, epic boss battle composition, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 78,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 78
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 593
+     },
+     "bytes": 1907330
+    },
+    {
+     "name": "tp_aerial_build",
+     "caption": "第三人称：高空俯视建造中的巨型初音雕像",
+     "file": "output/batch2/tp_aerial_build.png",
+     "thumb": "thumbs/tp_aerial_build.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "High aerial third-person camera looking down at a Minecraft creative-mode player, blocky Hatsune Miku floating with a scaffold while building a giant blocky statue of herself in a grassy biome, villages, cherry grove, river and mountains around, build grid visible, shader lighting, daytime with soft clouds, creative mode HUD",
+     "usage": {
+      "input_tokens": 69,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 69
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1227
+     },
+     "bytes": 3056405
+    }
+   ]
+  },
+  {
+   "batch": 3,
+   "title": "Biomes Tour",
+   "emoji": "🌍",
+   "intro": "群系巡游：蘑菇岛、下界、深暗之域、雪针叶林、珊瑚礁、恶地、竹林、苍白之园、试炼密室、沼泽。",
+   "count": 10,
+   "items": [
+    {
+     "name": "mushroom_island_fpv",
+     "caption": "第一人称：蘑菇岛牵着哞菇散步",
+     "file": "output/batch3/mushroom_island_fpv.png",
+     "thumb": "thumbs/mushroom_island_fpv.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot on a mushroom island biome, blocky right hand in the foreground holding a lead attached to a happy mooshroom, giant red and brown mushroom trees, purple mycelium ground and stone shores, blocky Hatsune Miku with teal twin-tails walking beside the mooshroom and smiling, mycelium particles and soft shader lighting, HUD hotbar at the bottom, whimsical atmosphere",
+     "usage": {
+      "input_tokens": 88,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 88
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 603
+     },
+     "bytes": 1951790
+    },
+    {
+     "name": "nether_strider_tp",
+     "caption": "第三人称：下界岩浆湖上骑炽足兽",
+     "file": "output/batch3/nether_strider_tp.png",
+     "thumb": "thumbs/nether_strider_tp.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person side-angle shot, blocky Minecraft Hatsune Miku riding a strider across a glowing lava lake in the Nether, holding a warped fungus on a stick, her teal twin-tails glowing in the orange light, crimson forest biome with huge crimson fungi on the shore, a Nether fortress and bastion silhouette in the distance, floating embers, dramatic lava lighting, cinematic Minecraft screenshot",
+     "usage": {
+      "input_tokens": 84,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 84
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 385
+     },
+     "bytes": 1973234
+    },
+    {
+     "name": "deep_dark_ancient_city",
+     "caption": "第三人称：深暗之域潜行，监守者逼近",
+     "file": "output/batch3/deep_dark_ancient_city.png",
+     "thumb": "thumbs/deep_dark_ancient_city.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person over-the-shoulder shot, blocky Minecraft Hatsune Miku sneaking through a Deep Dark ancient city, holding a soul lantern that casts teal light, sculk sensors and a sculk shrieker glowing on the ground, dark stone ruins and candles, a huge Warden looming in the fog behind her with glowing teal soul core, tense atmosphere, volumetric fog, dark teal and black palette, Minecraft screenshot, HUD visible, low angle",
+     "usage": {
+      "input_tokens": 98,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 98
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 613
+     },
+     "bytes": 1613828
+    },
+    {
+     "name": "snowy_taiga_aurora",
+     "caption": "第三人称：雪针叶林极光下堆雪傀儡",
+     "file": "output/batch3/snowy_taiga_aurora.png",
+     "thumb": "thumbs/snowy_taiga_aurora.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Wide third-person shot, blocky Minecraft Hatsune Miku standing in a snowy taiga biome at night, wearing a cozy teal scarf, building a snow golem, spruce trees covered in snow, a wolf and fox nearby, frozen lake reflecting green and purple aurora borealis, warm lantern glow in the snow, falling snowflakes, shader lighting, cinematic Minecraft screenshot",
+     "usage": {
+      "input_tokens": 80,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 80
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 595
+     },
+     "bytes": 2261893
+    },
+    {
+     "name": "coral_reef_fpv",
+     "caption": "第一人称：珊瑚礁海底潜水",
+     "file": "output/batch3/coral_reef_fpv.png",
+     "thumb": "thumbs/coral_reef_fpv.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person underwater Minecraft screenshot, the player's blocky hand holding a trident in the foreground, swimming over a colorful coral reef biome, sea turtles, axolotls, tropical fish and glowing sea pickles, a conduit in the distance with a glowing aura, blocky Hatsune Miku with teal twin-tails diving beside the viewer and waving, sunbeams piercing the water, bubbles, HUD with oxygen bar visible",
+     "usage": {
+      "input_tokens": 91,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 91
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 606
+     },
+     "bytes": 2177832
+    },
+    {
+     "name": "badlands_mesa_tp",
+     "caption": "第三人称：恶地骑骆驼看日落",
+     "file": "output/batch3/badlands_mesa_tp.png",
+     "thumb": "thumbs/badlands_mesa_tp.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person tracking shot from the front-side, blocky Minecraft Hatsune Miku riding a camel through a Badlands mesa biome at golden sunset, layered orange and red terracotta mesas, desert temple silhouette on the horizon, cacti and dead bushes, dust particles in warm light, her teal twin-tails flowing in the wind, cinematic Minecraft screenshot with shaders",
+     "usage": {
+      "input_tokens": 77,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 77
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 592
+     },
+     "bytes": 1883734
+    },
+    {
+     "name": "bamboo_jungle_tp",
+     "caption": "第三人称：竹林里荡藤蔓，鹦鹉环绕",
+     "file": "output/batch3/bamboo_jungle_tp.png",
+     "thumb": "thumbs/bamboo_jungle_tp.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person shot from below, blocky Minecraft Hatsune Miku swinging on a vine through a bamboo jungle biome, colorful parrots flying around her, pandas munching bamboo on the ground, towering bamboo stalks, a mossy jungle temple and waterfall in the background, dappled sunlight through the canopy, lush green tones, dynamic action pose, Minecraft screenshot with shaders",
+     "usage": {
+      "input_tokens": 80,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 80
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 381
+     },
+     "bytes": 2542274
+    },
+    {
+     "name": "pale_garden_tp",
+     "caption": "第三人称：苍白之园浓雾中的嘎枝",
+     "file": "output/batch3/pale_garden_tp.png",
+     "thumb": "thumbs/pale_garden_tp.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person shot from behind at a slight distance, blocky Minecraft Hatsune Miku walking through the Pale Garden biome at dusk, pale oak trees with hanging pale moss, thick grey fog, desaturated eerie colors with her teal hair as the only vivid accent, a Creaking tree-like monster with glowing orange eyes watching from between the trunks, wooden lantern, haunting atmosphere, Minecraft screenshot",
+     "usage": {
+      "input_tokens": 83,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 83
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 598
+     },
+     "bytes": 1631867
+    },
+    {
+     "name": "trial_chamber_fpv",
+     "caption": "第一人称：试炼密室铜灯与旋风人",
+     "file": "output/batch3/trial_chamber_fpv.png",
+     "thumb": "thumbs/trial_chamber_fpv.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot inside a Trial Chamber, blocky hand holding a wind charge in the foreground, copper bulbs, copper grates, chiseled copper and a trial spawner vault glowing in front, a Breeze mob swirling with wind, blocky Hatsune Miku with teal twin-tails exploring beside the viewer and pointing forward, warm copper and teal lighting, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 83,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 83
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1241
+     },
+     "bytes": 1917295
+    },
+    {
+     "name": "swamp_boat_dusk",
+     "caption": "第三人称：薄暮沼泽里划船",
+     "file": "output/batch3/swamp_boat_dusk.png",
+     "thumb": "thumbs/swamp_boat_dusk.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person aerial-ish shot from behind, blocky Minecraft Hatsune Miku sitting in a wooden boat with a hanging lantern drifting through a misty swamp biome at dusk, lily pads, vines hanging from swamp oak trees, a witch hut on stilts in the background, slimes hopping and fireflies glowing, moonrise through the fog, calm eerie atmosphere, reflections on the water, shaders, Minecraft screenshot",
+     "usage": {
+      "input_tokens": 87,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 87
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1245
+     },
+     "bytes": 1837918
+    }
+   ]
+  },
+  {
+   "batch": 4,
+   "title": "Adventures & Slices of Life",
+   "emoji": "🧭",
+   "intro": "冒险与日常：传送门、钓鱼、村庄集市、蓝冰飙船、花海蜜蜂、林地府邸、红石实验室、雨夜小屋。",
+   "count": 8,
+   "items": [
+    {
+     "name": "nether_portal_exit",
+     "caption": "第三人称：从下界传送门走出，紫色粒子环绕",
+     "file": "output/batch4/nether_portal_exit.png",
+     "thumb": "thumbs/nether_portal_exit.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person front-side shot, blocky Minecraft Hatsune Miku stepping out of a glowing Nether portal in an oak forest clearing, black obsidian frame with swirling purple portal particles around her, her teal twin-tails glowing in the purple light, a ruined portal chest and gold blocks nearby, campfire and lanterns, lush green forest and sunset rays behind, cinematic Minecraft screenshot with shaders",
+     "usage": {
+      "input_tokens": 83,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 83
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 598
+     },
+     "bytes": 2159323
+    },
+    {
+     "name": "fpv_fishing_sunrise",
+     "caption": "第一人称：日出湖边钓鱼，初音坐在旁边",
+     "file": "output/batch4/fpv_fishing_sunrise.png",
+     "thumb": "thumbs/fpv_fishing_sunrise.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot at sunrise, blocky right hand holding a fishing rod with the line cast into a calm lake, bobber floating, blocky Hatsune Miku sitting on the wooden dock beside the viewer holding a bucket of cod and a leek, mist over the water, cherry trees and mountains in the background, golden sunrise reflection, HUD hotbar and hearts visible, relaxing atmosphere",
+     "usage": {
+      "input_tokens": 83,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 83
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 598
+     },
+     "bytes": 2014364
+    },
+    {
+     "name": "tp_village_market",
+     "caption": "第三人称：平原村庄集市用绿宝石交易",
+     "file": "output/batch4/tp_village_market.png",
+     "thumb": "thumbs/tp_village_market.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person medium shot, blocky Minecraft Hatsune Miku trading with villagers at a bustling plains village market, holding emeralds and a basket of bread and carrots, farmer villagers and a wandering trader with llamas, market stalls with striped awnings, lanterns, cobblestone well and farms, bright sunny day with shaders, lively cozy atmosphere, Minecraft screenshot",
+     "usage": {
+      "input_tokens": 78,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 78
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 593
+     },
+     "bytes": 2203762
+    },
+    {
+     "name": "tp_ice_boat_race",
+     "caption": "第三人称：冰刺之地蓝冰赛道飙船",
+     "file": "output/batch4/tp_ice_boat_race.png",
+     "thumb": "thumbs/tp_ice_boat_race.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person dynamic tracking shot, blocky Minecraft Hatsune Miku racing a boat on a blue ice track through an ice spikes biome, speed lines and frost particles, packed ice arches and turns ahead, frozen ocean with icebergs and a polar bear in the background, her teal twin-tails flying behind, bright winter sunlight, action-packed Minecraft screenshot with shaders",
+     "usage": {
+      "input_tokens": 77,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 77
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 378
+     },
+     "bytes": 2106909
+    },
+    {
+     "name": "tp_bee_meadow",
+     "caption": "第三人称：繁花森林与蜜蜂、蜂蜜瓶",
+     "file": "output/batch4/tp_bee_meadow.png",
+     "thumb": "thumbs/tp_bee_meadow.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person close shot, blocky Minecraft Hatsune Miku in a sunny flower forest meadow surrounded by friendly bees, holding a honey bottle, beehives and bee nests on oak trees, honey blocks and wildflowers, big cute blocky bees flying around her, dandelion and poppy petals in the air, warm spring light, shader lighting, Minecraft screenshot",
+     "usage": {
+      "input_tokens": 79,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 79
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 594
+     },
+     "bytes": 2218999
+    },
+    {
+     "name": "tp_woodland_mansion",
+     "caption": "第三人称：林地府邸图书馆遇唤魔者",
+     "file": "output/batch4/tp_woodland_mansion.png",
+     "thumb": "thumbs/tp_woodland_mansion.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person shot from behind, blocky Minecraft Hatsune Miku exploring the dark oak library of a Woodland Mansion, holding a lantern, dusty bookshelves, cobwebs, red carpet, a loot chest and an evoker with vexes lurking in the shadows ahead, long corridor perspective, warm lantern light against cool shadows, mysterious atmosphere, Minecraft screenshot",
+     "usage": {
+      "input_tokens": 76,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 76
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 591
+     },
+     "bytes": 1737356
+    },
+    {
+     "name": "fpv_redstone_lab",
+     "caption": "第一人称：红石实验室里铺红石线",
+     "file": "output/batch4/fpv_redstone_lab.png",
+     "thumb": "thumbs/fpv_redstone_lab.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot inside a big redstone laboratory, blocky hand holding a redstone torch and placing redstone dust on the floor, a huge contraption of pistons, observers, dispensers, hoppers and chests filling the room, blocky Hatsune Miku with goggles on her forehead standing across the machine and giving a thumbs up, glowing redstone lines, warm lamp light and teal accents, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 93,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 93
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1251
+     },
+     "bytes": 2209064
+    },
+    {
+     "name": "tp_cozy_cabin_rain",
+     "caption": "第三人称：雨夜小木屋壁炉旁撸猫",
+     "file": "output/batch4/tp_cozy_cabin_rain.png",
+     "thumb": "thumbs/tp_cozy_cabin_rain.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person interior shot, blocky Minecraft Hatsune Miku relaxing in a cozy wooden cabin at night while rain falls outside the window, sitting on a rug by a stone fireplace with a cat on her lap, hot cocoa on a table, bookshelf with a Miku plush, flower pots, warm lanterns, a crafting table and furnace in the corner, soft warm lighting, slice-of-life atmosphere, Minecraft shaders",
+     "usage": {
+      "input_tokens": 88,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 88
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 389
+     },
+     "bytes": 1880641
+    }
+   ]
+  },
+  {
+   "batch": 5,
+   "title": "Epic Encounters & Hidden Gems",
+   "emoji": "⚔️",
+   "intro": "史诗与隐藏玩法：繁茂洞穴、天空过山车、凋灵 Boss 战、村庄保卫战、附魔、考古、南瓜田、树屋村。",
+   "count": 8,
+   "items": [
+    {
+     "name": "fpv_lush_cave",
+     "caption": "第一人称：繁茂洞穴提美西螈桶",
+     "file": "output/batch5/fpv_lush_cave.png",
+     "thumb": "thumbs/fpv_lush_cave.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot inside a lush cave biome, blocky hand holding a bucket of axolotl in the foreground, glowing glow berries hanging from cave vines, spore blossoms, dripleaf, moss-covered stone with pools of clear water, an axolotl swimming toward the viewer, blocky Hatsune Miku with teal twin-tails wading in the water and smiling, teal and green bioluminescent light, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 97,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 97
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1255
+     },
+     "bytes": 2084545
+    },
+    {
+     "name": "tp_sky_rollercoaster",
+     "caption": "第三人称：落日天空矿车过山车",
+     "file": "output/batch5/tp_sky_rollercoaster.png",
+     "thumb": "thumbs/tp_sky_rollercoaster.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person wide shot from below, a huge Minecraft roller coaster built of minecart rails looping through the sky above a blocky world at sunset, blocky Hatsune Miku riding in the front minecart with both arms raised and her teal twin-tails flying, powered rails and golden torches lining the track, clouds tinted pink and orange, ocean and village far below, joyful epic composition, Minecraft shaders",
+     "usage": {
+      "input_tokens": 87,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 87
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1245
+     },
+     "bytes": 2355963
+    },
+    {
+     "name": "tp_wither_battle",
+     "caption": "第三人称：灵魂沙峡谷仰射凋灵",
+     "file": "output/batch5/tp_wither_battle.png",
+     "thumb": "thumbs/tp_wither_battle.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person low-angle action shot, blocky Minecraft Hatsune Miku in enchanted diamond armor drawing a bow at the Wither boss in the sky above a Soul Sand Valley, Wither health bar at the top of the screen, the three-headed Wither charging a blue skull, soul fire, decaying trees, purple wither explosions and dark stormy sky, teal twin-tails whipping in the wind, epic dramatic lighting, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 96,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 96
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1254
+     },
+     "bytes": 2107520
+    },
+    {
+     "name": "tp_raid_village",
+     "caption": "第三人称：村庄袭击战，与铁傀儡并肩",
+     "file": "output/batch5/tp_raid_village.png",
+     "thumb": "thumbs/tp_raid_village.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person action shot, blocky Minecraft Hatsune Miku defending a plains village during a pillager raid, holding an enchanted iron sword, a raid progress bar at the top, pillagers with crossbows and ravagers charging across the wheat fields, an iron golem roaring beside her, villagers hiding in houses, torches and arrows in the air, golden late afternoon light, dramatic swirling dust, Minecraft screenshot with HUD",
+     "usage": {
+      "input_tokens": 90,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 90
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1248
+     },
+     "bytes": 2206084
+    },
+    {
+     "name": "fpv_enchanting_table",
+     "caption": "第一人称：附魔台前手持附魔钻石剑",
+     "file": "output/batch5/fpv_enchanting_table.png",
+     "thumb": "thumbs/fpv_enchanting_table.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot in a dim enchanting room, blocky hand holding an enchanted diamond sword with a purple glint in the foreground, an enchanting table with an open book and floating glyph particles, bookshelves around the walls, candles, blocky Hatsune Miku with teal twin-tails leaning beside the table with a cute smile, purple and teal magical glow, HUD showing XP level and hotbar",
+     "usage": {
+      "input_tokens": 86,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 86
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1244
+     },
+     "bytes": 1766252
+    },
+    {
+     "name": "tp_archaeology_sniffer",
+     "caption": "第三人称：海滩考古刷可疑的沙子，嗅探兽作伴",
+     "file": "output/batch5/tp_archaeology_sniffer.png",
+     "thumb": "thumbs/tp_archaeology_sniffer.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person close shot, blocky Minecraft Hatsune Miku kneeling on a warm beach brushing suspicious sand with a brush, ancient seeds and a pottery sherd appearing, a big friendly sniffer sniffing beside her, torchflower and pitcher plant growing nearby, an archaeology dig site with suspicious gravel, gentle golden hour light, ocean waves in the background, wholesome Minecraft screenshot",
+     "usage": {
+      "input_tokens": 80,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 80
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 595
+     },
+     "bytes": 1861329
+    },
+    {
+     "name": "tp_pumpkin_patch",
+     "caption": "第三人称：黄昏南瓜田提南瓜灯",
+     "file": "output/batch5/tp_pumpkin_patch.png",
+     "thumb": "thumbs/tp_pumpkin_patch.webp",
+     "model": "gpt-image-2",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person shot at dusk, blocky Minecraft Hatsune Miku in a pumpkin patch holding a carved glowing jack-o'-lantern with a happy face, rows of orange pumpkins and hay bales, a scarecrow, a wooden farmhouse with warm windows and lanterns, autumn sunset in orange and purple, a bat flying overhead and a black cat nearby, cozy harvest festival mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 84,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 84
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 385
+     },
+     "bytes": 2015940
+    },
+    {
+     "name": "tp_giant_treehouse",
+     "caption": "第三人称：参天大树树屋村的吊桥",
+     "file": "output/batch5/tp_giant_treehouse.png",
+     "thumb": "thumbs/tp_giant_treehouse.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person wide shot, blocky Minecraft Hatsune Miku standing on a rope bridge of a huge custom treehouse village built high in a giant oak tree, hanging lanterns, mushrooms, glowing glow berries and vines, wooden platforms and spiral stairs, golden hour light through leaves, forest stretching to the horizon, birds and fireflies, cinematic Minecraft shaders",
+     "usage": {
+      "input_tokens": 76,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 76
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 591
+     },
+     "bytes": 2548256
+    }
+   ]
+  },
+  {
+   "batch": 6,
+   "title": "Structures & Hidden Places",
+   "emoji": "🏛️",
+   "intro": "结构与秘境：要塞末地传送门、沙漠神殿、堡垒遗迹、丛林神庙、海底神殿、紫水晶洞、末地城、红树林沼泽。",
+   "count": 8,
+   "items": [
+    {
+     "name": "tp_stronghold_portal",
+     "caption": "第三人称：要塞末地传送门房间",
+     "file": "output/batch6/tp_stronghold_portal.png",
+     "thumb": "thumbs/tp_stronghold_portal.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person shot from behind at a low angle, blocky Minecraft Hatsune Miku standing in a Stronghold end portal room, holding an eye of ender toward a portal frame where several eyes are already placed, the green end portal glowing and swirling ahead, stone bricks, iron bars, silverfish crawling from a cracked block, torches and mossy cobblestone, her teal twin-tails lit by emerald light, mysterious atmosphere, cinematic Minecraft shaders",
+     "usage": {
+      "input_tokens": 97,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 97
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 398
+     },
+     "bytes": 1907764
+    },
+    {
+     "name": "fpv_desert_temple_trap",
+     "caption": "第一人称：沙漠神殿拆陷阱拿宝箱",
+     "file": "output/batch6/fpv_desert_temple_trap.png",
+     "thumb": "thumbs/fpv_desert_temple_trap.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot inside a desert temple treasure room, blocky hand in the foreground holding an iron sword, tripwire hooked to dispensers shooting arrows across the sandstone corridor, TNT trap in the center, treasure chests with gold ingots and emeralds, blocky Hatsune Miku with teal twin-tails dodging and reaching for the chest with a determined smile, dusty sunbeams from a hole above, warm sandstone colors, HUD hotbar and hearts visible",
+     "usage": {
+      "input_tokens": 100,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 100
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1258
+     },
+     "bytes": 1954835
+    },
+    {
+     "name": "tp_bastion_barter",
+     "caption": "第三人称：堡垒遗迹与猪灵以物易物",
+     "file": "output/batch6/tp_bastion_barter.png",
+     "thumb": "thumbs/tp_bastion_barter.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person medium shot, blocky Minecraft Hatsune Miku bartering with piglins in a Bastion Remnant, offering gold ingots, piglins in golden armor examining golden carrots and ender pearls, a hoglin in a pen, gilded blackstone and polished blackstone walls, lava flows and hanging chains, Nether orange-red lighting, Miku's teal twin-tails glowing against the firelight, dynamic lively composition, Minecraft screenshot",
+     "usage": {
+      "input_tokens": 95,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 95
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 610
+     },
+     "bytes": 1925982
+    },
+    {
+     "name": "tp_jungle_temple",
+     "caption": "第三人称：丛林神庙与藤蔓机关",
+     "file": "output/batch6/tp_jungle_temple.png",
+     "thumb": "thumbs/tp_jungle_temple.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person wide shot, blocky Minecraft Hatsune Miku exploring an overgrown jungle temple, irregular mossy cobblestone pyramid, vines hanging everywhere, tripwire and a dispenser trap, a chest with gold and cocoa beans, an ocelot and colorful parrots nearby, dense jungle trees and bamboo behind, sunbeams cutting through the canopy, humid green atmosphere, cinematic Minecraft shaders",
+     "usage": {
+      "input_tokens": 84,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 84
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 385
+     },
+     "bytes": 2516459
+    },
+    {
+     "name": "tp_ocean_monument",
+     "caption": "第三人称：海底神殿与守卫者",
+     "file": "output/batch6/tp_ocean_monument.png",
+     "thumb": "thumbs/tp_ocean_monument.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person underwater wide shot, blocky Minecraft Hatsune Miku swimming toward a huge Ocean Monument made of prismarine, sea lanterns and prismarine bricks, guardians with spiky orange thorns firing beams at her, dolphins swimming alongside her, kelp and bubble columns, the water glowing teal and aquamarine, beam particles, adventurous underwater Minecraft screenshot with shaders",
+     "usage": {
+      "input_tokens": 79,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 79
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1237
+     },
+     "bytes": 2351375
+    },
+    {
+     "name": "tp_amethyst_geode",
+     "caption": "第三人称：紫水晶洞内部探索",
+     "file": "output/batch6/tp_amethyst_geode.png",
+     "thumb": "thumbs/tp_amethyst_geode.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person interior shot, blocky Minecraft Hatsune Miku standing inside an open amethyst geode, huge purple amethyst crystal clusters and budding amethyst blocks sparkling all around, white calcite and smooth basalt shell, she holds a glowing amethyst shard and looks around in wonder, magical purple light reflecting on her teal twin-tails and outfit, floating sparkle particles, Minecraft shader lighting",
+     "usage": {
+      "input_tokens": 83,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 83
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 598
+     },
+     "bytes": 2016292
+    },
+    {
+     "name": "tp_end_city",
+     "caption": "第三人称：末地城与潜影贝",
+     "file": "output/batch6/tp_end_city.png",
+     "thumb": "thumbs/tp_end_city.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person wide shot, blocky Minecraft Hatsune Miku exploring an End City in the End dimension, tall purpur towers and end stone brick bridges, shulkers opening their shells and shooting homing projectiles, glowing end rods and magenta-purple void sky, she holds shulker shells with her teal twin-tails flowing, otherworldly elegant architecture, dramatic violet lighting, Minecraft shaders",
+     "usage": {
+      "input_tokens": 86,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 86
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1244
+     },
+     "bytes": 2095144
+    },
+    {
+     "name": "tp_mangrove_frogs",
+     "caption": "第三人称：红树林沼泽与青蛙",
+     "file": "output/batch6/tp_mangrove_frogs.png",
+     "thumb": "thumbs/tp_mangrove_frogs.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person warm dusk shot, blocky Minecraft Hatsune Miku hopping across mangrove roots and mud blocks in a Mangrove Swamp, frogs of different colors sitting on lily pads and mud, tadpoles in the shallow water, hanging mangrove roots, fireflies glowing, a warm pink and orange sunset reflecting on the water, lush greenery, cozy magical atmosphere, Minecraft shaders",
+     "usage": {
+      "input_tokens": 82,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 82
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1240
+     },
+     "bytes": 2040554
+    }
+   ]
+  },
+  {
+   "batch": 7,
+   "title": "Wild Biomes & Encounters",
+   "emoji": "🌄",
+   "intro": "野外巡礼与遭遇：苦力怕对峙、星空露营、风袭丘陵、烈焰人战斗、酿造、观星、发光鱿鱼湖、海龟孵化、沉船寻宝。",
+   "count": 9,
+   "items": [
+    {
+     "name": "tp_creeper_standoff",
+     "caption": "第三人称：与高压苦力怕对峙",
+     "file": "output/batch7/tp_creeper_standoff.png",
+     "thumb": "thumbs/tp_creeper_standoff.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person dramatic-comic wide shot, blocky Minecraft Hatsune Miku frozen mid-step facing a hissing Charged Creeper on a mossy forest path, her shield raised and her teal twin-tails blown back, the Creeper glowing white and green with lightning-static sparks, a diamond sword in her other hand, dark stormy sky with a lightning bolt behind, grass particles and fuse smoke, high tension with a hint of humor, Minecraft screenshot with HUD",
+     "usage": {
+      "input_tokens": 99,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 99
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 614
+     },
+     "bytes": 2168894
+    },
+    {
+     "name": "tp_campfire_stars",
+     "caption": "第三人称：星空下森林露营烤面包",
+     "file": "output/batch7/tp_campfire_stars.png",
+     "thumb": "thumbs/tp_campfire_stars.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person night shot, blocky Minecraft Hatsune Miku sitting by a crackling campfire at a forest campsite, roasting a bread on a stick, a small wool tent and lanterns behind, a cat curled up beside her, fireflies drifting, towering spruce silhouettes, a brilliant Milky Way and shooting stars across the night sky, warm firelight on her teal twin-tails versus cool blue starlight, peaceful cozy Minecraft shader screenshot",
+     "usage": {
+      "input_tokens": 95,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 95
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 396
+     },
+     "bytes": 2083390
+    },
+    {
+     "name": "tp_windswept_horse",
+     "caption": "第三人称：风袭丘陵骑马，山羊作伴",
+     "file": "output/batch7/tp_windswept_horse.png",
+     "thumb": "thumbs/tp_windswept_horse.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person side tracking shot, blocky Minecraft Hatsune Miku riding a white horse with a teal saddle across a Windswept Hills ridge, her twin-tails streaming in the wind, goats climbing the rocky slope, emerald grass and wildflowers, a village and layered mountains far below, golden hour clouds, sense of freedom and motion, cinematic Minecraft shader screenshot",
+     "usage": {
+      "input_tokens": 78,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 78
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 379
+     },
+     "bytes": 2330148
+    },
+    {
+     "name": "tp_blaze_fortress",
+     "caption": "第三人称：下界要塞迎战烈焰人",
+     "file": "output/batch7/tp_blaze_fortress.png",
+     "thumb": "thumbs/tp_blaze_fortress.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person action shot, blocky Minecraft Hatsune Miku with an enchanted bow on a Nether fortress bridge, a dozen blazing Blazes swirling fire and launching fireballs around her, blaze rods and golden armor drop, lava sea glowing far below, nether brick arches and chains above, intense orange and teal contrast, embers flying, dramatic combat composition, Minecraft screenshot with HUD",
+     "usage": {
+      "input_tokens": 81,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 81
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 596
+     },
+     "bytes": 2171984
+    },
+    {
+     "name": "fpv_brewing_stand",
+     "caption": "第一人称：炼药锅与酿造台旁递药水",
+     "file": "output/batch7/fpv_brewing_stand.png",
+     "thumb": "thumbs/fpv_brewing_stand.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot in a cozy alchemist's basement, blocky hand in the foreground holding a splash potion bottle of healing, a brewing stand bubbling with blaze powder and nether wart, shelves of potions, cauldron, glowstone dust and redstone on the table, blocky Hatsune Miku with teal twin-tails in a small apron handing over another potion and smiling, warm lantern light with purple potion glow, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 97,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 97
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1255
+     },
+     "bytes": 1804109
+    },
+    {
+     "name": "fpv_spyglass_stars",
+     "caption": "第一人称：山顶用望远镜看流星",
+     "file": "output/batch7/fpv_spyglass_stars.png",
+     "thumb": "thumbs/fpv_spyglass_stars.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot on a quiet hilltop at night, blocky hands in the foreground holding a brass spyglass pointed at a starry sky, a shooting star and the Milky Way, blocky Hatsune Miku with teal twin-tails sitting beside the viewer on the grass pointing up at the sky excitedly, a lantern and a small telescope tripod nearby, fireflies, cool blue night with warm lantern accents, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 95,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 95
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1253
+     },
+     "bytes": 1970791
+    },
+    {
+     "name": "tp_glow_squid_lake",
+     "caption": "第三人称：地下湖划船看发光鱿鱼",
+     "file": "output/batch7/tp_glow_squid_lake.png",
+     "thumb": "thumbs/tp_glow_squid_lake.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person shot from behind, blocky Minecraft Hatsune Miku sitting in a wooden boat drifting across an underground lake in a huge dripstone cave, holding a lantern, dozens of glowing glow squids pulsing cyan beneath the dark water, stalactites hanging above, dripstone columns, waterfall and glowing lichen on cave walls, bioluminescent teal reflections, her twin-tails lit from below, mysterious serene atmosphere, Minecraft shaders",
+     "usage": {
+      "input_tokens": 95,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 95
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 610
+     },
+     "bytes": 2134513
+    },
+    {
+     "name": "tp_turtle_hatching",
+     "caption": "第三人称：月夜海滩小海龟破壳",
+     "file": "output/batch7/tp_turtle_hatching.png",
+     "thumb": "thumbs/tp_turtle_hatching.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person close shot on a sandy beach at night, blocky Minecraft Hatsune Miku kneeling beside a nest of sea turtle eggs as tiny baby sea turtles hatch and crawl toward the moonlit ocean, torches and a lantern lighting the scene, adult sea turtles waiting near the waves, stars and gentle surf, Miku's teal twin-tails and an endearing protective smile, warm and wholesome, Minecraft shaders",
+     "usage": {
+      "input_tokens": 89,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 89
+      },
+      "output_tokens": 601,
+      "output_tokens_details": {
+       "image_tokens": 601,
+       "text_tokens": 0
+      },
+      "total_tokens": 690
+     },
+     "bytes": 2030523
+    },
+    {
+     "name": "tp_shipwreck_map",
+     "caption": "第三人称：沉船海滩看藏宝图",
+     "file": "output/batch7/tp_shipwreck_map.png",
+     "thumb": "thumbs/tp_shipwreck_map.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person shot from the side at golden sunset, blocky Minecraft Hatsune Miku standing on a warm sandy beach beside a beached shipwreck with broken masts and torn sails, holding a treasure map and a spyglass, an open chest with gold and a heart of the sea at her feet, sugar cane and seagrass, dolphins jumping in the glowing ocean waves, footprints in the sand, adventurous warm mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 93,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 93
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 608
+     },
+     "bytes": 2274520
+    }
+   ]
+  },
+  {
+   "batch": 8,
+   "title": "Special Moments & Fun",
+   "emoji": "✨",
+   "intro": "特别时刻：幼年生物、冰钓、细雪乌龙、信标金字塔、废弃矿井、诡异森林、热带草原、滴水石洞穴、白桦野餐、黑森林。",
+   "count": 10,
+   "items": [
+    {
+     "name": "tp_baby_mobs_playground",
+     "caption": "第三人称：花海被幼年小动物包围",
+     "file": "output/batch8/tp_baby_mobs_playground.png",
+     "thumb": "thumbs/tp_baby_mobs_playground.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person close shot in a sunny flower meadow, blocky Minecraft Hatsune Miku sitting on the grass laughing while surrounded by adorable baby Minecraft mobs, a baby pig, baby cow, baby sheep, baby chick, baby rabbit, wolf pup and a kitten, clear morning air with petals floating, warm sunbeams and soft bokeh, her teal twin-tails spread around her, extremely wholesome and cute, Minecraft shaders",
+     "usage": {
+      "input_tokens": 90,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 90
+      },
+      "output_tokens": 601,
+      "output_tokens_details": {
+       "image_tokens": 601,
+       "text_tokens": 0
+      },
+      "total_tokens": 691
+     },
+     "bytes": 2154659
+    },
+    {
+     "name": "fpv_ice_fishing",
+     "caption": "第一人称：冰封海面凿洞钓鱼",
+     "file": "output/batch8/fpv_ice_fishing.png",
+     "thumb": "thumbs/fpv_ice_fishing.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot on a frozen ocean at crisp winter dawn, blocky hands in the foreground holding a fishing rod over a freshly cut ice hole, a fish on the line, blocky Hatsune Miku with teal twin-tails and a cozy teal scarf sitting on an ice block beside the viewer holding a bucket of salmon, a small igloo glowing warm and polar bears on distant icebergs, pink and gold sunrise on the ice, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 98,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 98
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 613
+     },
+     "bytes": 1923933
+    },
+    {
+     "name": "tp_powder_snow_mishap",
+     "caption": "第三人称：陷进细雪，山羊看戏",
+     "file": "output/batch8/tp_powder_snow_mishap.png",
+     "thumb": "thumbs/tp_powder_snow_mishap.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person comedic wide shot, blocky Minecraft Hatsune Miku stuck waist-deep in a powder snow drift on a snowy mountain slope, only her surprised face, waving arms and long teal twin-tails sticking out of the soft white snow, snow particles puffing, a smug goat standing on a rock ledge watching her, spruce trees and jagged snowy peaks around, bright winter sunlight, light-hearted funny moment, Minecraft shaders",
+     "usage": {
+      "input_tokens": 92,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 92
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 393
+     },
+     "bytes": 2252905
+    },
+    {
+     "name": "tp_beacon_pyramid",
+     "caption": "第三人称：金字塔顶的信标光柱",
+     "file": "output/batch8/tp_beacon_pyramid.png",
+     "thumb": "thumbs/tp_beacon_pyramid.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person grand wide shot at night, blocky Minecraft Hatsune Miku standing proudly on top of a massive pyramid built of iron, gold, emerald and diamond blocks, a fully powered beacon beside her shooting a towering glowing beam into the starry sky, the beam reflecting on her teal twin-tails, an ocean and illuminated base below, fireworks blooming in the distance, cool blue night and warm golden beacon glow, epic sense of achievement, Minecraft shaders",
+     "usage": {
+      "input_tokens": 96,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 96
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 611
+     },
+     "bytes": 2248489
+    },
+    {
+     "name": "tp_abandoned_mineshaft",
+     "caption": "第三人称：废弃矿井劈蜘蛛网",
+     "file": "output/batch8/tp_abandoned_mineshaft.png",
+     "thumb": "thumbs/tp_abandoned_mineshaft.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person action shot in an abandoned mineshaft, blocky Minecraft Hatsune Miku slashing through cobwebs with an iron sword while cave spiders hiss and crawl from the dark, oak plank support beams, rails leading into darkness, a minecart chest with loot, torches flickering, silverfish and dust particles, claustrophobic tunnel with a shaft of light from above, her teal twin-tails bright in the dim warm light, Minecraft screenshot with HUD",
+     "usage": {
+      "input_tokens": 100,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 100
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1258
+     },
+     "bytes": 1892247
+    },
+    {
+     "name": "tp_warped_forest_ender",
+     "caption": "第三人称：诡异森林戴南瓜送方块",
+     "file": "output/batch8/tp_warped_forest_ender.png",
+     "thumb": "thumbs/tp_warped_forest_ender.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person shot, blocky Minecraft Hatsune Miku walking through a Warped Forest in the Nether with a carved pumpkin on her head, offering a grass block to curious Endermen who teleport around her among huge warped fungi, cyan glowing trees and warped vines, teal particles and purple enderman eyes, fog and blue-green luminescence, her twin-tails matching the cyan forest, playful mysterious mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 89,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 89
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 604
+     },
+     "bytes": 1905475
+    },
+    {
+     "name": "tp_savanna_sunset",
+     "caption": "第三人称：金合欢树上看热带草原日落",
+     "file": "output/batch8/tp_savanna_sunset.png",
+     "thumb": "thumbs/tp_savanna_sunset.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person scenic wide shot, blocky Minecraft Hatsune Miku sitting relaxed on the crooked branch of a tall acacia tree in a Savanna biome at sunset, legs dangling, watching a huge orange sun sink over golden grass and scattered acacia silhouettes, distant plains with sheep and a wandering trader with llamas below, warm dusty air and dramatic clouds, peaceful contemplative mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 84,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 84
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 385
+     },
+     "bytes": 2081012
+    },
+    {
+     "name": "tp_dripstone_cavern",
+     "caption": "第三人称：滴水石洞穴天然石桥",
+     "file": "output/batch8/tp_dripstone_cavern.png",
+     "thumb": "thumbs/tp_dripstone_cavern.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person adventurous shot, blocky Minecraft Hatsune Miku carefully balancing across a narrow natural bridge over a vast Dripstone Cave, pointed dripstone stalactites and stalagmites, a massive sinkhole with a waterfall dropping into glowing mist below, a goat on a nearby ledge, warm copper lights and cool blue cave shadows, her teal twin-tails hanging as she looks down, sense of dizzying scale, Minecraft shaders",
+     "usage": {
+      "input_tokens": 93,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 93
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 608
+     },
+     "bytes": 2295724
+    },
+    {
+     "name": "tp_birch_forest_picnic",
+     "caption": "第三人称：白桦林草地野餐",
+     "file": "output/batch8/tp_birch_forest_picnic.png",
+     "thumb": "thumbs/tp_birch_forest_picnic.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person warm slice-of-life shot, blocky Minecraft Hatsune Miku having a picnic in a sunlit Birch Forest, sitting on a red-and-white checkered wool blanket with a cake, cookies and a jukebox playing music, white birch trunks with black marks and yellow-green leaves, rabbits and a fox peeking from the ferns, dappled sunbeams and drifting petals, Miku in a relaxed happy pose with her teal twin-tails, gentle storybook mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 107,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 107
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 408
+     },
+     "bytes": 2244411
+    },
+    {
+     "name": "tp_dark_forest_mushrooms",
+     "caption": "第三人称：黑森林巨型蘑菇与光柱",
+     "file": "output/batch8/tp_dark_forest_mushrooms.png",
+     "thumb": "thumbs/tp_dark_forest_mushrooms.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person moody shot, blocky Minecraft Hatsune Miku exploring a Dark Forest with towering dark oak trees forming a dense canopy, giant red and brown mushrooms glowing faintly, ferns and podzol ground, shafts of golden light piercing the gloom, a parrot and a startled creeper silhouette in the background, her teal twin-tails standing out against the deep greens and browns, mysterious but beautiful atmosphere, Minecraft shaders",
+     "usage": {
+      "input_tokens": 92,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 92
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 393
+     },
+     "bytes": 1757085
+    }
+   ]
+  },
+  {
+   "batch": 9,
+   "title": "Far Frontiers",
+   "emoji": "🌌",
+   "intro": "远方边境：玄武岩三角洲、绯红森林（第二人称）、末地外岛紫颂森林、掠袭者前哨站、满月女巫小屋、史莱姆蹦床、海底废墟。",
+   "count": 7,
+   "items": [
+    {
+     "name": "tp_basalt_deltas_magma",
+     "caption": "第三人称：玄武岩三角洲跳过岩浆块",
+     "file": "output/batch9/tp_basalt_deltas_magma.png",
+     "thumb": "thumbs/tp_basalt_deltas_magma.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person dynamic action shot, blocky Minecraft Hatsune Miku leaping between tall basalt columns in the Basalt Deltas biome, several bouncing magma cubes splashing lava below her, glowing orange lava falls and deltas, drifting white ash particles and fog, gray-black basalt pillars and blackstone shores, her teal twin-tails trailing through the ash, fiery orange light against cool gray stone, exciting movement, cinematic Minecraft shaders",
+     "usage": {
+      "input_tokens": 91,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 91
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 606
+     },
+     "bytes": 1945493
+    },
+    {
+     "name": "sp_crimson_hoglin",
+     "caption": "第二人称：以疣猪兽视角看初音递绯红菌",
+     "file": "output/batch9/sp_crimson_hoglin.png",
+     "thumb": "thumbs/sp_crimson_hoglin.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "second",
+     "perspectiveLabel": "第二人称",
+     "prompt": "Second-person point-of-view shot from the eyes of a hoglin: camera at hoglin eye level looking directly at blocky Minecraft Hatsune Miku standing on crimson planks in the Crimson Forest, she leans toward the viewer holding out a crimson fungus with a warm friendly smile, baby hoglins nudging the bottom of the frame, towering crimson fungi with glowing shroomlights, weeping vines and netherwart blocks, piglins watching curiously from a ridge, warm magenta-red glow and floating spores, her teal twin-tails vivid against the crimson forest, heartwarming adventurous mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 128,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 128
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 429
+     },
+     "bytes": 1896279
+    },
+    {
+     "name": "tp_chorus_forest_end",
+     "caption": "第三人称：末地外岛紫颂森林与末影人",
+     "file": "output/batch9/tp_chorus_forest_end.png",
+     "thumb": "thumbs/tp_chorus_forest_end.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person wide shot, blocky Minecraft Hatsune Miku standing in an End highlands chorus forest on the outer End island, tall purple chorus plants and chorus flowers all around, Endermen in the distance teleporting with purple particles, she holds up a glowing ender pearl while holding chorus fruit in her other hand, end stone terrain, pale yellow End sky fading to violet void, ethereal otherworldly atmosphere, her teal twin-tails and purple reflections, Minecraft shaders",
+     "usage": {
+      "input_tokens": 101,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 101
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 402
+     },
+     "bytes": 2045780
+    },
+    {
+     "name": "tp_pillager_outpost_stealth",
+     "caption": "第三人称：潜行掠袭者前哨站，铁傀儡被囚",
+     "file": "output/batch9/tp_pillager_outpost_stealth.png",
+     "thumb": "thumbs/tp_pillager_outpost_stealth.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person over-the-shoulder sneaking shot, blocky Minecraft Hatsune Miku crouched in tall grass at dusk near a tall pillager outpost tower, holding a bow with an arrow nocked, pillagers with crossbows patrolling the wooden walkways above, a captured iron golem in a cage beside the tower, dark oak logs and cobblestone, dramatic clouds and warm torch light from the windows, tense stealth mood, her teal twin-tails low to the ground, Minecraft screenshot with HUD",
+     "usage": {
+      "input_tokens": 110,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 110
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 411
+     },
+     "bytes": 1828906
+    },
+    {
+     "name": "tp_witch_hut_moon",
+     "caption": "第三人称：满月沼泽女巫小屋熬药",
+     "file": "output/batch9/tp_witch_hut_moon.png",
+     "thumb": "thumbs/tp_witch_hut_moon.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person night shot, blocky Minecraft Hatsune Miku standing on a wooden walkway outside a crooked witch hut on stilts in a misty swamp, a witch stirring a bubbling green cauldron while a black cat watches, glowing mushrooms and giant lily pads, swamp oaks draped in vines, a huge full moon behind the hut and fireflies drifting, green potion glow on Miku's face and teal twin-tails, playful spooky Halloween-like atmosphere, Minecraft shaders",
+     "usage": {
+      "input_tokens": 101,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 101
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 402
+     },
+     "bytes": 2029285
+    },
+    {
+     "name": "tp_slime_trampoline",
+     "caption": "第三人称：史莱姆块蹦床，开心起飞",
+     "file": "output/batch9/tp_slime_trampoline.png",
+     "thumb": "thumbs/tp_slime_trampoline.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person joyful action shot, blocky Minecraft Hatsune Miku bouncing high into the air off a pile of bright green slime blocks in a sunny swamp clearing, arms spread wide and twin-tails flying, happy open-mouthed smile, several green slimes hopping and squishing around, bounce particles and white clouds, swamp trees and lily pads behind, bright midday light, playful energetic mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 87,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 87
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 602
+     },
+     "bytes": 2162013
+    },
+    {
+     "name": "fpv_ocean_ruins_drowned",
+     "caption": "第一人称：海底废墟持三叉戟战溺尸",
+     "file": "output/batch9/fpv_ocean_ruins_drowned.png",
+     "thumb": "thumbs/fpv_ocean_ruins_drowned.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person underwater Minecraft screenshot, blocky hand in the foreground gripping a glowing trident, swimming through overgrown ocean ruins with stone bricks and cracked stone bricks, three drowned with tridents emerging from the murky blue water, blocky Hatsune Miku with teal twin-tails swimming beside the viewer with her own trident ready, sea pickles and kelp glowing faintly, bubbles and god rays from the surface, HUD oxygen bar and hotbar visible",
+     "usage": {
+      "input_tokens": 98,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 98
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1256
+     },
+     "bytes": 1865152
+    }
+   ]
+  },
+  {
+   "batch": 10,
+   "title": "Hearth & Harvest",
+   "emoji": "🌾",
+   "intro": "炉火与丰收：日出麦田、面包房（第二人称）、交易大厅、储物间、战利品室、锻造台、向日葵平原。",
+   "count": 7,
+   "items": [
+    {
+     "name": "tp_farm_sunrise_harvest",
+     "caption": "第三人称：日出麦田收割，铁傀儡守望",
+     "file": "output/batch10/tp_farm_sunrise_harvest.png",
+     "thumb": "thumbs/tp_farm_sunrise_harvest.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person warm sunrise shot, blocky Minecraft Hatsune Miku harvesting ripe wheat in a golden field, holding a bundle of wheat, a woven basket and bread nearby, hay bales stacked beside a scarecrow made from an armor stand with a carved pumpkin head, chickens pecking and a friendly iron golem watching over, village houses and chimney smoke in the background, low golden sun rays and drifting pollen, idyllic farm life, Minecraft shaders",
+     "usage": {
+      "input_tokens": 95,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 95
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 396
+     },
+     "bytes": 2234581
+    },
+    {
+     "name": "sp_bakery_kitchen",
+     "caption": "第二人称：以顾客视角接过初音烤的南瓜派",
+     "file": "output/batch10/sp_bakery_kitchen.png",
+     "thumb": "thumbs/sp_bakery_kitchen.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "second",
+     "perspectiveLabel": "第二人称",
+     "prompt": "Second-person point-of-view shot through the eyes of a customer at a bakery counter: blocky Minecraft Hatsune Miku leans across a rustic wooden counter toward the viewer, offering a freshly baked pumpkin pie with both hands and a proud warm smile, warm oven glow on her face, a bakery kitchen with a stone furnace and smoker behind her, cake and cookies on wooden trays, barrels of flour and sugar, hanging lanterns and flower boxes by a sunny window, her teal twin-tails tied back with a little apron over her outfit, cozy morning light, Minecraft shaders",
+     "usage": {
+      "input_tokens": 120,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 120
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 635
+     },
+     "bytes": 1995541
+    },
+    {
+     "name": "tp_trading_hall",
+     "caption": "第三人称：村庄交易大厅用绿宝石换书",
+     "file": "output/batch10/tp_trading_hall.png",
+     "thumb": "thumbs/tp_trading_hall.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person interior shot, blocky Minecraft Hatsune Miku trading emeralds with a librarian villager in a cozy trading hall, rows of bookshelves and lecterns, villagers in robes, emeralds and an enchanted book held up between them, cats lounging on carpets, lanterns and windows with flower pots, warm honey-colored light, her teal twin-tails and happy satisfied smile, lively village commerce atmosphere, Minecraft shaders",
+     "usage": {
+      "input_tokens": 90,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 90
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1248
+     },
+     "bytes": 2139031
+    },
+    {
+     "name": "tp_storage_room",
+     "caption": "第三人称：整理满墙箱子与展示框的仓库",
+     "file": "output/batch10/tp_storage_room.png",
+     "thumb": "thumbs/tp_storage_room.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person interior shot, blocky Minecraft Hatsune Miku organizing a huge tidy storage room, a wall of labeled chests with item frames showing diamonds, saplings, cobblestone and carrots, shulker boxes stacked on shelves, barrels and crafting tables, she reaches up to place a stack of emeralds into a chest, a cat weaving between her legs, warm lantern light, satisfying organized cozy Minecraft base, her teal twin-tails swinging, Minecraft shaders",
+     "usage": {
+      "input_tokens": 99,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 99
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1257
+     },
+     "bytes": 2098475
+    },
+    {
+     "name": "tp_trophy_room",
+     "caption": "第三人称：战利品陈列室，龙蛋与下界之星",
+     "file": "output/batch10/tp_trophy_room.png",
+     "thumb": "thumbs/tp_trophy_room.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person interior shot, blocky Minecraft Hatsune Miku standing proudly in a grand trophy room, a dragon egg on a pedestal, netherite sword and enchanted diamond armor on armor stands, an elytra displayed on the wall, item frames with a nether star, totem of undying, heart of the sea and wither skeleton skull, red carpet and dark oak shelves, golden warm museum lighting, her teal twin-tails glowing in the spotlight, achievement and wonder, Minecraft shaders",
+     "usage": {
+      "input_tokens": 106,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 106
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 621
+     },
+     "bytes": 2045646
+    },
+    {
+     "name": "fpv_smithing_table",
+     "caption": "第一人称：锻造台把下界合金锭镶上钻石胸甲",
+     "file": "output/batch10/fpv_smithing_table.png",
+     "thumb": "thumbs/fpv_smithing_table.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot at a smithing table inside a warm blacksmith forge, blocky hands in the foreground holding a glowing netherite ingot over a diamond chestplate with a golden armor trim, hammer and tongs on the table, anvils, grindstones and a roaring lava furnace behind, blocky Hatsune Miku with teal twin-tails wearing a small leather apron beside the viewer smiling proudly, orange forge sparks and cool blue diamond shine, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 102,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 102
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1260
+     },
+     "bytes": 1888167
+    },
+    {
+     "name": "tp_sunflower_golden_hour",
+     "caption": "第三人称：金色时刻的向日葵平原",
+     "file": "output/batch10/tp_sunflower_golden_hour.png",
+     "thumb": "thumbs/tp_sunflower_golden_hour.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person cinematic shot, blocky Minecraft Hatsune Miku walking along a narrow path through an endless sunflower plains at golden hour, towering sunflowers taller than her turning toward the low sun, warm golden backlight through the petals, distant oak tree and rolling hills, a bee or two drifting, her teal twin-tails glowing at the edges in the sunset light, peaceful hopeful mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 85,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 85
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 386
+     },
+     "bytes": 2026304
+    }
+   ]
+  },
+  {
+   "batch": 11,
+   "title": "Field Days & Small Joys",
+   "emoji": "🌼",
+   "intro": "田野与小小幸福：草甸看云、原始松木针叶林、狼铠（第二人称）、采蜜、制图台、烟花庆典。",
+   "count": 6,
+   "items": [
+    {
+     "name": "tp_meadow_clouds",
+     "caption": "第三人称：草甸花丛仰躺看云",
+     "file": "output/batch11/tp_meadow_clouds.png",
+     "thumb": "thumbs/tp_meadow_clouds.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person wide scenic shot, blocky Minecraft Hatsune Miku lying back in tall wildflower meadow grass on a hilltop, arms spread, eyes closed with a gentle smile, sheep and rabbits grazing nearby, tiny white and pink flowers, a vast green valley and huge fluffy blocky clouds stretching to the horizon, soft breeze in her teal twin-tails, bright clear blue sky, deeply peaceful summer feeling, Minecraft shaders",
+     "usage": {
+      "input_tokens": 90,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 90
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 391
+     },
+     "bytes": 2378518
+    },
+    {
+     "name": "tp_old_growth_taiga",
+     "caption": "第三人称：原始松木针叶林采甜浆果",
+     "file": "output/batch11/tp_old_growth_taiga.png",
+     "thumb": "thumbs/tp_old_growth_taiga.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person shot, blocky Minecraft Hatsune Miku gathering sweet berries from a sweet berry bush in an Old Growth Pine Taiga, towering giant spruce trees with podzol ground, ferns and mossy boulders, a red fox watching from a fallen log, shafts of warm afternoon sunlight cutting through the misty forest, woven basket with red berries, her teal twin-tails bright against the deep green and brown tones, ancient forest atmosphere, Minecraft shaders",
+     "usage": {
+      "input_tokens": 98,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 98
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 399
+     },
+     "bytes": 2073784
+    },
+    {
+     "name": "sp_wolf_armor_pov",
+     "caption": "第二人称：以狼的视角看初音给穿狼铠",
+     "file": "output/batch11/sp_wolf_armor_pov.png",
+     "thumb": "thumbs/sp_wolf_armor_pov.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "second",
+     "perspectiveLabel": "第二人称",
+     "prompt": "Second-person point-of-view shot from the eyes of a tamed wolf looking up at blocky Minecraft Hatsune Miku kneeling close in a sunlit savanna biome, she gently fastens a brown wolf armor around the viewer with a loving smile, her face filling the upper frame, the wolf's nose and paws at the bottom edge, an armadillo rolled into a cube nearby, acacia trees and golden grass, floating dust motes in warm light, her teal twin-tails resting over her shoulder, sweet friendship mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 116,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 116
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 631
+     },
+     "bytes": 1927485
+    },
+    {
+     "name": "fpv_honey_harvest",
+     "caption": "第一人称：蜂巢下剪蜜脾收蜂蜜",
+     "file": "output/batch11/fpv_honey_harvest.png",
+     "thumb": "thumbs/fpv_honey_harvest.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot at a bee nest on a flowering oak tree in a sunlit meadow, blocky hand in the foreground holding shears and a bottle of honey, honeycomb dripping golden honey, blocky Hatsune Miku with teal twin-tails wearing a cute beekeeper hat beside the viewer holding a honey bottle and smiling, bees buzzing around, a campfire smoking gently below the nest, flowers and warm spring light, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 96,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 96
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 611
+     },
+     "bytes": 2203938
+    },
+    {
+     "name": "fpv_cartography_table",
+     "caption": "第一人称：制图台前看藏宝图与指南针",
+     "file": "output/batch11/fpv_cartography_table.png",
+     "thumb": "thumbs/fpv_cartography_table.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot at a cartography table in a cozy map room, blocky hands in the foreground holding a freshly drawn treasure map and a compass, paper and ink sac on the table, a wall covered in item frames with maps behind, blocky Hatsune Miku with teal twin-tails leaning in and pointing at the map with excitement, warm lantern light, sense of adventure and discovery, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 90,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 90
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 605
+     },
+     "bytes": 2039897
+    },
+    {
+     "name": "tp_fireworks_festival",
+     "caption": "第三人称：湖畔码头放烟花庆典",
+     "file": "output/batch11/tp_fireworks_festival.png",
+     "thumb": "thumbs/tp_fireworks_festival.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person night festival shot, blocky Minecraft Hatsune Miku on a lakeside dock launching colorful firework rockets from a crossbow, red, gold, cyan and pink fireworks bursting across the starry sky, villagers and an iron golem watching from the shore with lanterns, reflections of fireworks and lanterns shimmering on the lake, a small boat tied to the dock, festive joyful atmosphere, Minecraft shaders",
+     "usage": {
+      "input_tokens": 88,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 88
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 389
+     },
+     "bytes": 2370586
+    }
+   ]
+  },
+  {
+   "batch": 12,
+   "title": "Dungeons & Contraptions",
+   "emoji": "🎯",
+   "intro": "地牢与机关：地牢开箱、森林靶场、气泡柱电梯、月夜幻翼、末地龙蛋祭坛、骑猪比赛（第二人称）、废弃传送门。",
+   "count": 7,
+   "items": [
+    {
+     "name": "fpv_dungeon_chest",
+     "caption": "第一人称：地牢刷怪笼旁伸手开箱",
+     "file": "output/batch12/fpv_dungeon_chest.png",
+     "thumb": "thumbs/fpv_dungeon_chest.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot inside a mossy cobblestone dungeon, blocky hand in the foreground reaching toward a loot chest with iron ingots and bread inside, a monster spawner behind spinning with flames as zombies and skeletons appear, torches on the walls casting flickering shadows, blocky Hatsune Miku with teal twin-tails fighting a zombie with an iron sword beside the viewer, tense adventurous mood, low hearts on the HUD",
+     "usage": {
+      "input_tokens": 94,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 94
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1252
+     },
+     "bytes": 1796867
+    },
+    {
+     "name": "fpv_archery_range",
+     "caption": "第一人称：森林靶场拉弓射靶",
+     "file": "output/batch12/fpv_archery_range.png",
+     "thumb": "thumbs/fpv_archery_range.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot at a forest archery range, blocky hands in the foreground drawing a bow aimed at a target block on a hay bale, several arrows already stuck around the bullseye, blocky Hatsune Miku with teal twin-tails beside the viewer drawing her own bow and smiling competitively, straw targets at different distances, sunbeams through spruce trees, HUD hotbar and bow charge visible",
+     "usage": {
+      "input_tokens": 89,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 89
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 604
+     },
+     "bytes": 2029186
+    },
+    {
+     "name": "tp_bubble_column",
+     "caption": "第三人称：玻璃气泡柱电梯升上海底基地",
+     "file": "output/batch12/tp_bubble_column.png",
+     "thumb": "thumbs/tp_bubble_column.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person shot, blocky Minecraft Hatsune Miku rising inside a tall glass bubble column elevator underwater, soul sand at the bottom sending up streams of bubbles, excited delighted expression with twin-tails floating upward, dolphins and sea lanterns outside the glass, prismarine and quartz base structures, sunbeams refracting through the water and glass, playful sense of wonder, Minecraft shaders",
+     "usage": {
+      "input_tokens": 82,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 82
+      },
+      "output_tokens": 472,
+      "output_tokens_details": {
+       "image_tokens": 472,
+       "text_tokens": 0
+      },
+      "total_tokens": 554
+     },
+     "bytes": 2317448
+    },
+    {
+     "name": "tp_phantom_night_ocean",
+     "caption": "第三人称：满月海面小船上挥剑挡幻翼",
+     "file": "output/batch12/tp_phantom_night_ocean.png",
+     "thumb": "thumbs/tp_phantom_night_ocean.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person dramatic night shot, blocky Minecraft Hatsune Miku in a small wooden boat on a dark ocean under a huge full moon, several phantoms with glowing green eyes swooping down from the sky, she raises a sword and shield while her teal twin-tails whip in the sea wind, a lantern on the boat casting warm light, bioluminescent waves and stars reflecting on the water, suspenseful night atmosphere, Minecraft screenshot with HUD",
+     "usage": {
+      "input_tokens": 98,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 98
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1256
+     },
+     "bytes": 1905577
+    },
+    {
+     "name": "tp_dragon_egg_altar",
+     "caption": "第三人称：末地返回传送门安放龙蛋",
+     "file": "output/batch12/tp_dragon_egg_altar.png",
+     "thumb": "thumbs/tp_dragon_egg_altar.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person wide shot at the End exit portal, blocky Minecraft Hatsune Miku standing on the end stone edge placing the dragon egg on the bedrock altar, glowing portal light beneath, obsidian pillars and the remains of the end fountain in the background, fireworks from her victory bursting in the dark End sky, her teal twin-tails luminous in the portal glow, triumphant and magical mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 88,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 88
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1246
+     },
+     "bytes": 2057872
+    },
+    {
+     "name": "sp_pig_race_pov",
+     "caption": "第二人称：以骑猪村民视角看初音飙猪",
+     "file": "output/batch12/sp_pig_race_pov.png",
+     "thumb": "thumbs/sp_pig_race_pov.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "second",
+     "perspectiveLabel": "第二人称",
+     "prompt": "Second-person point-of-view shot from the eyes of a villager riding a racing pig: blocky Minecraft Hatsune Miku on her pink pig surges alongside the viewer on a sunny plains village path, leaning forward with a big competitive grin and holding a carrot on a stick out front, her teal twin-tails streaming behind, the viewer's own pig snout and carrot-on-stick visible at the bottom of the frame, other saddled pigs racing nearby, wheat fields and cheering villagers behind, dust particles and flowers kicked up, comedic playful Minecraft screenshot with HUD",
+     "usage": {
+      "input_tokens": 118,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 118
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 633
+     },
+     "bytes": 2054584
+    },
+    {
+     "name": "tp_ruined_portal",
+     "caption": "第三人称：黄昏废弃传送门与紫色光晕",
+     "file": "output/batch12/tp_ruined_portal.png",
+     "thumb": "thumbs/tp_ruined_portal.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person shot at golden hour, blocky Minecraft Hatsune Miku standing beside a Ruined Portal, half-built obsidian frame with crying obsidian and gold blocks, glowing purple portal light spilling onto the grass, a loot chest and sparking magma blocks nearby, netherrack and stone bricks scattered around, overgrown vines, misty forest behind, her teal twin-tails and face lit by purple portal glow, mysterious adventurous mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 97,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 97
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 398
+     },
+     "bytes": 2084570
+    }
+   ]
+  },
+  {
+   "batch": 13,
+   "title": "Golden Hour Finale",
+   "emoji": "🌅",
+   "intro": "金色终章：云海日出、矿洞归途、矿车隧道、丛林瀑布、海岸灯塔、沙堡（第二人称）。",
+   "count": 6,
+   "items": [
+    {
+     "name": "tp_cloud_sea_sunrise",
+     "caption": "第三人称：云海之上山巅迎日出",
+     "file": "output/batch13/tp_cloud_sea_sunrise.png",
+     "thumb": "thumbs/tp_cloud_sea_sunrise.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person epic scenic shot, blocky Minecraft Hatsune Miku standing on the summit of a jagged high mountain peak above a vast sea of clouds at sunrise, arms spread wide as her teal twin-tails billow in the wind, the sun rising over the cloud horizon in pink and gold, other snowy peaks poking through like islands, tiny valley and forest far below, sense of freedom and awe, cinematic Minecraft shaders",
+     "usage": {
+      "input_tokens": 91,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 91
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 606
+     },
+     "bytes": 2029127
+    },
+    {
+     "name": "tp_mine_exit_sunrise",
+     "caption": "第三人称：带着钻石走出矿洞迎朝阳",
+     "file": "output/batch13/tp_mine_exit_sunrise.png",
+     "thumb": "thumbs/tp_mine_exit_sunrise.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person cinematic shot, blocky Minecraft Hatsune Miku emerging from a dark mine entrance in a hillside into warm sunrise light, holding up a handful of sparkling diamonds and a glowing pickaxe, her face and outfit smudged with a little coal dust, minecart rails and lanterns behind her in the dark tunnel, wooden support beams framing the bright golden valley and trees outside, triumphant relieved smile, her teal twin-tails catching the sunrise, Minecraft shaders",
+     "usage": {
+      "input_tokens": 99,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 99
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 614
+     },
+     "bytes": 2019471
+    },
+    {
+     "name": "fpv_minecart_ride",
+     "caption": "第一人称：乘矿车穿过矿洞隧道",
+     "file": "output/batch13/fpv_minecart_ride.png",
+     "thumb": "thumbs/fpv_minecart_ride.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot riding a minecart through a winding underground mine tunnel, blocky hands gripping the minecart edge in the foreground, rails curving ahead with glowing powered rails and torches rushing past, iron ore and diamond ore sparkling in the stone walls, a bat fluttering overhead, warm torchlight streaking by, blocky Hatsune Miku with teal twin-tails in the minecart right in front of the viewer turning back and laughing, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 101,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 101
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1259
+     },
+     "bytes": 1820136
+    },
+    {
+     "name": "tp_jungle_waterfall",
+     "caption": "第三人称：丛林瀑布水潭与彩虹",
+     "file": "output/batch13/tp_jungle_waterfall.png",
+     "thumb": "thumbs/tp_jungle_waterfall.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person shot, blocky Minecraft Hatsune Miku standing on wet mossy rocks at the base of a tall jungle waterfall, arms out and laughing as cool mist swirls around her, a rainbow forming in the spray, dense jungle trees, ferns, vines and colorful flowers around the pool, parrots flying overhead, shafts of sunlight through the canopy, her teal twin-tails damp and sparkling, refreshing adventurous mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 93,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 93
+      },
+      "output_tokens": 601,
+      "output_tokens_details": {
+       "image_tokens": 601,
+       "text_tokens": 0
+      },
+      "total_tokens": 694
+     },
+     "bytes": 2713154
+    },
+    {
+     "name": "tp_coastal_lighthouse",
+     "caption": "第三人称：海岸灯塔阳台与信标光柱",
+     "file": "output/batch13/tp_coastal_lighthouse.png",
+     "thumb": "thumbs/tp_coastal_lighthouse.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person scenic dusk shot, blocky Minecraft Hatsune Miku standing on the balcony of a tall white-and-red player-built lighthouse on a rocky coast, a bright beacon beam shining from the top into the twilight sky, lanterns lighting the spiral stairs, waves crashing on rocks below, a small fishing boat sailing near the shore, purple-orange sunset over the ocean, her teal twin-tails flowing in the sea breeze, peaceful guiding light mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 97,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 97
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 612
+     },
+     "bytes": 2170010
+    },
+    {
+     "name": "sp_sandcastle_pov",
+     "caption": "第二人称：以海龟视角看初音堆沙堡",
+     "file": "output/batch13/sp_sandcastle_pov.png",
+     "thumb": "thumbs/sp_sandcastle_pov.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "second",
+     "perspectiveLabel": "第二人称",
+     "prompt": "Second-person point-of-view shot from the eyes of a tiny sea turtle resting on the sand, looking up at blocky Minecraft Hatsune Miku kneeling close on a bright midday beach, she proudly presents an elaborate sandcastle built from sandstone blocks with towers, a shell and a little flag on top, smiling gently toward the viewer, a bucket and shovel beside her, the turtle's little flippers at the bottom edge of the frame, waves foaming at the shore, a dolphin leaping in the distant waves, bright blue sky with fluffy clouds, brilliant summer sunlight, her teal twin-tails tied back, playful summer vacation mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 136,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 136
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 651
+     },
+     "bytes": 2082617
+    }
+   ]
+  }
+ ]
+}
