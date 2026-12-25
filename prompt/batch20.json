@@ -1,0 +1,46 @@
+{
+  "batch": 20,
+  "title": "Wild Weather & Skies",
+  "prompts": [
+    {
+      "name": "tp_solar_eclipse_teto",
+      "prompt": "Third-person epic shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair standing on the deck of a wooden boat on a dark calm ocean during a solar eclipse, a glowing diamond-ring corona blazing around the black sun, eerie silver-gold light on their upturned faces, lanterns glowing warm on the boat, distant blocky cliffs silhouetted, reflections of the ring on the water, awe and wonder, Minecraft shaders"
+    },
+    {
+      "name": "fpv_sandstorm_neru",
+      "prompt": "First-person Minecraft screenshot in a desert canyon during a golden sandstorm, blocky hand in the foreground holding a brass compass, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail wrapping scarves over their faces and leaning into the wind, swirling amber dust clouds and sand streaks, sandstone pillars fading into haze, warm lantern glow from Miku's belt, dramatic sandstorm, HUD hotbar visible"
+    },
+    {
+      "name": "tp_blizzard_ridge_rin_len",
+      "prompt": "Third-person action shot during a heavy blizzard on a snowy mountain ridge, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Rin with short blonde hair and Kagamine Len with short spiky blonde hair roped together in winter coats trudging toward a warm lantern-lit wooden cabin, thick snow swirling in wind, icy blue-white light with a single warm orange lantern glow, deep snowdrifts, determination and cold, cinematic Minecraft shaders"
+    },
+    {
+      "name": "tp_rainbow_meadow_teto_rin",
+      "prompt": "Third-person bright shot after rain, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair running through a wet flower meadow, a huge vivid rainbow arcing across the clearing sky behind them, wet grass and puddles reflecting the sky, fresh sunlight and floating droplets, joyful laughing expressions, fresh clean spring atmosphere, Minecraft shaders"
+    },
+    {
+      "name": "sp_monsoon_umbrella_len",
+      "prompt": "Second-person point-of-view shot from Kagamine Len's eyes walking beside blocky Minecraft Hatsune Miku with teal twin-tails in a sudden monsoon downpour on a village street, Miku laughs and tilts a clear blocky glass umbrella toward the viewer, raindrops splashing off it, the viewer's blocky hand gripping the umbrella handle at the bottom edge, puddles reflecting glowing shop lanterns and grey-blue rain, wet cobblestone, playful warm mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_frosty_sunrise_teto_len",
+      "prompt": "Third-person cold serene shot at sunrise, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Len with short spiky blonde hair crossing a small wooden footbridge over a frozen stream in a spruce forest, every branch coated in sparkling white hoarfrost, pale pink and gold sunrise light through icy mist, warm lanterns in their hands, breath clouds, quiet frozen morning, Minecraft shaders"
+    },
+    {
+      "name": "tp_storm_lighthouse_len",
+      "prompt": "Third-person dramatic shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Len with short spiky blonde hair standing on the balcony of a white-and-red lighthouse during a storm at dusk, huge blocky waves crashing against the rocks below, spray flying, dark storm clouds and distant lightning, the lighthouse beam cutting through rain, warm lantern light on their wind-blown hair and clothes, exciting wild mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_heat_mirage_badlands_neru",
+      "prompt": "Third-person shot at harsh noon, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail resting under a striped wool awning beside a red sandstone canyon in the badlands, glaring white-gold sun overhead, heat shimmer rippling the air and distant mesas, canteen bottles and a small blocky cactus in the shade, sweat drops, warm heat haze and dusty dry air, weary but smiling, Minecraft shaders"
+    },
+    {
+      "name": "fpv_after_rain_puddle_rin",
+      "prompt": "First-person Minecraft screenshot on a village street right after rain at golden hour, blocky hand in the foreground holding a small paper boat, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair jumping into a big puddle and splashing water, puddles reflecting golden clouds and glowing lanterns, wet stone and flowers, droplets frozen in the warm backlight, playful joyful mood, HUD hotbar visible"
+    },
+    {
+      "name": "fpv_thunder_balcony_neru",
+      "prompt": "First-person Minecraft screenshot on a clifftop balcony at twilight during a thunderstorm, blocky hands gripping the wooden railing in the foreground, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail leaning forward pointing at a huge lightning bolt striking the dark ocean, storm clouds glowing blue and violet, warm lantern light spilling from the doorway behind them, rain streaks, thrilling dramatic atmosphere, HUD hotbar visible"
+    }
+  ]
+}

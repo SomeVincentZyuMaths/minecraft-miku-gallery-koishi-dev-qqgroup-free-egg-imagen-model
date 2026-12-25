@@ -1,0 +1,46 @@
+{
+  "batch": 22,
+  "title": "Cozy Hideaways & Celebrations",
+  "prompts": [
+    {
+      "name": "tp_snowy_hot_spring_teto_neru",
+      "prompt": "Third-person cozy shot at dusk, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Akita Neru with blonde side ponytail relaxing in a steaming player-built hot spring pool surrounded by snow-covered rocks, a bamboo fence and stone lanterns, heavy snow falling gently, warm steam rising and lantern glow on their faces, snowy spruce forest behind, blissful cozy winter evening, Minecraft shaders"
+    },
+    {
+      "name": "fpv_home_baking_rin",
+      "prompt": "First-person Minecraft screenshot in a warm home kitchen on a winter morning, blocky hand in the foreground holding a tray of freshly baked gingerbread cookies, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair wearing aprons, dusted with flour and laughing behind the wooden counter, a stone furnace glowing, cocoa mugs and cookie cutters, sunlight through a frosty window, cozy sweet mood, HUD hotbar visible"
+    },
+    {
+      "name": "tp_pillow_fort_teto_len",
+      "prompt": "Third-person cozy interior shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Len with short spiky blonde hair sitting inside a blanket pillow fort in a warm wooden attic, white and colorful wool blankets draped over chairs, lanterns and fairy lights, books and snacks, rainy evening light through a round attic window, laughing with mugs of cocoa, snug magical hideaway, Minecraft shaders"
+    },
+    {
+      "name": "sp_cat_cafe_neru",
+      "prompt": "Second-person point-of-view shot through the eyes of a customer at a cozy blocky cat cafe: blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail in cute aprons behind a warm wooden counter, holding out a tray with a cake and steaming tea toward the viewer, kittens playing on shelves and on the counter, hanging plants, warm lanterns, rain on the window outside, inviting happy mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_autumn_lakeside_bonfire_teto_rin",
+      "prompt": "Third-person warm night shot at an autumn lakeside camp, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair wrapped in cozy blankets around a crackling bonfire with a blocky guitar leaning nearby, orange leaves falling, sparks swirling up into a starry sky, firelight reflecting on the dark lake, a small wooden cabin in the background, warm laughter and calm, Minecraft shaders"
+    },
+    {
+      "name": "tp_garden_tea_party_all",
+      "prompt": "Third-person bright afternoon shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Akita Neru with blonde side ponytail, Kagamine Rin and Kagamine Len with short blonde hair having a garden tea party under a flower arch, table covered with a white cloth, cakes, cookies and a teapot, bees and petals drifting in warm sunlight, colorful flower beds and a small fountain, everyone laughing with teacups raised, joyful peaceful pastel mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_cabin_fireplace_teto",
+      "prompt": "First-person Minecraft screenshot inside a cozy wooden cabin on a snowy evening, blocky hand in the foreground holding a warm mug, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair sitting on a rug beside a glowing stone fireplace, a tamed dog curled up between them, snow falling outside a big window, firelight and lantern glow on their smiling faces, books and blankets around, HUD hotbar visible"
+    },
+    {
+      "name": "tp_morning_market_rin_len",
+      "prompt": "Third-person fresh morning shot at an outdoor village produce market, blocky Minecraft Hatsune Miku with teal twin-tails holding a basket while Kagamine Rin and Kagamine Len with short blonde hair stand behind a wooden stall full of apples, carrots, bread and flowers, warm early sunbeams and light mist, hanging lanterns still glowing, villagers browsing, cheerful smiles, lively gentle morning mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_wish_tree_neru",
+      "prompt": "Third-person magical twilight shot, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail hanging small glowing wish tags onto branches of a huge old wishing tree decorated with hundreds of warm paper lanterns, purple-blue dusk sky, fireflies and drifting petals, lantern glow on their hopeful faces, a small stone path and flowers below, dreamy serene mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_flower_shop_rin",
+      "prompt": "Third-person interior shot in a cozy player-built flower shop on a sunny afternoon, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair in aprons arranging colorful bouquets in buckets and vases, glass roof with hanging plants, sunbeams full of floating pollen and petals, watering cans and ribbons, shelves of potted flowers, happy relaxed smiles, sweet bright atmosphere, Minecraft shaders"
+    }
+  ]
+}

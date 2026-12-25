@@ -1,0 +1,46 @@
+{
+  "batch": 19,
+  "title": "Twilight & Lanterns",
+  "prompts": [
+    {
+      "name": "tp_lantern_river_teto_neru",
+      "prompt": "Third-person cinematic twilight shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Akita Neru with blonde side ponytail kneeling on a wooden bridge over a dark river, releasing glowing paper lanterns onto the water, dozens of warm floating lanterns reflecting in the river, an old blocky village with lit windows and cherry trees along the banks, violet and orange twilight sky, soft warm lantern glow on their faces and outfits, dreamy peaceful festival mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_twilight_lantern_len",
+      "prompt": "First-person Minecraft screenshot on a grassy hilltop at twilight, blocky hand in the foreground holding a small glowing paper lantern, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Len with short spiky blonde hair beside the viewer lighting lanterns together, a valley of blocky village lights and drifting lanterns far below, purple-orange sunset sky with early stars and fireflies, warm lantern glow, HUD hotbar visible"
+    },
+    {
+      "name": "sp_lantern_craft_rin",
+      "prompt": "Second-person point-of-view shot from Kagamine Rin's eyes across a wooden craft table at dusk: blocky Minecraft Hatsune Miku with teal twin-tails leans forward holding out a glowing paper lantern toward the viewer, Kasane Teto with vivid red twin-drill hair beside her painting another lantern, paint pots, paper and sea lanterns on the table, warm lantern light in a cozy wooden stall, soft evening blue outside the window, joyful crafty mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_ice_lantern_festival_teto_rin",
+      "prompt": "Third-person blue-hour shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair in cozy winter coats walking through a snowy village festival of carved ice lanterns glowing from within, warm golden lantern light on the snow, falling snowflakes, spruce houses with glowing windows, deep blue twilight sky, breath mist, magical winter festival mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_frozen_waterfall_sunrise_rin",
+      "prompt": "Third-person shot at sunrise, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair standing on icy rocks before a partially frozen waterfall with sparkling icicles and a turquoise pool, warm pink-gold sunrise light hitting the ice while the shadowed ice glows cyan, mist rising, frosted spruce trees, Rin reaching out to touch an icicle, awe-struck mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_cherry_night_bridge_rin",
+      "prompt": "Third-person night shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair standing on an arched wooden bridge over a pond in a cherry blossom grove at night, glowing lanterns hanging from the branches, soft pink petals drifting through the dark air and floating on the water, warm lantern reflections and cool moonlit petals, quiet magical spring night, Minecraft shaders"
+    },
+    {
+      "name": "tp_jungle_bridge_sunset_teto_len",
+      "prompt": "Third-person adventurous shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Len with short spiky blonde hair crossing a long wooden rope bridge between giant jungle trees at golden hour, dense jungle canopy below, glowing lanterns tied to the ropes, warm orange sunbeams cutting through mist and vines, parrots flying past, sense of adventure, Minecraft shaders"
+    },
+    {
+      "name": "tp_mesa_arch_dusk_neru",
+      "prompt": "Third-person scenic shot at dusk, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail standing on a natural red sandstone arch in a badlands mesa, glowing lanterns placed along the arch, layered orange and purple terracotta canyon below, deep violet and fiery orange dusk sky, warm lantern light on their faces, vast dramatic landscape, Minecraft shaders"
+    },
+    {
+      "name": "tp_beach_bonfire_dusk_len_neru",
+      "prompt": "Third-person warm dusk shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Len with short spiky blonde hair and Akita Neru with blonde side ponytail sitting on driftwood logs around a small bonfire on a sandy beach at twilight, sparks rising into a purple-pink sky, lanterns on the sand, gentle waves with glowing reflections, warm firelight on their relaxed smiling faces, cozy end-of-day mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_sunset_garden_teto",
+      "prompt": "First-person Minecraft screenshot on a wooden rooftop garden at sunset, blocky hand in the foreground holding a glass bottle of berry juice, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair arranging glowing lanterns on a table among potted flowers and string lights, golden sunset over a blocky village and hills beyond, warm backlight and floating petals, HUD hotbar visible"
+    }
+  ]
+}

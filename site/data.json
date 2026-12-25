@@ -4,13 +4,13 @@
  "repo": "https://github.com/SomeVincentZyuMaths/minecraft-miku-gallery-koishi-dev-qqgroup-free-egg-imagen-model",
  "model": "gpt-image-2.6-sunburst",
  "modelSource": "20261224 koishi 开发群（koishi dev QQ group）群友发放的免费鸡蛋生图模型（free egg imagen model）",
- "total": 150,
- "batchCount": 18,
+ "total": 200,
+ "batchCount": 23,
  "updated": "2026-12-25",
  "perspectiveCounts": {
-  "first": 33,
-  "second": 12,
-  "third": 105
+  "first": 44,
+  "second": 17,
+  "third": 139
  },
  "batches": [
   {
@@ -3772,6 +3772,1251 @@
       "total_tokens": 625
      },
      "bytes": 2229623
+    }
+   ]
+  },
+  {
+   "batch": 19,
+   "title": "Twilight & Lanterns",
+   "emoji": "🏮",
+   "intro": "暮色与灯火：河灯、雪村冰灯、冰瀑日出、夜樱桥、丛林吊桥、恶地石拱、海滩篝火、屋顶花园。",
+   "count": 10,
+   "items": [
+    {
+     "name": "tp_lantern_river_teto_neru",
+     "caption": "第三人称：暮色河畔放河灯，初音、Teto与音留",
+     "file": "output/batch19/tp_lantern_river_teto_neru.png",
+     "thumb": "thumbs/tp_lantern_river_teto_neru.webp",
+     "model": "gpt-image-2.6-flare",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person cinematic twilight shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Akita Neru with blonde side ponytail kneeling on a wooden bridge over a dark river, releasing glowing paper lanterns onto the water, dozens of warm floating lanterns reflecting in the river, an old blocky village with lit windows and cherry trees along the banks, violet and orange twilight sky, soft warm lantern glow on their faces and outfits, dreamy peaceful festival mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 115,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 115
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1273
+     },
+     "bytes": 2040558
+    },
+    {
+     "name": "fpv_twilight_lantern_len",
+     "caption": "第一人称：暮色山顶点灯，初音与镜音连",
+     "file": "output/batch19/fpv_twilight_lantern_len.png",
+     "thumb": "thumbs/fpv_twilight_lantern_len.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot on a grassy hilltop at twilight, blocky hand in the foreground holding a small glowing paper lantern, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Len with short spiky blonde hair beside the viewer lighting lanterns together, a valley of blocky village lights and drifting lanterns far below, purple-orange sunset sky with early stars and fireflies, warm lantern glow, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 94,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 94
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 609
+     },
+     "bytes": 1907508
+    },
+    {
+     "name": "sp_lantern_craft_rin",
+     "caption": "第二人称：灯会手作摊视角，初音与Teto做灯笼",
+     "file": "output/batch19/sp_lantern_craft_rin.png",
+     "thumb": "thumbs/sp_lantern_craft_rin.webp",
+     "model": "gpt-image-2.6-flare",
+     "perspective": "second",
+     "perspectiveLabel": "第二人称",
+     "prompt": "Second-person point-of-view shot from Kagamine Rin's eyes across a wooden craft table at dusk: blocky Minecraft Hatsune Miku with teal twin-tails leans forward holding out a glowing paper lantern toward the viewer, Kasane Teto with vivid red twin-drill hair beside her painting another lantern, paint pots, paper and sea lanterns on the table, warm lantern light in a cozy wooden stall, soft evening blue outside the window, joyful crafty mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 102,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 102
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 617
+     },
+     "bytes": 1902549
+    },
+    {
+     "name": "tp_ice_lantern_festival_teto_rin",
+     "caption": "第三人称：雪村冰灯节，初音、Teto与镜音铃",
+     "file": "output/batch19/tp_ice_lantern_festival_teto_rin.png",
+     "thumb": "thumbs/tp_ice_lantern_festival_teto_rin.webp",
+     "model": "gpt-image-2",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person blue-hour shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair in cozy winter coats walking through a snowy village festival of carved ice lanterns glowing from within, warm golden lantern light on the snow, falling snowflakes, spruce houses with glowing windows, deep blue twilight sky, breath mist, magical winter festival mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 96,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 96
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 611
+     },
+     "bytes": 2340696
+    },
+    {
+     "name": "tp_frozen_waterfall_sunrise_rin",
+     "caption": "第三人称：日出冰瀑，初音与镜音铃",
+     "file": "output/batch19/tp_frozen_waterfall_sunrise_rin.png",
+     "thumb": "thumbs/tp_frozen_waterfall_sunrise_rin.webp",
+     "model": "gpt-image-2.5-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person shot at sunrise, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair standing on icy rocks before a partially frozen waterfall with sparkling icicles and a turquoise pool, warm pink-gold sunrise light hitting the ice while the shadowed ice glows cyan, mist rising, frosted spruce trees, Rin reaching out to touch an icicle, awe-struck mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 92,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 92
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 607
+     },
+     "bytes": 2540788
+    },
+    {
+     "name": "tp_cherry_night_bridge_rin",
+     "caption": "第三人称：夜樱小桥流水，初音与镜音铃",
+     "file": "output/batch19/tp_cherry_night_bridge_rin.png",
+     "thumb": "thumbs/tp_cherry_night_bridge_rin.webp",
+     "model": "gpt-image-2.6-flare",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person night shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair standing on an arched wooden bridge over a pond in a cherry blossom grove at night, glowing lanterns hanging from the branches, soft pink petals drifting through the dark air and floating on the water, warm lantern reflections and cool moonlit petals, quiet magical spring night, Minecraft shaders",
+     "usage": {
+      "input_tokens": 87,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 87
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 602
+     },
+     "bytes": 2213058
+    },
+    {
+     "name": "tp_jungle_bridge_sunset_teto_len",
+     "caption": "第三人称：日落丛林吊桥，初音、Teto与连",
+     "file": "output/batch19/tp_jungle_bridge_sunset_teto_len.png",
+     "thumb": "thumbs/tp_jungle_bridge_sunset_teto_len.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person adventurous shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Len with short spiky blonde hair crossing a long wooden rope bridge between giant jungle trees at golden hour, dense jungle canopy below, glowing lanterns tied to the ropes, warm orange sunbeams cutting through mist and vines, parrots flying past, sense of adventure, Minecraft shaders",
+     "usage": {
+      "input_tokens": 94,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 94
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 609
+     },
+     "bytes": 2381862
+    },
+    {
+     "name": "tp_mesa_arch_dusk_neru",
+     "caption": "第三人称：恶地石拱暮色，初音与亚北音留",
+     "file": "output/batch19/tp_mesa_arch_dusk_neru.png",
+     "thumb": "thumbs/tp_mesa_arch_dusk_neru.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person scenic shot at dusk, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail standing on a natural red sandstone arch in a badlands mesa, glowing lanterns placed along the arch, layered orange and purple terracotta canyon below, deep violet and fiery orange dusk sky, warm lantern light on their faces, vast dramatic landscape, Minecraft shaders",
+     "usage": {
+      "input_tokens": 86,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 86
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 601
+     },
+     "bytes": 1814776
+    },
+    {
+     "name": "tp_beach_bonfire_dusk_len_neru",
+     "caption": "第三人称：黄昏海滩篝火，初音、连与音留",
+     "file": "output/batch19/tp_beach_bonfire_dusk_len_neru.png",
+     "thumb": "thumbs/tp_beach_bonfire_dusk_len_neru.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person warm dusk shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Len with short spiky blonde hair and Akita Neru with blonde side ponytail sitting on driftwood logs around a small bonfire on a sandy beach at twilight, sparks rising into a purple-pink sky, lanterns on the sand, gentle waves with glowing reflections, warm firelight on their relaxed smiling faces, cozy end-of-day mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 99,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 99
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 400
+     },
+     "bytes": 1897950
+    },
+    {
+     "name": "fpv_sunset_garden_teto",
+     "caption": "第一人称：夕阳屋顶花园，初音与Teto摆灯",
+     "file": "output/batch19/fpv_sunset_garden_teto.png",
+     "thumb": "thumbs/fpv_sunset_garden_teto.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot on a wooden rooftop garden at sunset, blocky hand in the foreground holding a glass bottle of berry juice, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair arranging glowing lanterns on a table among potted flowers and string lights, golden sunset over a blocky village and hills beyond, warm backlight and floating petals, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 93,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 93
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1251
+     },
+     "bytes": 2009602
+    }
+   ]
+  },
+  {
+   "batch": 20,
+   "title": "Wild Weather & Skies",
+   "emoji": "🌪️",
+   "intro": "天气与天象：日食、沙尘暴、暴风雪、雨后彩虹、季风共伞、雾凇日出、风暴灯塔、热浪、水洼、雷暴露台。",
+   "count": 10,
+   "items": [
+    {
+     "name": "tp_solar_eclipse_teto",
+     "caption": "第三人称：海上日食奇观，初音与Teto",
+     "file": "output/batch20/tp_solar_eclipse_teto.png",
+     "thumb": "thumbs/tp_solar_eclipse_teto.webp",
+     "model": "gpt-image-2.6-flare",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person epic shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair standing on the deck of a wooden boat on a dark calm ocean during a solar eclipse, a glowing diamond-ring corona blazing around the black sun, eerie silver-gold light on their upturned faces, lanterns glowing warm on the boat, distant blocky cliffs silhouetted, reflections of the ring on the water, awe and wonder, Minecraft shaders",
+     "usage": {
+      "input_tokens": 104,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 104
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 619
+     },
+     "bytes": 1908211
+    },
+    {
+     "name": "fpv_sandstorm_neru",
+     "caption": "第一人称：金色沙尘暴峡谷，初音与音留",
+     "file": "output/batch20/fpv_sandstorm_neru.png",
+     "thumb": "thumbs/fpv_sandstorm_neru.webp",
+     "model": "gpt-image-2",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot in a desert canyon during a golden sandstorm, blocky hand in the foreground holding a brass compass, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail wrapping scarves over their faces and leaning into the wind, swirling amber dust clouds and sand streaks, sandstone pillars fading into haze, warm lantern glow from Miku's belt, dramatic sandstorm, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 96,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 96
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1254
+     },
+     "bytes": 2094689
+    },
+    {
+     "name": "tp_blizzard_ridge_rin_len",
+     "caption": "第三人称：暴风雪山脊，初音与镜音双子",
+     "file": "output/batch20/tp_blizzard_ridge_rin_len.png",
+     "thumb": "thumbs/tp_blizzard_ridge_rin_len.webp",
+     "model": "gpt-image-2",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person action shot during a heavy blizzard on a snowy mountain ridge, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Rin with short blonde hair and Kagamine Len with short spiky blonde hair roped together in winter coats trudging toward a warm lantern-lit wooden cabin, thick snow swirling in wind, icy blue-white light with a single warm orange lantern glow, deep snowdrifts, determination and cold, cinematic Minecraft shaders",
+     "usage": {
+      "input_tokens": 97,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 97
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 612
+     },
+     "bytes": 2351770
+    },
+    {
+     "name": "tp_rainbow_meadow_teto_rin",
+     "caption": "第三人称：雨后彩虹花甸，初音、Teto与铃",
+     "file": "output/batch20/tp_rainbow_meadow_teto_rin.png",
+     "thumb": "thumbs/tp_rainbow_meadow_teto_rin.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person bright shot after rain, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair running through a wet flower meadow, a huge vivid rainbow arcing across the clearing sky behind them, wet grass and puddles reflecting the sky, fresh sunlight and floating droplets, joyful laughing expressions, fresh clean spring atmosphere, Minecraft shaders",
+     "usage": {
+      "input_tokens": 91,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 91
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 392
+     },
+     "bytes": 2595019
+    },
+    {
+     "name": "sp_monsoon_umbrella_len",
+     "caption": "第二人称：季风骤雨共伞，初音回眸",
+     "file": "output/batch20/sp_monsoon_umbrella_len.png",
+     "thumb": "thumbs/sp_monsoon_umbrella_len.webp",
+     "model": "gpt-image-2.6-flare",
+     "perspective": "second",
+     "perspectiveLabel": "第二人称",
+     "prompt": "Second-person point-of-view shot from Kagamine Len's eyes walking beside blocky Minecraft Hatsune Miku with teal twin-tails in a sudden monsoon downpour on a village street, Miku laughs and tilts a clear blocky glass umbrella toward the viewer, raindrops splashing off it, the viewer's blocky hand gripping the umbrella handle at the bottom edge, puddles reflecting glowing shop lanterns and grey-blue rain, wet cobblestone, playful warm mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 106,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 106
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 621
+     },
+     "bytes": 2174823
+    },
+    {
+     "name": "tp_frosty_sunrise_teto_len",
+     "caption": "第三人称：雾凇日出溪桥，初音、Teto与连",
+     "file": "output/batch20/tp_frosty_sunrise_teto_len.png",
+     "thumb": "thumbs/tp_frosty_sunrise_teto_len.webp",
+     "model": "gpt-image-2",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person cold serene shot at sunrise, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Len with short spiky blonde hair crossing a small wooden footbridge over a frozen stream in a spruce forest, every branch coated in sparkling white hoarfrost, pale pink and gold sunrise light through icy mist, warm lanterns in their hands, breath clouds, quiet frozen morning, Minecraft shaders",
+     "usage": {
+      "input_tokens": 99,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 99
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 400
+     },
+     "bytes": 2562582
+    },
+    {
+     "name": "tp_storm_lighthouse_len",
+     "caption": "第三人称：风暴灯塔巨浪，初音与镜音连",
+     "file": "output/batch20/tp_storm_lighthouse_len.png",
+     "thumb": "thumbs/tp_storm_lighthouse_len.webp",
+     "model": "gpt-image-2",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person dramatic shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Len with short spiky blonde hair standing on the balcony of a white-and-red lighthouse during a storm at dusk, huge blocky waves crashing against the rocks below, spray flying, dark storm clouds and distant lightning, the lighthouse beam cutting through rain, warm lantern light on their wind-blown hair and clothes, exciting wild mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 94,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 94
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1252
+     },
+     "bytes": 2320963
+    },
+    {
+     "name": "tp_heat_mirage_badlands_neru",
+     "caption": "第三人称：正午热浪恶地，初音与音留",
+     "file": "output/batch20/tp_heat_mirage_badlands_neru.png",
+     "thumb": "thumbs/tp_heat_mirage_badlands_neru.webp",
+     "model": "gpt-image-2",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person shot at harsh noon, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail resting under a striped wool awning beside a red sandstone canyon in the badlands, glaring white-gold sun overhead, heat shimmer rippling the air and distant mesas, canteen bottles and a small blocky cactus in the shade, sweat drops, warm heat haze and dusty dry air, weary but smiling, Minecraft shaders",
+     "usage": {
+      "input_tokens": 99,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 99
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 614
+     },
+     "bytes": 1876288
+    },
+    {
+     "name": "fpv_after_rain_puddle_rin",
+     "caption": "第一人称：雨后水洼踩水，初音与镜音铃",
+     "file": "output/batch20/fpv_after_rain_puddle_rin.png",
+     "thumb": "thumbs/fpv_after_rain_puddle_rin.webp",
+     "model": "gpt-image-2.6-flare",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot on a village street right after rain at golden hour, blocky hand in the foreground holding a small paper boat, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair jumping into a big puddle and splashing water, puddles reflecting golden clouds and glowing lanterns, wet stone and flowers, droplets frozen in the warm backlight, playful joyful mood, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 95,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 95
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1253
+     },
+     "bytes": 2484182
+    },
+    {
+     "name": "fpv_thunder_balcony_neru",
+     "caption": "第一人称：雷暴海崖阳台，初音与音留",
+     "file": "output/batch20/fpv_thunder_balcony_neru.png",
+     "thumb": "thumbs/fpv_thunder_balcony_neru.webp",
+     "model": "gpt-image-2.6-flare",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot on a clifftop balcony at twilight during a thunderstorm, blocky hands gripping the wooden railing in the foreground, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail leaning forward pointing at a huge lightning bolt striking the dark ocean, storm clouds glowing blue and violet, warm lantern light spilling from the doorway behind them, rain streaks, thrilling dramatic atmosphere, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 98,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 98
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1256
+     },
+     "bytes": 2199839
+    }
+   ]
+  },
+  {
+   "batch": 21,
+   "title": "Underwater & Underground",
+   "emoji": "🫧",
+   "intro": "水下与地底：水下峡谷、夜光海湾、美西螈、紫水晶音乐会、深暗古城、地底瀑布、沉船寻宝、试炼金库、冰湖灯孔。",
+   "count": 10,
+   "items": [
+    {
+     "name": "tp_flooded_ravine_teto",
+     "caption": "第三人称：水下峡谷洞潜，初音与Teto",
+     "file": "output/batch21/tp_flooded_ravine_teto.png",
+     "thumb": "thumbs/tp_flooded_ravine_teto.webp",
+     "model": "gpt-image-2.5-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person underwater shot inside a flooded ravine, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair freediving through a clear turquoise flooded cave with waterfall-fed pools, shafts of sunlight pouring through a sinkhole opening above, sea pickles and glowing lichen, Miku holding a glowing lantern, air bubbles and rocky arches, Teto pointing ahead excitedly, adventurous wonder, Minecraft shaders",
+     "usage": {
+      "input_tokens": 97,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 97
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1255
+     },
+     "bytes": 2314218
+    },
+    {
+     "name": "fpv_bioluminescent_bay_rin",
+     "caption": "第一人称：夜光蓝海湾划船，初音与镜音铃",
+     "file": "output/batch21/fpv_bioluminescent_bay_rin.png",
+     "thumb": "thumbs/fpv_bioluminescent_bay_rin.webp",
+     "model": "gpt-image-2.5-sunburst",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot on a small wooden boat in a quiet bay at night, blocky hand in the foreground trailing fingers through glowing electric-blue bioluminescent water, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair sitting beside the viewer with lanterns, sparkles of blue light around the boat, dark cliffs and starry sky reflected on the water, soft glowing wake, magical calm night, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 101,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 101
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 616
+     },
+     "bytes": 1884893
+    },
+    {
+     "name": "sp_axolotl_pov_neru",
+     "caption": "第二人称：美西螈视角看初音与音留",
+     "file": "output/batch21/sp_axolotl_pov_neru.png",
+     "thumb": "thumbs/sp_axolotl_pov_neru.webp",
+     "model": "gpt-image-2.5-sunburst",
+     "perspective": "second",
+     "perspectiveLabel": "第二人称",
+     "prompt": "Second-person point-of-view shot from an axolotl's eyes in a lush cave pool looking up at blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail kneeling at the water's edge, holding a bucket and glowing glow berries and smiling down at the viewer, hanging glow berries and spore blossoms, mossy stone and bioluminescent teal-green light, tiny fish and bubbles, the axolotl's little pink gills and paws at the bottom edge, adorable serene mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 119,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 119
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 634
+     },
+     "bytes": 2073881
+    },
+    {
+     "name": "tp_amethyst_cavern_concert_rin_len",
+     "caption": "第三人称：紫水晶洞窟演唱会，初音与镜音双子",
+     "file": "output/batch21/tp_amethyst_cavern_concert_rin_len.png",
+     "thumb": "thumbs/tp_amethyst_cavern_concert_rin_len.webp",
+     "model": "gpt-image-2",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person magical shot inside a giant amethyst cavern, blocky Minecraft Hatsune Miku with teal twin-tails singing into a microphone on a crystal stage, Kagamine Rin and Kagamine Len with short blonde hair playing blocky instruments beside her, huge glowing purple amethyst clusters forming natural pillars and archways, hanging lanterns and note particles, violet and magenta light reflecting on their happy faces, tiny sparkling crystals floating in the air, underground concert wonder, Minecraft shaders",
+     "usage": {
+      "input_tokens": 101,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 101
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 402
+     },
+     "bytes": 2393770
+    },
+    {
+     "name": "tp_sculk_lantern_teto",
+     "caption": "第三人称：深暗古城提魂灯潜行，初音与Teto",
+     "file": "output/batch21/tp_sculk_lantern_teto.png",
+     "thumb": "thumbs/tp_sculk_lantern_teto.webp",
+     "model": "gpt-image-2",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person tense shot in a deep dark ancient city, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair tiptoeing across sculk-covered stone holding a single cyan soul lantern between them, sculk sensors pulsing with glowing blue tendrils and particles, ruined stone pillars and sculk catalysts, faint blue-green glow in the dark, a huge Warden silhouette far in the shadows, holding their breath, suspenseful mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 108,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 108
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 623
+     },
+     "bytes": 1691473
+    },
+    {
+     "name": "tp_underground_waterfall_rin_len",
+     "caption": "第三人称：地底瀑布洞窟，初音与镜音双子",
+     "file": "output/batch21/tp_underground_waterfall_rin_len.png",
+     "thumb": "thumbs/tp_underground_waterfall_rin_len.webp",
+     "model": "gpt-image-2.6-flare",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person adventurous shot inside a huge mossy cavern, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Rin with short blonde hair and Kagamine Len with short spiky blonde hair standing on wet rocks beside a tall underground waterfall crashing into a turquoise pool, sunbeams pouring through a hole in the cavern ceiling, lush hanging vines and glowing moss, lanterns on the rocks, mist and rainbows in the spray, excited smiles, Minecraft shaders",
+     "usage": {
+      "input_tokens": 100,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 100
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 615
+     },
+     "bytes": 2561585
+    },
+    {
+     "name": "tp_shipwreck_dive_teto_neru",
+     "caption": "第三人称：海底沉船寻宝，初音、Teto与音留",
+     "file": "output/batch21/tp_shipwreck_dive_teto_neru.png",
+     "thumb": "thumbs/tp_shipwreck_dive_teto_neru.webp",
+     "model": "gpt-image-2",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person underwater shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Akita Neru with blonde side ponytail swimming toward a sunken wooden shipwreck with tattered sails on the ocean floor, holding tridents and glowing sea lanterns, a treasure chest with gold and a map beside the wreck, kelp and schools of fish, shafts of blue-green sunlight from the surface, Drowned silhouettes lurking in the distance, treasure-hunting excitement, Minecraft shaders",
+     "usage": {
+      "input_tokens": 114,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 114
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 629
+     },
+     "bytes": 2224380
+    },
+    {
+     "name": "fpv_sculk_sneak_rin",
+     "caption": "第一人称：深暗之域铺羊毛潜行，初音与镜音铃",
+     "file": "output/batch21/fpv_sculk_sneak_rin.png",
+     "thumb": "thumbs/fpv_sculk_sneak_rin.webp",
+     "model": "gpt-image-2.6-flare",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot deep in the deep dark, blocky hand in the foreground carefully placing a white wool block onto glowing sculk, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair crouched and frozen in sneaking poses, sculk sensors and tendrils glowing pale cyan around them, ancient city ruins fading into darkness, faint blue light and silence, tense stealthy mood, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 97,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 97
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1255
+     },
+     "bytes": 1618811
+    },
+    {
+     "name": "tp_trial_vault_teto_rin",
+     "caption": "第三人称：试炼密室开启金库，初音、Teto与铃",
+     "file": "output/batch21/tp_trial_vault_teto_rin.png",
+     "thumb": "thumbs/tp_trial_vault_teto_rin.webp",
+     "model": "gpt-image-2",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person action shot inside a trial chamber, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair standing before a glowing vault block with copper bulbs and trial spawners around, Miku inserting a trial key while Teto and Rin hold glowing keys, a Breeze swirling with wind particles nearby, warm copper-orange light and cool trial chamber teal shadows, tuff brick walls, adventurous puzzle mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 108,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 108
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1266
+     },
+     "bytes": 1958390
+    },
+    {
+     "name": "tp_frozen_lake_lanterns_neru",
+     "caption": "第三人称：冰湖凿孔点灯，初音与音留",
+     "file": "output/batch21/tp_frozen_lake_lanterns_neru.png",
+     "thumb": "thumbs/tp_frozen_lake_lanterns_neru.webp",
+     "model": "gpt-image-2.5-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person night shot, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail standing on a frozen lake at night, a circular hole in the ice glowing bright turquoise from underwater light below, paper lanterns placed around the hole casting warm gold on the ice, snow-covered spruce forest and starry sky, glowing crystals and fish visible through clear ice below, breath mist, quiet wondrous cold night, Minecraft shaders",
+     "usage": {
+      "input_tokens": 99,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 99
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 614
+     },
+     "bytes": 2313897
+    }
+   ]
+  },
+  {
+   "batch": 22,
+   "title": "Cozy Hideaways & Celebrations",
+   "emoji": "🧸",
+   "intro": "温馨日常与庆祝：雪中温泉、姜饼烘焙、枕头堡垒、猫咖、秋夜篝火、花园茶会、雪夜壁炉、清晨集市、许愿树、花店。",
+   "count": 10,
+   "items": [
+    {
+     "name": "tp_snowy_hot_spring_teto_neru",
+     "caption": "第三人称：雪中温泉赏雪，初音、Teto与音留",
+     "file": "output/batch22/tp_snowy_hot_spring_teto_neru.png",
+     "thumb": "thumbs/tp_snowy_hot_spring_teto_neru.webp",
+     "model": "gpt-image-2",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person cozy shot at dusk, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Akita Neru with blonde side ponytail relaxing in a steaming player-built hot spring pool surrounded by snow-covered rocks, a bamboo fence and stone lanterns, heavy snow falling gently, warm steam rising and lantern glow on their faces, snowy spruce forest behind, blissful cozy winter evening, Minecraft shaders",
+     "usage": {
+      "input_tokens": 98,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 98
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 613
+     },
+     "bytes": 2126559
+    },
+    {
+     "name": "fpv_home_baking_rin",
+     "caption": "第一人称：冬日家中烤姜饼，初音与镜音铃",
+     "file": "output/batch22/fpv_home_baking_rin.png",
+     "thumb": "thumbs/fpv_home_baking_rin.webp",
+     "model": "gpt-image-2.6-flare",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot in a warm home kitchen on a winter morning, blocky hand in the foreground holding a tray of freshly baked gingerbread cookies, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair wearing aprons, dusted with flour and laughing behind the wooden counter, a stone furnace glowing, cocoa mugs and cookie cutters, sunlight through a frosty window, cozy sweet mood, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 97,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 97
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1255
+     },
+     "bytes": 2110803
+    },
+    {
+     "name": "tp_pillow_fort_teto_len",
+     "caption": "第三人称：阁楼枕头堡垒，初音、Teto与连",
+     "file": "output/batch22/tp_pillow_fort_teto_len.png",
+     "thumb": "thumbs/tp_pillow_fort_teto_len.webp",
+     "model": "gpt-image-2",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person cozy interior shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Len with short spiky blonde hair sitting inside a blanket pillow fort in a warm wooden attic, white and colorful wool blankets draped over chairs, lanterns and fairy lights, books and snacks, rainy evening light through a round attic window, laughing with mugs of cocoa, snug magical hideaway, Minecraft shaders",
+     "usage": {
+      "input_tokens": 100,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 100
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 615
+     },
+     "bytes": 2119096
+    },
+    {
+     "name": "sp_cat_cafe_neru",
+     "caption": "第二人称：猫咖顾客视角，初音与音留",
+     "file": "output/batch22/sp_cat_cafe_neru.png",
+     "thumb": "thumbs/sp_cat_cafe_neru.webp",
+     "model": "gpt-image-2.6-flare",
+     "perspective": "second",
+     "perspectiveLabel": "第二人称",
+     "prompt": "Second-person point-of-view shot through the eyes of a customer at a cozy blocky cat cafe: blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail in cute aprons behind a warm wooden counter, holding out a tray with a cake and steaming tea toward the viewer, kittens playing on shelves and on the counter, hanging plants, warm lanterns, rain on the window outside, inviting happy mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 100,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 100
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1258
+     },
+     "bytes": 2003412
+    },
+    {
+     "name": "tp_autumn_lakeside_bonfire_teto_rin",
+     "caption": "第三人称：秋夜湖畔篝火，初音、Teto与铃",
+     "file": "output/batch22/tp_autumn_lakeside_bonfire_teto_rin.png",
+     "thumb": "thumbs/tp_autumn_lakeside_bonfire_teto_rin.webp",
+     "model": "gpt-image-2.6-flare",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person warm night shot at an autumn lakeside camp, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair wrapped in cozy blankets around a crackling bonfire with a blocky guitar leaning nearby, orange leaves falling, sparks swirling up into a starry sky, firelight reflecting on the dark lake, a small wooden cabin in the background, warm laughter and calm, Minecraft shaders",
+     "usage": {
+      "input_tokens": 104,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 104
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 619
+     },
+     "bytes": 2152519
+    },
+    {
+     "name": "tp_garden_tea_party_all",
+     "caption": "第三人称：繁花拱门下全员下午茶",
+     "file": "output/batch22/tp_garden_tea_party_all.png",
+     "thumb": "thumbs/tp_garden_tea_party_all.webp",
+     "model": "gpt-image-2.6-flare",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person bright afternoon shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Akita Neru with blonde side ponytail, Kagamine Rin and Kagamine Len with short blonde hair having a garden tea party under a flower arch, table covered with a white cloth, cakes, cookies and a teapot, bees and petals drifting in warm sunlight, colorful flower beds and a small fountain, everyone laughing with teacups raised, joyful peaceful pastel mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 114,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 114
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 629
+     },
+     "bytes": 2260497
+    },
+    {
+     "name": "fpv_cabin_fireplace_teto",
+     "caption": "第一人称：雪夜小木屋壁炉，初音与Teto",
+     "file": "output/batch22/fpv_cabin_fireplace_teto.png",
+     "thumb": "thumbs/fpv_cabin_fireplace_teto.webp",
+     "model": "gpt-image-2.6-flare",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot inside a cozy wooden cabin on a snowy evening, blocky hand in the foreground holding a warm mug, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair sitting on a rug beside a glowing stone fireplace, a tamed dog curled up between them, snow falling outside a big window, firelight and lantern glow on their smiling faces, books and blankets around, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 100,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 100
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 615
+     },
+     "bytes": 1889107
+    },
+    {
+     "name": "tp_morning_market_rin_len",
+     "caption": "第三人称：清晨集市买菜，初音与镜音双子",
+     "file": "output/batch22/tp_morning_market_rin_len.png",
+     "thumb": "thumbs/tp_morning_market_rin_len.webp",
+     "model": "gpt-image-2",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person fresh morning shot at an outdoor village produce market, blocky Minecraft Hatsune Miku with teal twin-tails holding a basket while Kagamine Rin and Kagamine Len with short blonde hair stand behind a wooden stall full of apples, carrots, bread and flowers, warm early sunbeams and light mist, hanging lanterns still glowing, villagers browsing, cheerful smiles, lively gentle morning mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 88,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 88
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1246
+     },
+     "bytes": 2114079
+    },
+    {
+     "name": "tp_wish_tree_neru",
+     "caption": "第三人称：暮色许愿树挂灯牌，初音与音留",
+     "file": "output/batch22/tp_wish_tree_neru.png",
+     "thumb": "thumbs/tp_wish_tree_neru.webp",
+     "model": "gpt-image-2",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person magical twilight shot, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail hanging small glowing wish tags onto branches of a huge old wishing tree decorated with hundreds of warm paper lanterns, purple-blue dusk sky, fireflies and drifting petals, lantern glow on their hopeful faces, a small stone path and flowers below, dreamy serene mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 88,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 88
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 603
+     },
+     "bytes": 2367158
+    },
+    {
+     "name": "tp_flower_shop_rin",
+     "caption": "第三人称：阳光花店插花，初音与镜音铃",
+     "file": "output/batch22/tp_flower_shop_rin.png",
+     "thumb": "thumbs/tp_flower_shop_rin.webp",
+     "model": "gpt-image-2",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person interior shot in a cozy player-built flower shop on a sunny afternoon, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair in aprons arranging colorful bouquets in buckets and vases, glass roof with hanging plants, sunbeams full of floating pollen and petals, watering cans and ribbons, shelves of potted flowers, happy relaxed smiles, sweet bright atmosphere, Minecraft shaders",
+     "usage": {
+      "input_tokens": 91,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 91
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 606
+     },
+     "bytes": 2360981
+    }
+   ]
+  },
+  {
+   "batch": 23,
+   "title": "World Tour & Grand Finale",
+   "emoji": "🌠",
+   "intro": "环游与终章：樱花湖演出、花瓣湖划船、熊猫野餐、海底日出、下界熔岩桥、骆驼竞速、暮色划船、蘑菇岛雨、泻湖跳水、流星湖全员。",
+   "count": 10,
+   "items": [
+    {
+     "name": "tp_cherry_lake_concert_teto",
+     "caption": "第三人称：春日樱花湖畔演出，初音与Teto",
+     "file": "output/batch23/tp_cherry_lake_concert_teto.png",
+     "thumb": "thumbs/tp_cherry_lake_concert_teto.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person bright spring shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair performing on a flower-covered lakeside stage beneath blooming cherry trees, Miku singing into a microphone, Teto playing a blocky keyboard, pink petals swirling in the air, a crowd of blocky players waving glowsticks, sparkling blue lake and distant hills, soft pastel daylight, joyful concert energy, Minecraft shaders",
+     "usage": {
+      "input_tokens": 98,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 98
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 399
+     },
+     "bytes": 2384750
+    },
+    {
+     "name": "fpv_petal_lake_rin",
+     "caption": "第一人称：花瓣湖划船接花瓣，初音与镜音铃",
+     "file": "output/batch23/fpv_petal_lake_rin.png",
+     "thumb": "thumbs/fpv_petal_lake_rin.webp",
+     "model": "gpt-image-2",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot on a wooden rowboat floating on a cherry-petal-covered lake in spring morning, blocky hand in the foreground reaching out to catch a falling petal, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair sitting across from the viewer with oars and a picnic basket, cherry trees lining the shore, petals drifting on the water, soft golden morning light, dreamy peaceful mood, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 100,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 100
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1258
+     },
+     "bytes": 2232755
+    },
+    {
+     "name": "sp_panda_pov_teto",
+     "caption": "第二人称：熊猫视角看初音与Teto竹林野餐",
+     "file": "output/batch23/sp_panda_pov_teto.png",
+     "thumb": "thumbs/sp_panda_pov_teto.webp",
+     "model": "gpt-image-2.5-sunburst",
+     "perspective": "second",
+     "perspectiveLabel": "第二人称",
+     "prompt": "Second-person point-of-view shot from a panda's eyes at a bamboo forest picnic: blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair sit on a bamboo mat offering the viewer a bamboo shoot and a rice ball, several pandas munching bamboo around them, dappled green sunlight through tall bamboo, a small tea set and flowers, happy welcoming smiles, adorable relaxed mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 97,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 97
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 398
+     },
+     "bytes": 2185969
+    },
+    {
+     "name": "tp_underwater_sunrise_teto_rin",
+     "caption": "第三人称：海底日出潜水，初音、Teto与铃",
+     "file": "output/batch23/tp_underwater_sunrise_teto_rin.png",
+     "thumb": "thumbs/tp_underwater_sunrise_teto_rin.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person underwater shot at sunrise, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair diving near a colorful coral reef as golden-pink sunbeams pierce the surface from above, sea turtles and tropical fish swimming by, bubbles rising, glowing sea pickles and kelp, warm sunrise light mixing with turquoise water, graceful joyful mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 98,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 98
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 399
+     },
+     "bytes": 2327180
+    },
+    {
+     "name": "tp_nether_bridge_trio",
+     "caption": "第三人称：下界熔岩桥三人行，初音、音留与铃",
+     "file": "output/batch23/tp_nether_bridge_trio.png",
+     "thumb": "thumbs/tp_nether_bridge_trio.webp",
+     "model": "gpt-image-2",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person dramatic shot, blocky Minecraft Hatsune Miku with teal twin-tails, Akita Neru with blonde side ponytail and Kagamine Rin with short blonde hair crossing a blackstone bridge over a vast glowing lava lake in the Nether, orange lava light reflecting on their faces, floating embers and ash, a Nether fortress and crimson forest silhouettes in the smoky distance, Miku leading with a lantern, determined expressions, intense warm red-orange atmosphere, Minecraft shaders",
+     "usage": {
+      "input_tokens": 100,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 100
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 401
+     },
+     "bytes": 1990803
+    },
+    {
+     "name": "tp_camel_race_neru_len",
+     "caption": "第三人称：恶地骆驼竞速，初音、音留与连",
+     "file": "output/batch23/tp_camel_race_neru_len.png",
+     "thumb": "thumbs/tp_camel_race_neru_len.webp",
+     "model": "gpt-image-2",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person action shot at sunset in the badlands, blocky Minecraft Hatsune Miku with teal twin-tails, Akita Neru with blonde side ponytail and Kagamine Len with short spiky blonde hair racing saddled camels across a flat red mesa, kicking up orange dust, motion and cheerful competition, striped canyon walls and sunset sky in the background, lanterns on the camels, laughing faces, energetic fun, Minecraft shaders",
+     "usage": {
+      "input_tokens": 95,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 95
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 610
+     },
+     "bytes": 1994360
+    },
+    {
+     "name": "fpv_rowboat_twilight_teto_neru",
+     "caption": "第一人称：暮色湖面划船，初音、Teto与音留",
+     "file": "output/batch23/fpv_rowboat_twilight_teto_neru.png",
+     "thumb": "thumbs/fpv_rowboat_twilight_teto_neru.webp",
+     "model": "gpt-image-2.6-flare",
+     "perspective": "first",
+     "perspectiveLabel": "第一人称",
+     "prompt": "First-person Minecraft screenshot sitting in a wooden rowboat on a calm lake at twilight, blocky hands holding wooden oars in the foreground, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Akita Neru with blonde side ponytail sitting in the boat with glowing lanterns, water lilies and fireflies, purple-pink dusk sky reflected on the water, gentle ripples around the oars, peaceful cozy mood, HUD hotbar visible",
+     "usage": {
+      "input_tokens": 109,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 109
+      },
+      "output_tokens": 515,
+      "output_tokens_details": {
+       "image_tokens": 515,
+       "text_tokens": 0
+      },
+      "total_tokens": 624
+     },
+     "bytes": 1941264
+    },
+    {
+     "name": "tp_mushroom_rain_neru",
+     "caption": "第三人称：蘑菇岛雨中避雨，初音与音留",
+     "file": "output/batch23/tp_mushroom_rain_neru.png",
+     "thumb": "thumbs/tp_mushroom_rain_neru.webp",
+     "model": "gpt-image-2",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person cozy rain shot, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail sheltering under a giant red mushroom cap on a mushroom island during a soft rain shower, glowing lanterns hung from the stem, wet grass and small mushrooms, rain streaks and mist over a grey-green ocean, warm lantern light on their faces as they watch the rain, calm whimsical mood, Minecraft shaders",
+     "usage": {
+      "input_tokens": 95,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 95
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 396
+     },
+     "bytes": 1868360
+    },
+    {
+     "name": "tp_lagoon_jump_teto_len",
+     "caption": "第三人称：雨林泻湖跳水，初音、Teto与连",
+     "file": "output/batch23/tp_lagoon_jump_teto_len.png",
+     "thumb": "thumbs/tp_lagoon_jump_teto_len.webp",
+     "model": "gpt-image-2.6-flare",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person action shot on a bright summer day, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Len with short spiky blonde hair jumping off a mossy rock into a clear turquoise jungle lagoon, big splash and sparkling water droplets frozen mid-air, lush jungle, waterfall and vines behind, bright sunlight and a small rainbow in the mist, huge joyful expressions, energetic summer fun, Minecraft shaders",
+     "usage": {
+      "input_tokens": 101,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 101
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+       "image_tokens": 301,
+       "text_tokens": 0
+      },
+      "total_tokens": 402
+     },
+     "bytes": 2780241
+    },
+    {
+     "name": "tp_meteor_lake_all",
+     "caption": "第三人称：流星湖畔全员收官",
+     "file": "output/batch23/tp_meteor_lake_all.png",
+     "thumb": "thumbs/tp_meteor_lake_all.webp",
+     "model": "gpt-image-2.6-sunburst",
+     "perspective": "third",
+     "perspectiveLabel": "第三人称",
+     "prompt": "Third-person wide night shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Akita Neru with blonde side ponytail, Kagamine Rin and Kagamine Len with short blonde hair sitting together on a wooden dock over a mirror-calm mountain lake, wrapped in blankets with lanterns, a brilliant Milky Way and meteor shower streaking overhead, shooting stars reflected in the water, dark spruce silhouettes, warm lantern glow on their peaceful smiling faces, dreamy grand finale, Minecraft shaders",
+     "usage": {
+      "input_tokens": 117,
+      "input_tokens_details": {
+       "image_tokens": 0,
+       "text_tokens": 117
+      },
+      "output_tokens": 1158,
+      "output_tokens_details": {
+       "image_tokens": 1158,
+       "text_tokens": 0
+      },
+      "total_tokens": 1275
+     },
+     "bytes": 2414659
     }
    ]
   }

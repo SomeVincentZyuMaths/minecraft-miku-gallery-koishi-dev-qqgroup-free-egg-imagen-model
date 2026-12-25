@@ -1,0 +1,46 @@
+{
+  "batch": 23,
+  "title": "World Tour & Grand Finale",
+  "prompts": [
+    {
+      "name": "tp_cherry_lake_concert_teto",
+      "prompt": "Third-person bright spring shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair performing on a flower-covered lakeside stage beneath blooming cherry trees, Miku singing into a microphone, Teto playing a blocky keyboard, pink petals swirling in the air, a crowd of blocky players waving glowsticks, sparkling blue lake and distant hills, soft pastel daylight, joyful concert energy, Minecraft shaders"
+    },
+    {
+      "name": "fpv_petal_lake_rin",
+      "prompt": "First-person Minecraft screenshot on a wooden rowboat floating on a cherry-petal-covered lake in spring morning, blocky hand in the foreground reaching out to catch a falling petal, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair sitting across from the viewer with oars and a picnic basket, cherry trees lining the shore, petals drifting on the water, soft golden morning light, dreamy peaceful mood, HUD hotbar visible"
+    },
+    {
+      "name": "sp_panda_pov_teto",
+      "prompt": "Second-person point-of-view shot from a panda's eyes at a bamboo forest picnic: blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair sit on a bamboo mat offering the viewer a bamboo shoot and a rice ball, several pandas munching bamboo around them, dappled green sunlight through tall bamboo, a small tea set and flowers, happy welcoming smiles, adorable relaxed mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_underwater_sunrise_teto_rin",
+      "prompt": "Third-person underwater shot at sunrise, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair diving near a colorful coral reef as golden-pink sunbeams pierce the surface from above, sea turtles and tropical fish swimming by, bubbles rising, glowing sea pickles and kelp, warm sunrise light mixing with turquoise water, graceful joyful mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_nether_bridge_trio",
+      "prompt": "Third-person dramatic shot, blocky Minecraft Hatsune Miku with teal twin-tails, Akita Neru with blonde side ponytail and Kagamine Rin with short blonde hair crossing a blackstone bridge over a vast glowing lava lake in the Nether, orange lava light reflecting on their faces, floating embers and ash, a Nether fortress and crimson forest silhouettes in the smoky distance, Miku leading with a lantern, determined expressions, intense warm red-orange atmosphere, Minecraft shaders"
+    },
+    {
+      "name": "tp_camel_race_neru_len",
+      "prompt": "Third-person action shot at sunset in the badlands, blocky Minecraft Hatsune Miku with teal twin-tails, Akita Neru with blonde side ponytail and Kagamine Len with short spiky blonde hair racing saddled camels across a flat red mesa, kicking up orange dust, motion and cheerful competition, striped canyon walls and sunset sky in the background, lanterns on the camels, laughing faces, energetic fun, Minecraft shaders"
+    },
+    {
+      "name": "fpv_rowboat_twilight_teto_neru",
+      "prompt": "First-person Minecraft screenshot sitting in a wooden rowboat on a calm lake at twilight, blocky hands holding wooden oars in the foreground, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Akita Neru with blonde side ponytail sitting in the boat with glowing lanterns, water lilies and fireflies, purple-pink dusk sky reflected on the water, gentle ripples around the oars, peaceful cozy mood, HUD hotbar visible"
+    },
+    {
+      "name": "tp_mushroom_rain_neru",
+      "prompt": "Third-person cozy rain shot, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail sheltering under a giant red mushroom cap on a mushroom island during a soft rain shower, glowing lanterns hung from the stem, wet grass and small mushrooms, rain streaks and mist over a grey-green ocean, warm lantern light on their faces as they watch the rain, calm whimsical mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_lagoon_jump_teto_len",
+      "prompt": "Third-person action shot on a bright summer day, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Len with short spiky blonde hair jumping off a mossy rock into a clear turquoise jungle lagoon, big splash and sparkling water droplets frozen mid-air, lush jungle, waterfall and vines behind, bright sunlight and a small rainbow in the mist, huge joyful expressions, energetic summer fun, Minecraft shaders"
+    },
+    {
+      "name": "tp_meteor_lake_all",
+      "prompt": "Third-person wide night shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Akita Neru with blonde side ponytail, Kagamine Rin and Kagamine Len with short blonde hair sitting together on a wooden dock over a mirror-calm mountain lake, wrapped in blankets with lanterns, a brilliant Milky Way and meteor shower streaking overhead, shooting stars reflected in the water, dark spruce silhouettes, warm lantern glow on their peaceful smiling faces, dreamy grand finale, Minecraft shaders"
+    }
+  ]
+}
