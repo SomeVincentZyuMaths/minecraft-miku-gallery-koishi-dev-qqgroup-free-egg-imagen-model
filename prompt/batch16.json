@@ -1,0 +1,46 @@
+{
+  "batch": 16,
+  "title": "Sky, Sea & Hidden Wonders",
+  "prompts": [
+    {
+      "name": "tp_coral_night_rin",
+      "prompt": "Third-person underwater night shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair swimming above a colorful coral reef at night, glowing sea pickles, bioluminescent plankton and coral glowing cyan and pink, sea turtles and tropical fish, Miku holding a glowing sea lantern while Rin points at a glowing coral, moonlight god rays piercing deep blue water, bubbles, magical underwater glow, Minecraft shaders"
+    },
+    {
+      "name": "fpv_elytra_canyon_teto",
+      "prompt": "First-person Minecraft screenshot soaring over a deep coastal canyon at sunrise with elytra, blocky hands gripping the elytra wings at the sides of the frame, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair flying beside the viewer with their own elytra and firework rockets, golden clouds and a winding river far below, pink-gold sunrise light, wind streaks, HUD hotbar visible"
+    },
+    {
+      "name": "sp_dolphin_pov_teto",
+      "prompt": "Second-person point-of-view shot from the eyes of a dolphin gliding underwater beside blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair, both swimming toward the viewer with delighted smiles and bubbles around them, turquoise warm ocean with kelp, sea grass and sunbeams from the surface, a pod of dolphins around, water caustics on their blocky faces, playful magical mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_sky_island_sunset_neru",
+      "prompt": "Third-person wide shot, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail and black uniform with yellow tie standing on a floating sky island made of quartz and grass above a sea of clouds at sunset, waterfalls spilling off the island edge into the clouds, glowing lanterns and small trees, pink and gold sky, warm rim light on their hair, dreamy serene atmosphere, Minecraft shaders"
+    },
+    {
+      "name": "tp_ice_cave_crystals_rin_len",
+      "prompt": "Third-person shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Rin with short blonde hair and Kagamine Len with short spiky blonde hair exploring a glowing ice cave, tall blue ice pillars and pointed icicles, glowing lichen and sparkling frost crystals in the ice, a lantern in Miku's hand, blue refracted light and warm lantern glow on their faces, misty breath, sense of wonder, Minecraft shaders"
+    },
+    {
+      "name": "fpv_observatory_teto",
+      "prompt": "First-person Minecraft screenshot at a mountaintop observatory at night, blocky hand in the foreground adjusting a brass telescope, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair beside the viewer pointing excitedly at a brilliant meteor shower and huge blocky moon, copper and stone observatory dome, purple-blue Milky Way sky, warm lantern light on their faces, HUD hotbar visible"
+    },
+    {
+      "name": "tp_bamboo_fireflies_rin_len",
+      "prompt": "Third-person shot at blue-hour dusk, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Rin with short blonde hair and Kagamine Len with short spiky blonde hair walking a stone path through a tall bamboo forest lit by glowing lanterns, hundreds of fireflies drifting like tiny lights, a small wooden tea house with warm windows ahead, deep blue-green twilight with warm golden lantern accents, serene magical mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_underwater_base_teto",
+      "prompt": "Third-person interior shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair inside a player-built glass underwater base, a glowing conduit in the floor, sea lanterns and chests, huge glass windows showing dolphins, kelp and a sunken ship outside, deep blue underwater light with caustic patterns across the room, warm interior lanterns reflecting on their happy faces, cozy wonder, Minecraft shaders"
+    },
+    {
+      "name": "tp_mushroom_canopy_sunset_neru",
+      "prompt": "Third-person scenic shot, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail and black uniform with yellow tie sitting on top of a giant red mushroom cap on a mushroom island at sunset, overlooking the ocean and smaller giant mushrooms, warm orange-pink sunset glow, lanterns hanging from the mushroom stem, soft mist, calm ocean breeze in their hair, dreamy peaceful mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_desert_meteor_rin",
+      "prompt": "Third-person night shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair sitting on a moonlit sand dune in a vast desert, wrapped in a warm blanket with a lantern between them, meteor streaks across a brilliant starry sky and giant blocky moon, cool blue moonlight on rippled sand with warm lantern glow on their faces, Rin pointing up at a shooting star, quiet awe, Minecraft shaders"
+    }
+  ]
+}

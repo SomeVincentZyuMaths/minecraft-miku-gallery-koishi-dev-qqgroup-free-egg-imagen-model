@@ -1,0 +1,46 @@
+{
+  "batch": 14,
+  "title": "Neon Nights & After Hours",
+  "prompts": [
+    {
+      "name": "tp_neon_rooftop_teto",
+      "prompt": "Third-person cinematic shot, blocky Minecraft Hatsune Miku with long teal twin-tails, teal tie and 01 armband and blocky Minecraft Kasane Teto with vivid red twin-drill hair and dark grey outfit with red accents standing on a rain-wet rooftop of a neon-lit Minecraft city at night, glowing cyan and magenta neon signs on blocky buildings, glowstone lanterns, wet quartz slab reflections in puddles, both laughing and pointing at the skyline, cool neon reflections on their hair, cinematic Minecraft shaders"
+    },
+    {
+      "name": "fpv_arcade_night_rin",
+      "prompt": "First-person Minecraft screenshot inside a neon-lit blocky arcade at night, blocky hand in the foreground holding a glowing redstone torch, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair, white bow, white-and-yellow top and black shorts playing a wall of colorful note blocks and glowing sea lanterns like a rhythm game, pixel lights in cyan pink and yellow, glass floor reflections, excited smiles, HUD hotbar visible"
+    },
+    {
+      "name": "sp_photobooth_teto",
+      "prompt": "Second-person point-of-view shot from inside a photo booth looking out at the lens: blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair and dark grey outfit with red accents squeeze close together and pose with peace signs, pressing toward the camera in a tiny photo booth under pink and cyan neon lights, a curtain half drawn, hearts and stars on the booth wall, bright flash glow on their blocky faces, playful candid mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_rainy_crosswalk_teto",
+      "prompt": "Third-person cinematic shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair running across a neon-lit city crosswalk in light rain at night, holding hands and laughing, glowing stained-glass signs and sea lantern streetlights reflecting in wet blocky asphalt, rain streaks and splashes, blurred city towers, teal and red outfits glowing under neon, lively urban Minecraft shaders"
+    },
+    {
+      "name": "tp_night_market_rin_len",
+      "prompt": "Third-person shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Rin with short blonde hair and white bow, and Kagamine Len with short spiky blonde hair in white-and-yellow tops at a lively Minecraft night market, wooden stalls with glowstone and paper lanterns, steam rising from food, watermelon and golden carrot skewers, warm orange lantern light against deep blue dusk, lantern reflections on cobblestone, happy festival mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_rooftop_pool_neru",
+      "prompt": "First-person Minecraft screenshot on a neon-lit rooftop at night, blocky hand in the foreground holding a glass bottle of glowing cyan potion, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail, black school uniform with yellow tie sitting on the edge of a glowing rooftop pool, feet in the water, city lights and neon signs behind them, rippling turquoise reflections, relaxed smiles toward the viewer, HUD hotbar visible"
+    },
+    {
+      "name": "tp_metro_train_teto",
+      "prompt": "Third-person shot inside a modern blocky Minecraft metro carriage at night, iron and glass interior with sea lantern lights, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair sitting on a bench, Teto resting her head on Miku's shoulder, city neon lights streaking past the windows, hanging straps swaying, soft teal and red reflections on the glass, calm cozy mood, Minecraft shaders"
+    },
+    {
+      "name": "sp_ferris_wheel_neru",
+      "prompt": "Second-person point-of-view shot from a seat in a Ferris wheel gondola high above a neon Minecraft city at night: blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail and black school uniform with yellow tie sit opposite the viewer, smiling and pointing out at glowing city towers and blooming fireworks, warm gondola lantern light on their faces, cyan and pink city glow through the glass, magical night view, Minecraft shaders"
+    },
+    {
+      "name": "tp_thunder_rooftop_len",
+      "prompt": "Third-person dramatic shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Len with short spiky blonde hair and white-and-yellow top standing on a city rooftop during a neon thunderstorm at night, Miku raising a copper lightning rod, Len holding a glowing lantern, a lightning bolt splitting the dark clouds behind blocky skyscrapers, rain whipping sideways, electric blue and neon pink light reflecting off wet blocks, epic tense Minecraft shaders"
+    },
+    {
+      "name": "fpv_late_night_ramen",
+      "prompt": "First-person Minecraft screenshot at a cozy late-night street noodle stall, blocky hand in the foreground holding chopsticks over a steaming bowl, blocky Minecraft Hatsune Miku with teal twin-tails sitting across the counter in a teal scarf, smiling with closed eyes and slurping noodles, warm lantern glow over the wooden stall, rainy neon city reflections blurred behind her, steam rising, cozy intimate mood, HUD hotbar visible"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "batch": 18,
+  "title": "Slice of Life & Adventures",
+  "prompts": [
+    {
+      "name": "tp_bakery_morning_teto",
+      "prompt": "Third-person warm morning shot in a cozy blocky bakery, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair wearing aprons, pulling golden bread loaves and a cake from a stone oven, sunbeams streaming through a flower-box window, flour dust floating in the light, wooden trays and jam jars, steam rising, happy flour-smudged smiles, soft golden morning glow, Minecraft shaders"
+    },
+    {
+      "name": "fpv_camping_cocoa_rin",
+      "prompt": "First-person Minecraft screenshot at a forest campsite at blue hour, blocky hand in the foreground holding a steaming mug of hot cocoa with a roasted marshmallow on a stick, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair, white bow and white-and-yellow top sitting by a crackling campfire in front of a small tent, string lights and fireflies, deep blue evening forest with warm firelight on their faces, HUD hotbar visible"
+    },
+    {
+      "name": "tp_library_rain_len_neru",
+      "prompt": "Third-person cozy interior shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Len with short spiky blonde hair and Akita Neru with blonde side ponytail sitting at a long dark oak table in a tall player-built library, reading books while rain streams down huge windows, warm lanterns and candles on the table, shelves of colorful books rising high, soft grey rainy light mixed with warm interior glow, quiet studious mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_train_golden_teto_len",
+      "prompt": "Third-person shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Len with short spiky blonde hair leaning out of the open windows of a blocky copper-and-iron minecart train traveling through golden wheat fields at sunset, wind in their hair and happy smiles, warm golden light, sheep and hay bales in the fields, railway tracks leading toward the orange sun, sense of adventure, Minecraft shaders"
+    },
+    {
+      "name": "fpv_greenhouse_neru",
+      "prompt": "First-person Minecraft screenshot inside a misty glass greenhouse early in the morning, blocky hand in the foreground holding a water bucket, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail and black school uniform tending colorful flowers and crops, water droplets on glass panes, sunbeams cutting through mist and leaves, hanging planters and bees, lush green glow, HUD hotbar visible"
+    },
+    {
+      "name": "tp_lush_cave_picnic_teto",
+      "prompt": "Third-person magical shot inside a lush cave, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair sitting on a mossy ledge beside a glowing turquoise pool, sharing cake and tea, hanging glow berries and spore blossoms shining, dripping vines, axolotls swimming below, soft bioluminescent teal-green light with a warm lantern on their picnic cloth, serene enchanted mood, Minecraft shaders"
+    },
+    {
+      "name": "sp_dog_picnic_rin",
+      "prompt": "Second-person point-of-view shot from the eyes of a happy tamed wolf looking up at blocky Minecraft Hatsune Miku with teal twin-tails kneeling on a picnic blanket and offering the viewer a cookie, Kagamine Rin with short blonde hair and white bow sitting beside her in a flower meadow, both smiling down at the wolf, bright midday sunlight, daisies and drifting petals, picnic basket and cake, the wolf's nose and paws at the bottom edge, sweet heartwarming mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_fishing_dawn_len",
+      "prompt": "Third-person peaceful shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Len with short spiky blonde hair sitting on a wooden dock at dawn, fishing rods in the calm misty lake, thick fog drifting over the water, a soft pink and gold sunrise breaking through, a lantern and a bucket with a fish on the dock, warm light on their calm smiling faces, reflections on glassy water, quiet serene morning, Minecraft shaders"
+    },
+    {
+      "name": "tp_amethyst_minecart_neru",
+      "prompt": "Third-person shot, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail riding a minecart together along a rail through a giant glowing amethyst geode, huge purple crystal clusters sparkling, rails curving into the crystal cave, a headlamp lantern on the minecart, purple and violet light reflecting on their excited faces, floating sparkles, adventurous magical mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_sunrise_cliff_all",
+      "prompt": "Third-person wide group shot at sunrise, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Kagamine Rin and Kagamine Len with short blonde hair and Akita Neru with blonde side ponytail standing together on a grassy cliff overlooking the ocean, waving and smiling as golden sunlight spills over the horizon, wind in their hair, wildflowers and a small tent behind them, ocean waves below, warm golden sunrise glow, joyful friendship finale, Minecraft shaders"
+    }
+  ]
+}
