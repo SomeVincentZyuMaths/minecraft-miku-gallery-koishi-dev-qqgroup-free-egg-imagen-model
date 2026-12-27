@@ -6,7 +6,7 @@
  "modelSource": "20261224 koishi 开发群（koishi dev QQ group）群友发放的免费鸡蛋生图模型（free egg imagen model）",
  "total": 200,
  "batchCount": 23,
- "updated": "2026-12-25",
+ "updated": "2026-12-27",
  "perspectiveCounts": {
   "first": 44,
   "second": 17,
@@ -23,7 +23,7 @@
     {
      "name": "voxel_miku_meadow",
      "caption": "樱花林草地上的方块初音，手举大葱",
-     "file": "output/batch1/voxel_miku_meadow.png",
+     "file": "output/batch01/voxel_miku_meadow.png",
      "thumb": "thumbs/voxel_miku_meadow.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -47,7 +47,7 @@
     {
      "name": "anime_miku_concert",
      "caption": "钻石与红石块搭成的演唱会舞台",
-     "file": "output/batch1/anime_miku_concert.png",
+     "file": "output/batch01/anime_miku_concert.png",
      "thumb": "thumbs/anime_miku_concert.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -71,7 +71,7 @@
     {
      "name": "isometric_diorama",
      "caption": "等距视角：初音头像造型的浮岛舞台",
-     "file": "output/batch1/isometric_diorama.png",
+     "file": "output/batch01/isometric_diorama.png",
      "thumb": "thumbs/isometric_diorama.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -95,7 +95,7 @@
     {
      "name": "pixel_portrait",
      "caption": "樱花林中的像素风初音特写",
-     "file": "output/batch1/pixel_portrait.png",
+     "file": "output/batch01/pixel_portrait.png",
      "thumb": "thumbs/pixel_portrait.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -119,7 +119,7 @@
     {
      "name": "ghast_ride",
      "caption": "骑着快乐恶魂飞跃夕阳下的方块世界",
-     "file": "output/batch1/ghast_ride.png",
+     "file": "output/batch01/ghast_ride.png",
      "thumb": "thumbs/ghast_ride.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -143,7 +143,7 @@
     {
      "name": "redstone_music_box",
      "caption": "在橡木工坊里搭建红石点唱机",
-     "file": "output/batch1/redstone_music_box.png",
+     "file": "output/batch01/redstone_music_box.png",
      "thumb": "thumbs/redstone_music_box.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -176,7 +176,7 @@
     {
      "name": "fpv_holding_leek",
      "caption": "第一人称：手持大葱，初音回眸伸手",
-     "file": "output/batch2/fpv_holding_leek.png",
+     "file": "output/batch02/fpv_holding_leek.png",
      "thumb": "thumbs/fpv_holding_leek.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "first",
@@ -200,7 +200,7 @@
     {
      "name": "fpv_concert_crowd",
      "caption": "第一人称：演唱会内场挥舞荧光棒",
-     "file": "output/batch2/fpv_concert_crowd.png",
+     "file": "output/batch02/fpv_concert_crowd.png",
      "thumb": "thumbs/fpv_concert_crowd.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "first",
@@ -224,7 +224,7 @@
     {
      "name": "fpv_mining_torch",
      "caption": "第一人称：矿洞里火把照明挖钻石",
-     "file": "output/batch2/fpv_mining_torch.png",
+     "file": "output/batch02/fpv_mining_torch.png",
      "thumb": "thumbs/fpv_mining_torch.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "first",
@@ -248,7 +248,7 @@
     {
      "name": "fpv_holding_hands",
      "caption": "第一人称：夕阳樱花林里牵手散步",
-     "file": "output/batch2/fpv_holding_hands.png",
+     "file": "output/batch02/fpv_holding_hands.png",
      "thumb": "thumbs/fpv_holding_hands.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "first",
@@ -272,7 +272,7 @@
     {
      "name": "tp_elytra_flight",
      "caption": "第三人称：鞘翅飞越巨型初音像素画",
-     "file": "output/batch2/tp_elytra_flight.png",
+     "file": "output/batch02/tp_elytra_flight.png",
      "thumb": "thumbs/tp_elytra_flight.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -296,7 +296,7 @@
     {
      "name": "tp_minecart_side",
      "caption": "第三人称：矿车侧拍，后挂一车大葱",
-     "file": "output/batch2/tp_minecart_side.png",
+     "file": "output/batch02/tp_minecart_side.png",
      "thumb": "thumbs/tp_minecart_side.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -320,7 +320,7 @@
     {
      "name": "tp_ender_dragon_low_angle",
      "caption": "第三人称：末地低角度仰视末影龙",
-     "file": "output/batch2/tp_ender_dragon_low_angle.png",
+     "file": "output/batch02/tp_ender_dragon_low_angle.png",
      "thumb": "thumbs/tp_ender_dragon_low_angle.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -344,7 +344,7 @@
     {
      "name": "tp_aerial_build",
      "caption": "第三人称：高空俯视建造中的巨型初音雕像",
-     "file": "output/batch2/tp_aerial_build.png",
+     "file": "output/batch02/tp_aerial_build.png",
      "thumb": "thumbs/tp_aerial_build.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -377,7 +377,7 @@
     {
      "name": "mushroom_island_fpv",
      "caption": "第一人称：蘑菇岛牵着哞菇散步",
-     "file": "output/batch3/mushroom_island_fpv.png",
+     "file": "output/batch03/mushroom_island_fpv.png",
      "thumb": "thumbs/mushroom_island_fpv.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "first",
@@ -401,7 +401,7 @@
     {
      "name": "nether_strider_tp",
      "caption": "第三人称：下界岩浆湖上骑炽足兽",
-     "file": "output/batch3/nether_strider_tp.png",
+     "file": "output/batch03/nether_strider_tp.png",
      "thumb": "thumbs/nether_strider_tp.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -425,7 +425,7 @@
     {
      "name": "deep_dark_ancient_city",
      "caption": "第三人称：深暗之域潜行，监守者逼近",
-     "file": "output/batch3/deep_dark_ancient_city.png",
+     "file": "output/batch03/deep_dark_ancient_city.png",
      "thumb": "thumbs/deep_dark_ancient_city.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -449,7 +449,7 @@
     {
      "name": "snowy_taiga_aurora",
      "caption": "第三人称：雪针叶林极光下堆雪傀儡",
-     "file": "output/batch3/snowy_taiga_aurora.png",
+     "file": "output/batch03/snowy_taiga_aurora.png",
      "thumb": "thumbs/snowy_taiga_aurora.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -473,7 +473,7 @@
     {
      "name": "coral_reef_fpv",
      "caption": "第一人称：珊瑚礁海底潜水",
-     "file": "output/batch3/coral_reef_fpv.png",
+     "file": "output/batch03/coral_reef_fpv.png",
      "thumb": "thumbs/coral_reef_fpv.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "first",
@@ -497,7 +497,7 @@
     {
      "name": "badlands_mesa_tp",
      "caption": "第三人称：恶地骑骆驼看日落",
-     "file": "output/batch3/badlands_mesa_tp.png",
+     "file": "output/batch03/badlands_mesa_tp.png",
      "thumb": "thumbs/badlands_mesa_tp.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -521,7 +521,7 @@
     {
      "name": "bamboo_jungle_tp",
      "caption": "第三人称：竹林里荡藤蔓，鹦鹉环绕",
-     "file": "output/batch3/bamboo_jungle_tp.png",
+     "file": "output/batch03/bamboo_jungle_tp.png",
      "thumb": "thumbs/bamboo_jungle_tp.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -545,7 +545,7 @@
     {
      "name": "pale_garden_tp",
      "caption": "第三人称：苍白之园浓雾中的嘎枝",
-     "file": "output/batch3/pale_garden_tp.png",
+     "file": "output/batch03/pale_garden_tp.png",
      "thumb": "thumbs/pale_garden_tp.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -569,7 +569,7 @@
     {
      "name": "trial_chamber_fpv",
      "caption": "第一人称：试炼密室铜灯与旋风人",
-     "file": "output/batch3/trial_chamber_fpv.png",
+     "file": "output/batch03/trial_chamber_fpv.png",
      "thumb": "thumbs/trial_chamber_fpv.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "first",
@@ -593,7 +593,7 @@
     {
      "name": "swamp_boat_dusk",
      "caption": "第三人称：薄暮沼泽里划船",
-     "file": "output/batch3/swamp_boat_dusk.png",
+     "file": "output/batch03/swamp_boat_dusk.png",
      "thumb": "thumbs/swamp_boat_dusk.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -626,7 +626,7 @@
     {
      "name": "nether_portal_exit",
      "caption": "第三人称：从下界传送门走出，紫色粒子环绕",
-     "file": "output/batch4/nether_portal_exit.png",
+     "file": "output/batch04/nether_portal_exit.png",
      "thumb": "thumbs/nether_portal_exit.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -650,7 +650,7 @@
     {
      "name": "fpv_fishing_sunrise",
      "caption": "第一人称：日出湖边钓鱼，初音坐在旁边",
-     "file": "output/batch4/fpv_fishing_sunrise.png",
+     "file": "output/batch04/fpv_fishing_sunrise.png",
      "thumb": "thumbs/fpv_fishing_sunrise.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "first",
@@ -674,7 +674,7 @@
     {
      "name": "tp_village_market",
      "caption": "第三人称：平原村庄集市用绿宝石交易",
-     "file": "output/batch4/tp_village_market.png",
+     "file": "output/batch04/tp_village_market.png",
      "thumb": "thumbs/tp_village_market.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -698,7 +698,7 @@
     {
      "name": "tp_ice_boat_race",
      "caption": "第三人称：冰刺之地蓝冰赛道飙船",
-     "file": "output/batch4/tp_ice_boat_race.png",
+     "file": "output/batch04/tp_ice_boat_race.png",
      "thumb": "thumbs/tp_ice_boat_race.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -722,7 +722,7 @@
     {
      "name": "tp_bee_meadow",
      "caption": "第三人称：繁花森林与蜜蜂、蜂蜜瓶",
-     "file": "output/batch4/tp_bee_meadow.png",
+     "file": "output/batch04/tp_bee_meadow.png",
      "thumb": "thumbs/tp_bee_meadow.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -746,7 +746,7 @@
     {
      "name": "tp_woodland_mansion",
      "caption": "第三人称：林地府邸图书馆遇唤魔者",
-     "file": "output/batch4/tp_woodland_mansion.png",
+     "file": "output/batch04/tp_woodland_mansion.png",
      "thumb": "thumbs/tp_woodland_mansion.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -770,7 +770,7 @@
     {
      "name": "fpv_redstone_lab",
      "caption": "第一人称：红石实验室里铺红石线",
-     "file": "output/batch4/fpv_redstone_lab.png",
+     "file": "output/batch04/fpv_redstone_lab.png",
      "thumb": "thumbs/fpv_redstone_lab.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "first",
@@ -794,7 +794,7 @@
     {
      "name": "tp_cozy_cabin_rain",
      "caption": "第三人称：雨夜小木屋壁炉旁撸猫",
-     "file": "output/batch4/tp_cozy_cabin_rain.png",
+     "file": "output/batch04/tp_cozy_cabin_rain.png",
      "thumb": "thumbs/tp_cozy_cabin_rain.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -827,7 +827,7 @@
     {
      "name": "fpv_lush_cave",
      "caption": "第一人称：繁茂洞穴提美西螈桶",
-     "file": "output/batch5/fpv_lush_cave.png",
+     "file": "output/batch05/fpv_lush_cave.png",
      "thumb": "thumbs/fpv_lush_cave.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "first",
@@ -851,7 +851,7 @@
     {
      "name": "tp_sky_rollercoaster",
      "caption": "第三人称：落日天空矿车过山车",
-     "file": "output/batch5/tp_sky_rollercoaster.png",
+     "file": "output/batch05/tp_sky_rollercoaster.png",
      "thumb": "thumbs/tp_sky_rollercoaster.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -875,7 +875,7 @@
     {
      "name": "tp_wither_battle",
      "caption": "第三人称：灵魂沙峡谷仰射凋灵",
-     "file": "output/batch5/tp_wither_battle.png",
+     "file": "output/batch05/tp_wither_battle.png",
      "thumb": "thumbs/tp_wither_battle.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -899,7 +899,7 @@
     {
      "name": "tp_raid_village",
      "caption": "第三人称：村庄袭击战，与铁傀儡并肩",
-     "file": "output/batch5/tp_raid_village.png",
+     "file": "output/batch05/tp_raid_village.png",
      "thumb": "thumbs/tp_raid_village.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -923,7 +923,7 @@
     {
      "name": "fpv_enchanting_table",
      "caption": "第一人称：附魔台前手持附魔钻石剑",
-     "file": "output/batch5/fpv_enchanting_table.png",
+     "file": "output/batch05/fpv_enchanting_table.png",
      "thumb": "thumbs/fpv_enchanting_table.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "first",
@@ -947,7 +947,7 @@
     {
      "name": "tp_archaeology_sniffer",
      "caption": "第三人称：海滩考古刷可疑的沙子，嗅探兽作伴",
-     "file": "output/batch5/tp_archaeology_sniffer.png",
+     "file": "output/batch05/tp_archaeology_sniffer.png",
      "thumb": "thumbs/tp_archaeology_sniffer.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -971,7 +971,7 @@
     {
      "name": "tp_pumpkin_patch",
      "caption": "第三人称：黄昏南瓜田提南瓜灯",
-     "file": "output/batch5/tp_pumpkin_patch.png",
+     "file": "output/batch05/tp_pumpkin_patch.png",
      "thumb": "thumbs/tp_pumpkin_patch.webp",
      "model": "gpt-image-2",
      "perspective": "third",
@@ -995,7 +995,7 @@
     {
      "name": "tp_giant_treehouse",
      "caption": "第三人称：参天大树树屋村的吊桥",
-     "file": "output/batch5/tp_giant_treehouse.png",
+     "file": "output/batch05/tp_giant_treehouse.png",
      "thumb": "thumbs/tp_giant_treehouse.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1028,7 +1028,7 @@
     {
      "name": "tp_stronghold_portal",
      "caption": "第三人称：要塞末地传送门房间",
-     "file": "output/batch6/tp_stronghold_portal.png",
+     "file": "output/batch06/tp_stronghold_portal.png",
      "thumb": "thumbs/tp_stronghold_portal.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1052,7 +1052,7 @@
     {
      "name": "fpv_desert_temple_trap",
      "caption": "第一人称：沙漠神殿拆陷阱拿宝箱",
-     "file": "output/batch6/fpv_desert_temple_trap.png",
+     "file": "output/batch06/fpv_desert_temple_trap.png",
      "thumb": "thumbs/fpv_desert_temple_trap.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "first",
@@ -1076,7 +1076,7 @@
     {
      "name": "tp_bastion_barter",
      "caption": "第三人称：堡垒遗迹与猪灵以物易物",
-     "file": "output/batch6/tp_bastion_barter.png",
+     "file": "output/batch06/tp_bastion_barter.png",
      "thumb": "thumbs/tp_bastion_barter.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1100,7 +1100,7 @@
     {
      "name": "tp_jungle_temple",
      "caption": "第三人称：丛林神庙与藤蔓机关",
-     "file": "output/batch6/tp_jungle_temple.png",
+     "file": "output/batch06/tp_jungle_temple.png",
      "thumb": "thumbs/tp_jungle_temple.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1124,7 +1124,7 @@
     {
      "name": "tp_ocean_monument",
      "caption": "第三人称：海底神殿与守卫者",
-     "file": "output/batch6/tp_ocean_monument.png",
+     "file": "output/batch06/tp_ocean_monument.png",
      "thumb": "thumbs/tp_ocean_monument.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1148,7 +1148,7 @@
     {
      "name": "tp_amethyst_geode",
      "caption": "第三人称：紫水晶洞内部探索",
-     "file": "output/batch6/tp_amethyst_geode.png",
+     "file": "output/batch06/tp_amethyst_geode.png",
      "thumb": "thumbs/tp_amethyst_geode.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1172,7 +1172,7 @@
     {
      "name": "tp_end_city",
      "caption": "第三人称：末地城与潜影贝",
-     "file": "output/batch6/tp_end_city.png",
+     "file": "output/batch06/tp_end_city.png",
      "thumb": "thumbs/tp_end_city.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1196,7 +1196,7 @@
     {
      "name": "tp_mangrove_frogs",
      "caption": "第三人称：红树林沼泽与青蛙",
-     "file": "output/batch6/tp_mangrove_frogs.png",
+     "file": "output/batch06/tp_mangrove_frogs.png",
      "thumb": "thumbs/tp_mangrove_frogs.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1229,7 +1229,7 @@
     {
      "name": "tp_creeper_standoff",
      "caption": "第三人称：与高压苦力怕对峙",
-     "file": "output/batch7/tp_creeper_standoff.png",
+     "file": "output/batch07/tp_creeper_standoff.png",
      "thumb": "thumbs/tp_creeper_standoff.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1253,7 +1253,7 @@
     {
      "name": "tp_campfire_stars",
      "caption": "第三人称：星空下森林露营烤面包",
-     "file": "output/batch7/tp_campfire_stars.png",
+     "file": "output/batch07/tp_campfire_stars.png",
      "thumb": "thumbs/tp_campfire_stars.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1277,7 +1277,7 @@
     {
      "name": "tp_windswept_horse",
      "caption": "第三人称：风袭丘陵骑马，山羊作伴",
-     "file": "output/batch7/tp_windswept_horse.png",
+     "file": "output/batch07/tp_windswept_horse.png",
      "thumb": "thumbs/tp_windswept_horse.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1301,7 +1301,7 @@
     {
      "name": "tp_blaze_fortress",
      "caption": "第三人称：下界要塞迎战烈焰人",
-     "file": "output/batch7/tp_blaze_fortress.png",
+     "file": "output/batch07/tp_blaze_fortress.png",
      "thumb": "thumbs/tp_blaze_fortress.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1325,7 +1325,7 @@
     {
      "name": "fpv_brewing_stand",
      "caption": "第一人称：炼药锅与酿造台旁递药水",
-     "file": "output/batch7/fpv_brewing_stand.png",
+     "file": "output/batch07/fpv_brewing_stand.png",
      "thumb": "thumbs/fpv_brewing_stand.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "first",
@@ -1349,7 +1349,7 @@
     {
      "name": "fpv_spyglass_stars",
      "caption": "第一人称：山顶用望远镜看流星",
-     "file": "output/batch7/fpv_spyglass_stars.png",
+     "file": "output/batch07/fpv_spyglass_stars.png",
      "thumb": "thumbs/fpv_spyglass_stars.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "first",
@@ -1373,7 +1373,7 @@
     {
      "name": "tp_glow_squid_lake",
      "caption": "第三人称：地下湖划船看发光鱿鱼",
-     "file": "output/batch7/tp_glow_squid_lake.png",
+     "file": "output/batch07/tp_glow_squid_lake.png",
      "thumb": "thumbs/tp_glow_squid_lake.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1397,7 +1397,7 @@
     {
      "name": "tp_turtle_hatching",
      "caption": "第三人称：月夜海滩小海龟破壳",
-     "file": "output/batch7/tp_turtle_hatching.png",
+     "file": "output/batch07/tp_turtle_hatching.png",
      "thumb": "thumbs/tp_turtle_hatching.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1421,7 +1421,7 @@
     {
      "name": "tp_shipwreck_map",
      "caption": "第三人称：沉船海滩看藏宝图",
-     "file": "output/batch7/tp_shipwreck_map.png",
+     "file": "output/batch07/tp_shipwreck_map.png",
      "thumb": "thumbs/tp_shipwreck_map.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1454,7 +1454,7 @@
     {
      "name": "tp_baby_mobs_playground",
      "caption": "第三人称：花海被幼年小动物包围",
-     "file": "output/batch8/tp_baby_mobs_playground.png",
+     "file": "output/batch08/tp_baby_mobs_playground.png",
      "thumb": "thumbs/tp_baby_mobs_playground.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1478,7 +1478,7 @@
     {
      "name": "fpv_ice_fishing",
      "caption": "第一人称：冰封海面凿洞钓鱼",
-     "file": "output/batch8/fpv_ice_fishing.png",
+     "file": "output/batch08/fpv_ice_fishing.png",
      "thumb": "thumbs/fpv_ice_fishing.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "first",
@@ -1502,7 +1502,7 @@
     {
      "name": "tp_powder_snow_mishap",
      "caption": "第三人称：陷进细雪，山羊看戏",
-     "file": "output/batch8/tp_powder_snow_mishap.png",
+     "file": "output/batch08/tp_powder_snow_mishap.png",
      "thumb": "thumbs/tp_powder_snow_mishap.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1526,7 +1526,7 @@
     {
      "name": "tp_beacon_pyramid",
      "caption": "第三人称：金字塔顶的信标光柱",
-     "file": "output/batch8/tp_beacon_pyramid.png",
+     "file": "output/batch08/tp_beacon_pyramid.png",
      "thumb": "thumbs/tp_beacon_pyramid.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1550,7 +1550,7 @@
     {
      "name": "tp_abandoned_mineshaft",
      "caption": "第三人称：废弃矿井劈蜘蛛网",
-     "file": "output/batch8/tp_abandoned_mineshaft.png",
+     "file": "output/batch08/tp_abandoned_mineshaft.png",
      "thumb": "thumbs/tp_abandoned_mineshaft.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1574,7 +1574,7 @@
     {
      "name": "tp_warped_forest_ender",
      "caption": "第三人称：诡异森林戴南瓜送方块",
-     "file": "output/batch8/tp_warped_forest_ender.png",
+     "file": "output/batch08/tp_warped_forest_ender.png",
      "thumb": "thumbs/tp_warped_forest_ender.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1598,7 +1598,7 @@
     {
      "name": "tp_savanna_sunset",
      "caption": "第三人称：金合欢树上看热带草原日落",
-     "file": "output/batch8/tp_savanna_sunset.png",
+     "file": "output/batch08/tp_savanna_sunset.png",
      "thumb": "thumbs/tp_savanna_sunset.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1622,7 +1622,7 @@
     {
      "name": "tp_dripstone_cavern",
      "caption": "第三人称：滴水石洞穴天然石桥",
-     "file": "output/batch8/tp_dripstone_cavern.png",
+     "file": "output/batch08/tp_dripstone_cavern.png",
      "thumb": "thumbs/tp_dripstone_cavern.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1646,7 +1646,7 @@
     {
      "name": "tp_birch_forest_picnic",
      "caption": "第三人称：白桦林草地野餐",
-     "file": "output/batch8/tp_birch_forest_picnic.png",
+     "file": "output/batch08/tp_birch_forest_picnic.png",
      "thumb": "thumbs/tp_birch_forest_picnic.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1670,7 +1670,7 @@
     {
      "name": "tp_dark_forest_mushrooms",
      "caption": "第三人称：黑森林巨型蘑菇与光柱",
-     "file": "output/batch8/tp_dark_forest_mushrooms.png",
+     "file": "output/batch08/tp_dark_forest_mushrooms.png",
      "thumb": "thumbs/tp_dark_forest_mushrooms.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1703,7 +1703,7 @@
     {
      "name": "tp_basalt_deltas_magma",
      "caption": "第三人称：玄武岩三角洲跳过岩浆块",
-     "file": "output/batch9/tp_basalt_deltas_magma.png",
+     "file": "output/batch09/tp_basalt_deltas_magma.png",
      "thumb": "thumbs/tp_basalt_deltas_magma.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1727,7 +1727,7 @@
     {
      "name": "sp_crimson_hoglin",
      "caption": "第二人称：以疣猪兽视角看初音递绯红菌",
-     "file": "output/batch9/sp_crimson_hoglin.png",
+     "file": "output/batch09/sp_crimson_hoglin.png",
      "thumb": "thumbs/sp_crimson_hoglin.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "second",
@@ -1751,7 +1751,7 @@
     {
      "name": "tp_chorus_forest_end",
      "caption": "第三人称：末地外岛紫颂森林与末影人",
-     "file": "output/batch9/tp_chorus_forest_end.png",
+     "file": "output/batch09/tp_chorus_forest_end.png",
      "thumb": "thumbs/tp_chorus_forest_end.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1775,7 +1775,7 @@
     {
      "name": "tp_pillager_outpost_stealth",
      "caption": "第三人称：潜行掠袭者前哨站，铁傀儡被囚",
-     "file": "output/batch9/tp_pillager_outpost_stealth.png",
+     "file": "output/batch09/tp_pillager_outpost_stealth.png",
      "thumb": "thumbs/tp_pillager_outpost_stealth.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1799,7 +1799,7 @@
     {
      "name": "tp_witch_hut_moon",
      "caption": "第三人称：满月沼泽女巫小屋熬药",
-     "file": "output/batch9/tp_witch_hut_moon.png",
+     "file": "output/batch09/tp_witch_hut_moon.png",
      "thumb": "thumbs/tp_witch_hut_moon.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1823,7 +1823,7 @@
     {
      "name": "tp_slime_trampoline",
      "caption": "第三人称：史莱姆块蹦床，开心起飞",
-     "file": "output/batch9/tp_slime_trampoline.png",
+     "file": "output/batch09/tp_slime_trampoline.png",
      "thumb": "thumbs/tp_slime_trampoline.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "third",
@@ -1847,7 +1847,7 @@
     {
      "name": "fpv_ocean_ruins_drowned",
      "caption": "第一人称：海底废墟持三叉戟战溺尸",
-     "file": "output/batch9/fpv_ocean_ruins_drowned.png",
+     "file": "output/batch09/fpv_ocean_ruins_drowned.png",
      "thumb": "thumbs/fpv_ocean_ruins_drowned.webp",
      "model": "gpt-image-2.6-sunburst",
      "perspective": "first",

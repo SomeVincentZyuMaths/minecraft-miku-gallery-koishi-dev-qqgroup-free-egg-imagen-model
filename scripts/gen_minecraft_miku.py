@@ -32,7 +32,7 @@ KEY_FILE = ROOT / "private" / "apikey.txt"
 
 
 def load_batches() -> list[dict]:
-    files = sorted(PROMPT_DIR.glob("batch*.json"))
+    files = sorted(PROMPT_DIR.glob("batch*.json"), key=lambda p: int(p.stem.replace("batch", "")))
     batches = []
     for path in files:
         data = json.loads(path.read_text(encoding="utf-8"))
@@ -181,7 +181,7 @@ def main() -> int:
                 if result.get("b64_json"):
                     img = base64.b64decode(result["b64_json"])
                     suffix = "" if len(data.get("data", [])) == 1 else f"_{i}"
-                    batch_dir = OUT_DIR / f"batch{batch.get('batch')}"
+                    batch_dir = OUT_DIR / f"batch{int(batch.get('batch')):02d}"
                     batch_dir.mkdir(parents=True, exist_ok=True)
                     out = batch_dir / f"{name}{suffix}.png"
                     out.write_bytes(img)
