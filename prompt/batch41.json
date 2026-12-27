@@ -1,0 +1,46 @@
+{
+  "batch": 41,
+  "title": "Alex's Caves & Mobs",
+  "prompts": [
+    {
+      "name": "tp_primordial_cave_teto",
+      "prompt": "Third-person adventure shot in a vast prehistoric modded cave, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair standing on a mossy rock ledge beside giant ferns and a waterfall, friendly blocky dinosaurs drinking below, sunbeams pouring through a cave opening, lush green and warm gold light, awed excited mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_magnetic_cave_rin",
+      "prompt": "First-person Minecraft screenshot inside a glowing magnetic cave, blocky hand in the foreground holding a compass-like device, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair beside the viewer, huge iron-rich rock pillars and floating metallic blocks surrounded by blue magnetic fields and sparks, cool blue and amber lighting, HUD hotbar visible"
+    },
+    {
+      "name": "sp_sugar_glider_pov_neru",
+      "prompt": "Second-person point-of-view shot from a tiny sugar glider gliding through a colorful candy-colored cave, looking down at blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail standing on striped pastel rock platforms and waving up, glowing pink, mint and yellow crystals, sparkling sugar-like dust, the glider's little paws at the bottom edge, playful sweet mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_toxic_cave_neru_len",
+      "prompt": "Third-person adventure shot in a toxic green modded cavern, blocky Minecraft Hatsune Miku with teal twin-tails, Akita Neru with blonde side ponytail and Kagamine Len with short spiky blonde hair wearing simple explorer gear and goggles pushed up, standing on a safe stone ledge above glowing acid pools and bubbling vents, giant glowing mushrooms and green mist, cautious curious mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_abyssal_chasm_teto",
+      "prompt": "First-person underwater Minecraft screenshot diving into a deep abyssal chasm, blocky hand in the foreground, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair swimming beside the viewer with glowing lanterns, giant bioluminescent creatures and coral-like structures in the dark blue trench, shafts of light from above, bubbles rising, HUD hotbar visible"
+    },
+    {
+      "name": "sp_capybara_pov_rin",
+      "prompt": "Second-person point-of-view shot from a calm capybara soaking in a warm jungle spring, looking up at blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair offering fresh melon slices and carrots, steam rising from the water, lush ferns and flowers around, golden afternoon light, the capybara's nose at the bottom edge, relaxed adorable mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_forlorn_hollows_trio",
+      "prompt": "Third-person moody adventure shot in a dark glowing underground hollow, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair exploring ancient mossy ruins lit by teal glowing mushrooms and blue lanterns, strange glowing spores drifting, deep shadows and bioluminescent plants, cautious excited mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_mimicube_treasure_len",
+      "prompt": "Third-person playful dungeon shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Len with short spiky blonde hair crouching beside an open treasure chest while a cute cube-shaped chest-mimic creature with big eyes peeks out, gold coins and glowing gems scattered on the stone floor, candles and cobwebs, warm torchlight, surprised then laughing mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_mob_menagerie_picnic_all",
+      "prompt": "Third-person cheerful afternoon shot in a sunny modded meadow, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Kagamine Rin and Kagamine Len with short blonde hair and Akita Neru with blonde side ponytail having a picnic surrounded by friendly blocky animals including capybaras, a sugar glider, a grizzly bear cub, a roadrunner and a small elephant, flowers and lanterns, joyful playful mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_cave_expedition_all",
+      "prompt": "Third-person epic finale shot inside a colossal modded cavern, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Kagamine Rin and Kagamine Len with short blonde hair and Akita Neru with blonde side ponytail standing together with lanterns on a high stone ledge, giant glowing crystals, waterfalls and lush prehistoric plants below, distant friendly blocky creatures, light beams and blue-green glow, adventurous awe, Minecraft shaders"
+    }
+  ]
+}

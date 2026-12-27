@@ -1,0 +1,46 @@
+{
+  "batch": 43,
+  "title": "Grand Modpack Finale: 400 Images",
+  "prompts": [
+    {
+      "name": "tp_400_group_photo_all",
+      "prompt": "Third-person bright afternoon group shot in a flower garden, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Kagamine Rin and Kagamine Len with short blonde hair and Akita Neru with blonde side ponytail hugging and posing in front of a giant glowing 400 sculpture made of blocks, surrounded by playful modpack relics like brass gears, a mana flower, a rocket model and a tiny dragon egg on pedestals, confetti and ribbons, warm sunshine, huge happy smiles, celebratory mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_400_banquet_cake_all",
+      "prompt": "First-person Minecraft screenshot at a grand modpack celebration banquet hall, blocky hand in the foreground holding a plate with a slice of colorful cake, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Kagamine Rin and Kagamine Len with short blonde hair and Akita Neru with blonde side ponytail gathered behind a table with a huge decorated 400 cake, brass gears and glowing mana flowers as centerpieces, lanterns and confetti, warm golden party lights, HUD hotbar visible"
+    },
+    {
+      "name": "sp_400_camera_timer_all",
+      "prompt": "Second-person point-of-view shot from a camera on a tripod in a decorated modpack exhibition hall, looking at blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Kagamine Rin and Kagamine Len with short blonde hair and Akita Neru with blonde side ponytail crowding into the frame making peace signs and silly faces, display shelves with brass gears, a rocket, glowing flowers and a dragon egg behind them, confetti drifting, bright joyful mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_atm_base_teto_neru",
+      "prompt": "Third-person wide shot in an ultimate all-mods tech-magic base, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Akita Neru with blonde side ponytail standing in a huge sleek laboratory filled with glowing AE2-style terminals, a reactor core, brass Create gears, floating magic flowers and digital screens, cyan and warm lighting, proud excited mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_create_train_rin_len",
+      "prompt": "Third-person golden hour shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Rin and Kagamine Len with short blonde hair standing on the open balcony of a gleaming brass steam train crossing a tall stone viaduct through mountains, giant brass gears and steam clouds trailing behind, fluttering banners, warm sunset light over forested valleys, adventurous joy, Minecraft shaders"
+    },
+    {
+      "name": "tp_greggtech_steam_trio",
+      "prompt": "Third-person vintage industrial shot inside a gigantic GregTech-style steam factory, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Len with short spiky blonde hair standing on a metal catwalk surrounded by bronze boilers, pipes, turbines and pressure gauges, thick steam and warm furnace glow, proud engineering mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_vault_hunters_all",
+      "prompt": "Third-person action shot inside a glowing vault dungeon, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Kagamine Rin and Kagamine Len with short blonde hair and Akita Neru with blonde side ponytail in colorful adventure armor beside an opened treasure chest full of glowing gems, crystal pillars, puzzle pillars and runes in cyan, violet and gold, excited triumphant mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_dawncraft_village_neru_len",
+      "prompt": "Third-person fantasy shot in a lively medieval village at golden hour, blocky Minecraft Hatsune Miku with teal twin-tails, Akita Neru with blonde side ponytail and Kagamine Len with short spiky blonde hair in simple fantasy adventurer outfits beside a wooden quest board and market stalls, stone towers and banners, a friendly dragon silhouette circling in the warm sky, lively cheerful mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_enigmatica_garden_neru",
+      "prompt": "First-person Minecraft screenshot in a lush hybrid tech-magic garden, blocky hand in the foreground holding a glowing gear-and-rune gadget, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail tending glowing mana flowers beside a small Create-style brass machine and a bubbling cooking pot, beehives and lanterns, warm afternoon light, HUD hotbar visible"
+    },
+    {
+      "name": "tp_400_night_parade_all",
+      "prompt": "Third-person epic night finale shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Kagamine Rin and Kagamine Len with short blonde hair and Akita Neru with blonde side ponytail riding a glowing festival float through a decorated street, the float carrying giant brass gears, a miniature rocket, glowing flowers, a tiny dragon egg and a big glowing 400 sign, lanterns and fireworks overhead, cheering crowd, magical celebratory mood, Minecraft shaders"
+    }
+  ]
+}

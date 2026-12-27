@@ -1,0 +1,46 @@
+{
+  "batch": 40,
+  "title": "Magic Mods: Botania & Thaumcraft",
+  "prompts": [
+    {
+      "name": "tp_botania_mana_garden_teto",
+      "prompt": "Third-person magical shot in a lush Botania-inspired garden, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair among giant glowing mana flowers, floating blossoms and a sparkling blue mana pool, butterflies and soft cyan sparkles drifting in the air, enchanted greenhouse light, joyful wonder, Minecraft shaders"
+    },
+    {
+      "name": "fpv_thaumcraft_research_rin",
+      "prompt": "First-person Minecraft screenshot at a wooden arcane desk, blocky hand in the foreground holding a glowing ancient research book, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair examining jars of glowing essentia and a brass thaumometer, candles and floating purple runes, shelves of mysterious artifacts, warm candlelight, HUD hotbar visible"
+    },
+    {
+      "name": "sp_magic_mirror_pov_neru",
+      "prompt": "Second-person point-of-view shot from an ornate glowing silver magic mirror, looking at blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail waving and smiling into the viewer, arcane library shelves, candles and floating blue-violet runes around, soft magical glow, an ornate carved mirror frame around the edges of the image, whimsical mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_blood_ritual_neru_len",
+      "prompt": "Third-person dramatic shot in a dark stone ritual chamber, blocky Minecraft Hatsune Miku with teal twin-tails, Akita Neru with blonde side ponytail and Kagamine Len with short spiky blonde hair standing around a glowing crimson magic circle with floating red sigils and candles, stylized red energy ribbons spiraling upward, carved pillars and drifting embers, mysterious powerful mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_arcane_workbench_teto",
+      "prompt": "First-person Minecraft screenshot at a glowing arcane workbench, blocky hand in the foreground placing a crystal wand and glowing rune shard onto the table, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair beside the viewer, floating purple symbols and levitating books, candlelit wizard workshop, HUD hotbar visible"
+    },
+    {
+      "name": "tp_eldritch_obelisk_rin_len",
+      "prompt": "Third-person eerie fantasy shot in a twisted violet forest, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Rin and Kagamine Len with short blonde hair standing before a tall glowing obelisk covered in cyan-violet runes, floating wisps and warped glowing trees, mist and arcane energy in the air, cautious fascinated expressions, Minecraft shaders"
+    },
+    {
+      "name": "sp_owl_pov_teto",
+      "prompt": "Second-person point-of-view shot from a snowy owl perched on a bookshelf, looking at blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair reading and brewing tea in a cozy wizard study, floating candles, starry night sky through a round window, warm amber light and soft blue shadows, the owl's talons at the bottom edge, cozy magical mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_gaia_arena_all",
+      "prompt": "Third-person epic battle shot in a glowing magical arena ringed by giant mana flowers, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Kagamine Rin and Kagamine Len with short blonde hair and Akita Neru with blonde side ponytail raising glowing staves and wands against a towering spirit of violet light, swirling petals and magic sparks, dramatic cyan and purple glow, brave teamwork, Minecraft shaders"
+    },
+    {
+      "name": "tp_mana_pool_dusk_rin_len",
+      "prompt": "Third-person twilight shot in a quiet enchanted garden, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Rin and Kagamine Len with short blonde hair sitting beside a glowing blue mana pool surrounded by luminous flowers and floating seeds, fireflies and soft purple dusk sky, reflections shimmering on the water, peaceful wonder, Minecraft shaders"
+    },
+    {
+      "name": "tp_arcane_academy_all",
+      "prompt": "Third-person grand finale shot in a vast magic academy hall, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Kagamine Rin and Kagamine Len with short blonde hair and Akita Neru with blonde side ponytail celebrating among floating books, glowing runes, flower garlands and swirling blue-violet magic, tall arched windows with moonlight, joyful magical mood, Minecraft shaders"
+    }
+  ]
+}

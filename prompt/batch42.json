@@ -1,0 +1,46 @@
+{
+  "batch": 42,
+  "title": "Dimension Mods: Aether, Undergarden & Space",
+  "prompts": [
+    {
+      "name": "tp_aether_sky_island_teto",
+      "prompt": "Third-person bright fantasy shot on a floating Aether-style sky island, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair standing beneath golden-leaved skyroot trees beside a glowing blue portal and a small stone altar, fluffy cloud sea stretching below and floating islands in the distance, radiant daylight, adventurous wonder, Minecraft shaders"
+    },
+    {
+      "name": "fpv_aether_sentry_rin",
+      "prompt": "First-person Minecraft screenshot on a floating golden-grass sky island, blocky hand in the foreground gripping a diamond sword, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair facing a hovering glowing cube-shaped sentry construct, marble ruins and cloud sea behind, bright sky and sparkles, HUD hotbar visible"
+    },
+    {
+      "name": "sp_flying_pig_pov_neru",
+      "prompt": "Second-person point-of-view shot from a flying pig with tiny wings gliding among floating sky islands, looking at blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail waving from a golden-oak island with a little house, cloud sea and floating lanterns below, bright pastel sky, the pig's snout at the bottom edge, whimsical joyful mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_undergarden_gloom_trio",
+      "prompt": "Third-person moody fantasy shot in the Undergarden, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair carrying lanterns along a path beneath giant glowing purple and teal mushrooms, misty cavern depths and strange glowing flora, cool eerie blue-green light with warm lantern accents, adventurous wonder, Minecraft shaders"
+    },
+    {
+      "name": "fpv_undergarden_river_rin",
+      "prompt": "First-person Minecraft screenshot paddling a wooden boat on a glowing underground river in the Undergarden, blocky hand in the foreground holding a paddle, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair ahead in another boat beside huge glowing fungi and luminous reeds, drifting spores and pale cavern light, HUD hotbar visible"
+    },
+    {
+      "name": "tp_astra_moon_base_len_neru",
+      "prompt": "Third-person sci-fi shot at a lunar base on the Moon, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Len with short spiky blonde hair and Akita Neru with blonde side ponytail in sleek space suits with helmets off, standing beside white domes, solar panels and a rover on the grey cratered surface, black starry sky and Earth glowing above, proud excited mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_astra_mars_rover_teto",
+      "prompt": "First-person Minecraft screenshot on the rust-red surface of Mars, blocky hand in the foreground resting on a rover control panel, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair beside the viewer, dust swirling past domes and solar arrays, rugged red rocks and distant mountains, salmon-pink sky with tiny moons, HUD hotbar visible"
+    },
+    {
+      "name": "sp_rover_pov_rin",
+      "prompt": "Second-person point-of-view shot from a small six-wheeled lunar rover's camera, looking at blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair planting a glowing lantern flag on the Moon, Earth rising in the black starry sky, craters and the base domes behind, rover antennae at the top edge and wheels at the bottom, playful awe mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_astra_space_station_teto_len",
+      "prompt": "Third-person cozy sci-fi shot inside a glass-walled space station corridor, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Len with short spiky blonde hair floating gently beside warm lanterns and green plants, huge windows showing stars and a glowing planet, soft blue and warm amber lights, peaceful wonder, Minecraft shaders"
+    },
+    {
+      "name": "tp_dimension_hub_all",
+      "prompt": "Third-person grand adventure shot in a glowing portal hall, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Kagamine Rin and Kagamine Len with short blonde hair and Akita Neru with blonde side ponytail standing before tall glowing portals showing a golden sky island, a dark glowing mushroom cave, a grey lunar landscape and a red desert planet, lanterns and floating particles, thrilled adventurous mood, Minecraft shaders"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "batch": 38,
+  "title": "RLCraft Hardcore Survival",
+  "prompts": [
+    {
+      "name": "fpv_dragon_fire_fight_teto",
+      "prompt": "First-person Minecraft screenshot in a rocky valley, blocky hand in the foreground gripping an iron sword and shield, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair fighting beside the viewer against a huge red dragon breathing blocky flames, smoke and glowing embers in the air, dramatic orange light on their determined faces, HUD hotbar visible"
+    },
+    {
+      "name": "tp_ice_dragon_peak_len",
+      "prompt": "Third-person epic shot on a snowy mountain ledge, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Len with short spiky blonde hair raising weapons against a towering ice dragon with frost breath and crystal scales, glacier walls and blue-white light, snow whipping in the wind, brave tense mood, Minecraft shaders"
+    },
+    {
+      "name": "sp_hippogryph_pov_neru",
+      "prompt": "Second-person point-of-view shot from a hippogryph soaring over a mountain forest at sunset, looking toward a cliff camp where blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail wave lanterns toward the viewer, orange-pink sky, the hippogryph's feathered wings at the edges of the frame, thrilling freedom mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_battle_tower_trio",
+      "prompt": "Third-person action shot inside a dangerous multi-story battle tower, blocky Minecraft Hatsune Miku with teal twin-tails swinging a diamond sword, Akita Neru with blonde side ponytail aiming a bow and Kagamine Len with short spiky blonde hair raising a shield, armored skeletons and glowing loot chests around the stone room, torchlight and sparks, tense heroic mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_sea_serpent_dusk_teto_rin",
+      "prompt": "Third-person dramatic shot on the wooden deck of a small ship at dusk, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair bracing with bows and a sword as a giant sea serpent rises from the waves around the ship, lanterns swinging, spray and orange-violet sunset, epic struggle, Minecraft shaders"
+    },
+    {
+      "name": "fpv_rlcraft_camp_night_neru",
+      "prompt": "First-person Minecraft screenshot at a small survival camp in a dark forest at night, blocky hand in the foreground holding a torch and sword, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail sitting by a campfire beside a rough tent, glowing eyes of unseen creatures in the dark trees, warm firelight against cold blue night, HUD hotbar visible"
+    },
+    {
+      "name": "sp_wolf_pup_pov_teto",
+      "prompt": "Second-person point-of-view shot from a fluffy wolf pup sitting beside a campfire, looking up at blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair roasting meat on sticks and laughing, a small tent and lanterns behind, starry night sky, the pup's paws at the bottom edge, warm loyal mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_roc_aerie_sunset_len",
+      "prompt": "Third-person epic wide shot at sunset, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Len with short spiky blonde hair standing on a cliffside roc aerie with giant feathered roc birds perched and circling around them, rugged mountain peaks and glowing orange clouds, wind-blown hair and lanterns, adventurous awe, Minecraft shaders"
+    },
+    {
+      "name": "tp_lost_cities_trio",
+      "prompt": "Third-person tense adventure shot in an overgrown ruined city at dusk, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Len with short spiky blonde hair walking down a cracked street with torches and weapons, decaying skyscrapers wrapped in vines, broken cars and flickering lanterns, eerie blue-purple twilight, cautious mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_dragon_roost_all",
+      "prompt": "Third-person epic sunrise shot at a mountain dragon roost, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Kagamine Rin and Kagamine Len with short blonde hair and Akita Neru with blonde side ponytail standing in armor with weapons beside a massive red dragon and a pale ice dragon, golden sunrise over snowy peaks, fluttering banners, victorious adventurous mood, Minecraft shaders"
+    }
+  ]
+}

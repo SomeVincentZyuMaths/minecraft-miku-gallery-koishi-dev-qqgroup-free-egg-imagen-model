@@ -1,0 +1,46 @@
+{
+  "batch": 36,
+  "title": "Farmer's Delight Country Kitchen",
+  "prompts": [
+    {
+      "name": "tp_kitchen_prep_teto",
+      "prompt": "Third-person warm morning kitchen shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair chopping tomatoes and cabbages on wooden cutting boards in a cozy farmhouse kitchen, a rich stew bubbling in a pot on the stove, hanging herbs and copper pans, golden sunlight through checkered curtains, happy cooking mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_skillet_cooking_rin",
+      "prompt": "First-person Minecraft screenshot at a rustic stove, blocky hand in the foreground holding a cast iron skillet with sizzling vegetables and golden pancakes, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair seasoning a pot beside the viewer, warm kitchen shelves with jars and bread, steam rising, HUD hotbar visible"
+    },
+    {
+      "name": "sp_scarecrow_pov_neru",
+      "prompt": "Second-person point-of-view shot from a straw scarecrow in a golden wheat field at sunset, looking at blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail carrying a harvest basket down a farm path, a red barn and lanterns in the distance, warm orange light and drifting chaff, straw arms at the edges of the frame, charming harvest mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_afternoon_tea_rin_len",
+      "prompt": "Third-person golden hour shot on a flower-covered farmhouse porch, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Rin and Kagamine Len with short blonde hair enjoying afternoon tea with pies, jam tarts and berry cakes, apple trees and rolling farmland behind, warm sunlight and drifting flower petals, cozy contented smiles, Minecraft shaders"
+    },
+    {
+      "name": "tp_market_stall_dawn_neru",
+      "prompt": "Third-person fresh morning shot at a farmers market, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail arranging baskets of tomatoes, cabbages, honey jars and freshly baked pies on a wooden stall with a striped awning, early golden sunlight, nearby villagers browsing, cheerful lively mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_stew_pot_len",
+      "prompt": "First-person Minecraft screenshot at an outdoor camp at dusk, blocky hand in the foreground stirring a rich bubbling stew in a big black pot over a campfire, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Len with short spiky blonde hair sitting beside with bowls and bread, lanterns on a nearby tent, warm firelight and twilight blue sky, HUD hotbar visible"
+    },
+    {
+      "name": "sp_bee_pov_teto",
+      "prompt": "Second-person point-of-view shot from a fuzzy bee hovering above a berry patch, looking at blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair picking strawberries into wooden baskets, flower beds and beehives around, bright noon sunlight and golden pollen motes, the bee's little legs at the bottom edge, sweet sunny mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_feast_garden_all",
+      "prompt": "Third-person festive evening shot in a lush garden under string lights, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Kagamine Rin and Kagamine Len with short blonde hair and Akita Neru with blonde side ponytail gathered around a long wooden feast table full of roast, pies, stews and berry drinks, warm lantern glow and flowers, laughing together, joyful harvest celebration, Minecraft shaders"
+    },
+    {
+      "name": "tp_fishing_cookout_teto_len",
+      "prompt": "Third-person lakeside evening shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Len with short spiky blonde hair grilling fresh fish and stirring a pot at a cozy cookout on a wooden dock, lanterns reflecting on the calm water, reeds and fireflies, warm golden light, relaxed happy mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_bakery_counter_rin_neru",
+      "prompt": "Third-person sunny morning shot at a farmhouse bakery counter, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Rin and Kagamine Len with short blonde hair handing out fresh bread loaves, fruit tarts and cookies over a wooden counter, baskets of grain and jars behind, flour dust in warm sunbeams, bright cheerful smiles, Minecraft shaders"
+    }
+  ]
+}

@@ -1,15 +1,16 @@
 # 🌸 Minecraft × 初音未来 · AI 生图画廊
 
-用 AI 图像模型生成的 **Minecraft 风格初音未来（Hatsune Miku）** 主题图集，共 300 张，全部按批次归档，附完整提示词与可复现脚本。
+用 AI 图像模型生成的 **Minecraft 风格初音未来（Hatsune Miku）** 主题图集，共 400 张，全部按批次归档，附完整提示词与可复现脚本。
 
 - 在线画廊（GitHub Pages）：<https://somevincentzyumaths.github.io/minecraft-miku-gallery-koishi-dev-qqgroup-free-egg-imagen-model/>
-- 生成模型：`gpt-image-2.6-sunburst` 等 6 个可用模型（Batch 24–33 轮换使用 `gpt-image-2.6-sunburst` / `gpt-image-2.6-flare` / `gpt-image-2.5-sunburst` / `gpt-image-2.5-flare` / `gpt-image-2` / `web/gpt-image-2`；New API 兼容网关 `claudeflare.top`）
+- 生成模型：`gpt-image-2.6-sunburst` 等 6 个可用模型（Batch 24–43 轮换使用 `gpt-image-2.6-sunburst` / `gpt-image-2.6-flare` / `gpt-image-2.5-sunburst` / `gpt-image-2.5-flare` / `gpt-image-2` / `web/gpt-image-2`；New API 兼容网关 `claudeflare.top`）
 - 模型来源：20261224 koishi 开发群（koishi dev QQ group）群友发放的免费鸡蛋生图模型（free egg imagen model）
 - 画面风格：方块/体素化的 Minecraft 世界；初音保留标志性的青色双马尾与 `01` 臂章
 - 机位覆盖：第一人称（POV + HUD）、第二人称（以生物 / 同伴 / 顾客等视角看向初音）、第三人称跟随 / 侧拍 / 低角度 / 高空俯视、等距微缩景观
 - 群系覆盖：樱花林、平原、末地、下界、深暗之域、雪针叶林、蘑菇岛、珊瑚礁、恶地、竹林、苍白之园、试炼密室、沼泽、花海、冰刺之地、灵魂沙峡谷、繁茂洞穴、红树林沼泽、风袭丘陵、热带草原、白桦林、黑森林、诡异森林、滴水石洞穴、玄武岩三角洲、绯红森林、紫颂森林、向日葵平原、草甸、原始松木针叶林等，另有要塞、海底神殿、紫水晶洞、末地城、村庄、林地府邸、树屋、温馨小屋、霓虹都市、夜市、街机厅、地铁、面包房、图书馆、玻璃花房、雪地温泉、猫咖、花店、许愿树等建筑与场景
-- 歌姬角色：初音未来（每张主角），以及重音 Teto、亚北音留、镜音铃、镜音连客串出场（Batch 14–33）
+- 歌姬角色：初音未来（每张主角），以及重音 Teto、亚北音留、镜音铃、镜音连客串出场（Batch 14–43）
 - 运动、天空与幻想场景：跑酷场、Spleef 雪场、赛艇湖、建筑赛、射箭场、牧场、果园、巫师塔与魔药工坊、飞艇与浮空岛、末地与下界、雨天室内、沙漠峡谷与西部牧场、周年庆典等
+- 整合包与模组专题（Batch 34–43）：Create 机械动力齿轮工厂与蒸汽列车、暮色森林、农夫乐事乡野厨房、AE2 与通用机械、RLCraft 硬核生存、空岛与石头世界、植物魔法与神秘时代、Alex's Caves & Mobs、天境/深暗花园/太空维度模组、400 张全模组庆典终章
 
 > 所有图片均由 AI 生成，与 Minecraft（Mojang / Microsoft）及初音未来（Crypton Future Media）官方无关。
 
@@ -51,9 +52,19 @@
 │   ├── batch31.json      # Rainy Indoor Days（10 张）
 │   ├── batch32.json      # Desert, Canyon & Badlands Adventures（10 张）
 │   ├── batch33.json      # Grand Finale: 300 Images Celebration（10 张）
+│   ├── batch34.json      # Create: Gears & Steam Factory（10 张）
+│   ├── batch35.json      # Twilight Forest Adventure（10 张）
+│   ├── batch36.json      # Farmer's Delight Country Kitchen（10 张）
+│   ├── batch37.json      # Tech Mods: AE2 & Mekanism（10 张）
+│   ├── batch38.json      # RLCraft Hardcore Survival（10 张）
+│   ├── batch39.json      # SkyFactory & StoneBlock（10 张）
+│   ├── batch40.json      # Magic Mods: Botania & Thaumcraft（10 张）
+│   ├── batch41.json      # Alex's Caves & Mobs（10 张）
+│   ├── batch42.json      # Dimension Mods: Aether, Undergarden & Space（10 张）
+│   ├── batch43.json      # Grand Modpack Finale: 400 Images（10 张）
 ├── scripts/
 │   └── gen_minecraft_miku.py   # 正式出图脚本，读取 prompt/*.json
-├── output/                 # 生成结果：batch01..batch33 子目录（PNG）+ manifest.json 元数据
+├── output/                 # 生成结果：batch01..batch43 子目录（PNG）+ manifest.json 元数据
 ├── site/                   # GitHub Pages 画廊前端（index.html / data.json / thumbs）
 ├── .github/workflows/      # GitHub Pages 自动部署 workflow
 ├── temp/                   # 临时探索脚本与日志（已 gitignore）
@@ -84,7 +95,7 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch 3 --only coral_reef_fp
 uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 ```
 
-当前 `output/` 中共 300 张 PNG，`output/manifest.json` 记录每张图的提示词、模型、尺寸与 token 用量。
+当前 `output/` 中共 400 张 PNG，`output/manifest.json` 记录每张图的提示词、模型、尺寸与 token 用量。
 
 ## 🖼️ 画廊
 
@@ -536,6 +547,146 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 | <img src="output/batch33/tp_rooftop_toast_teto_neru.png" alt="第三人称：日落天台举杯，初音、Teto与音留" width="480"><br><sub><b>第三人称：日落天台举杯，初音、Teto与音留</b><br><code>tp_rooftop_toast_teto_neru</code></sub> | <img src="output/batch33/fpv_beach_bonfire_toast_rin_len.png" alt="第一人称：星夜海滩篝火举杯，初音、铃与连" width="480"><br><sub><b>第一人称：星夜海滩篝火举杯，初音、铃与连</b><br><code>fpv_beach_bonfire_toast_rin_len</code></sub> |
 | <img src="output/batch33/tp_orchard_fairy_lights_rin_len.png" alt="第三人称：灯串果园夜舞，初音与镜音双子" width="480"><br><sub><b>第三人称：灯串果园夜舞，初音与镜音双子</b><br><code>tp_orchard_fairy_lights_rin_len</code></sub> | <img src="output/batch33/tp_train_window_sunset_len_neru.png" alt="第三人称：日落列车车窗边，初音、连与音留" width="480"><br><sub><b>第三人称：日落列车车窗边，初音、连与音留</b><br><code>tp_train_window_sunset_len_neru</code></sub> |
 | <img src="output/batch33/sp_sheep_pov_teto.png" alt="第二人称：绵羊视角看初音与Teto" width="480"><br><sub><b>第二人称：绵羊视角看初音与Teto</b><br><code>sp_sheep_pov_teto</code></sub> | <img src="output/batch33/tp_anniversary_lanterns_all.png" alt="第三人称：晨曦漫天孔明灯全员收官" width="480"><br><sub><b>第三人称：晨曦漫天孔明灯全员收官</b><br><code>tp_anniversary_lanterns_all</code></sub> |
+
+### ⚙️ Batch 34 · Create: Gears & Steam Factory（10 张）
+
+Create 机械动力专题：黄铜齿轮、蒸汽列车、机械臂、水车、自动流水线与飞艇码头，工坊与蒸汽朋克氛围拉满。
+
+提示词：[`prompt/batch34.json`](prompt/batch34.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch34/fpv_gear_factory_teto.png" alt="第一人称：齿轮工厂手持扳手，初音与Teto" width="480"><br><sub><b>第一人称：齿轮工厂手持扳手，初音与Teto</b><br><code>fpv_gear_factory_teto</code></sub> | <img src="output/batch34/tp_train_station_dawn_teto_rin.png" alt="第三人称：晨光蒸汽火车站，初音、Teto与铃" width="480"><br><sub><b>第三人称：晨光蒸汽火车站，初音、Teto与铃</b><br><code>tp_train_station_dawn_teto_rin</code></sub> |
+| <img src="output/batch34/sp_mechanical_arm_pov_neru.png" alt="第二人称：机械臂视角看工厂走廊的初音与音留" width="480"><br><sub><b>第二人称：机械臂视角看工厂走廊的初音与音留</b><br><code>sp_mechanical_arm_pov_neru</code></sub> | <img src="output/batch34/tp_water_wheel_river_len.png" alt="第三人称：河畔巨型水车工坊，初音与连" width="480"><br><sub><b>第三人称：河畔巨型水车工坊，初音与连</b><br><code>tp_water_wheel_river_len</code></sub> |
+| <img src="output/batch34/fpv_contraption_building_rin.png" alt="第一人称：工作台组装机械装置，初音与铃" width="480"><br><sub><b>第一人称：工作台组装机械装置，初音与铃</b><br><code>fpv_contraption_building_rin</code></sub> | <img src="output/batch34/tp_factory_automation_teto.png" alt="第三人称：自动化流水线工厂，初音与Teto" width="480"><br><sub><b>第三人称：自动化流水线工厂，初音与Teto</b><br><code>tp_factory_automation_teto</code></sub> |
+| <img src="output/batch34/sp_goggle_cat_pov_rin.png" alt="第二人称：护目镜猫咪视角，初音与铃修齿轮" width="480"><br><sub><b>第二人称：护目镜猫咪视角，初音与铃修齿轮</b><br><code>sp_goggle_cat_pov_rin</code></sub> | <img src="output/batch34/tp_airship_dock_dusk_all.png" alt="第三人称：暮色飞艇码头全员" width="480"><br><sub><b>第三人称：暮色飞艇码头全员</b><br><code>tp_airship_dock_dusk_all</code></sub> |
+| <img src="output/batch34/tp_factory_night_shift_len_neru.png" alt="第三人称：工厂夜班搬运，初音、连与音留" width="480"><br><sub><b>第三人称：工厂夜班搬运，初音、连与音留</b><br><code>tp_factory_night_shift_len_neru</code></sub> | <img src="output/batch34/tp_clockwork_stage_teto_rin.png" alt="第三人称：发条齿轮舞台演出，初音、Teto与铃" width="480"><br><sub><b>第三人称：发条齿轮舞台演出，初音、Teto与铃</b><br><code>tp_clockwork_stage_teto_rin</code></sub> |
+
+### 🍄 Batch 35 · Twilight Forest Adventure（10 张）
+
+暮色森林专题：花环传送门、娜迦树篱迷宫、渡鸦视角、巫妖塔、九头蛇火沼、巨树攀爬、任务羊与冰宫城堡。
+
+提示词：[`prompt/batch35.json`](prompt/batch35.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch35/tp_twilight_portal_entry_teto.png" alt="第三人称：花环传送门踏入暮色森林，初音与Teto" width="480"><br><sub><b>第三人称：花环传送门踏入暮色森林，初音与Teto</b><br><code>tp_twilight_portal_entry_teto</code></sub> | <img src="output/batch35/fpv_naga_courtyard_rin.png" alt="第一人称：树篱迷宫迎战娜迦，初音与铃" width="480"><br><sub><b>第一人称：树篱迷宫迎战娜迦，初音与铃</b><br><code>fpv_naga_courtyard_rin</code></sub> |
+| <img src="output/batch35/sp_raven_pov_neru.png" alt="第二人称：渡鸦视角看暮色林间小径，初音与音留" width="480"><br><sub><b>第二人称：渡鸦视角看暮色林间小径，初音与音留</b><br><code>sp_raven_pov_neru</code></sub> | <img src="output/batch35/tp_lich_tower_neru_len.png" alt="第三人称：巫妖塔拾级而上，初音、音留与连" width="480"><br><sub><b>第三人称：巫妖塔拾级而上，初音、音留与连</b><br><code>tp_lich_tower_neru_len</code></sub> |
+| <img src="output/batch35/tp_hydra_swamp_teto.png" alt="第三人称：火沼迎战九头蛇，初音与Teto" width="480"><br><sub><b>第三人称：火沼迎战九头蛇，初音与Teto</b><br><code>tp_hydra_swamp_teto</code></sub> | <img src="output/batch35/fpv_giant_tree_climb_len.png" alt="第一人称：攀登暮色巨树，初音与连" width="480"><br><sub><b>第一人称：攀登暮色巨树，初音与连</b><br><code>fpv_giant_tree_climb_len</code></sub> |
+| <img src="output/batch35/sp_squirrel_pov_rin.png" alt="第二人称：松鼠视角看林间小屋，初音与铃" width="480"><br><sub><b>第二人称：松鼠视角看林间小屋，初音与铃</b><br><code>sp_squirrel_pov_rin</code></sub> | <img src="output/batch35/tp_quest_ram_all.png" alt="第三人称：彩虹任务羊与全员" width="480"><br><sub><b>第三人称：彩虹任务羊与全员</b><br><code>tp_quest_ram_all</code></sub> |
+| <img src="output/batch35/tp_ice_queen_palace_rin_len.png" alt="第三人称：极光冰宫，初音与镜音双子" width="480"><br><sub><b>第三人称：极光冰宫，初音与镜音双子</b><br><code>tp_ice_queen_palace_rin_len</code></sub> | <img src="output/batch35/tp_twilight_castle_finale_teto_neru.png" alt="第三人称：暮色城堡眺望森林，初音、Teto与音留" width="480"><br><sub><b>第三人称：暮色城堡眺望森林，初音、Teto与音留</b><br><code>tp_twilight_castle_finale_teto_neru</code></sub> |
+
+### 🍳 Batch 36 · Farmer's Delight Country Kitchen（10 张）
+
+农夫乐事专题：农舍厨房、铁锅煎饼、稻草人视角、花廊下午茶、农夫市集、篝火炖锅、蜜蜂视角、丰收晚宴与湖畔烤鱼。
+
+提示词：[`prompt/batch36.json`](prompt/batch36.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch36/tp_kitchen_prep_teto.png" alt="第三人称：清晨农舍厨房备菜，初音与Teto" width="480"><br><sub><b>第三人称：清晨农舍厨房备菜，初音与Teto</b><br><code>tp_kitchen_prep_teto</code></sub> | <img src="output/batch36/fpv_skillet_cooking_rin.png" alt="第一人称：铁锅煎饼，初音与铃" width="480"><br><sub><b>第一人称：铁锅煎饼，初音与铃</b><br><code>fpv_skillet_cooking_rin</code></sub> |
+| <img src="output/batch36/sp_scarecrow_pov_neru.png" alt="第二人称：稻草人视角看麦田归途，初音与音留" width="480"><br><sub><b>第二人称：稻草人视角看麦田归途，初音与音留</b><br><code>sp_scarecrow_pov_neru</code></sub> | <img src="output/batch36/tp_afternoon_tea_rin_len.png" alt="第三人称：花廊下午茶，初音与镜音双子" width="480"><br><sub><b>第三人称：花廊下午茶，初音与镜音双子</b><br><code>tp_afternoon_tea_rin_len</code></sub> |
+| <img src="output/batch36/tp_market_stall_dawn_neru.png" alt="第三人称：晨曦农夫市集摊位，初音与音留" width="480"><br><sub><b>第三人称：晨曦农夫市集摊位，初音与音留</b><br><code>tp_market_stall_dawn_neru</code></sub> | <img src="output/batch36/fpv_stew_pot_len.png" alt="第一人称：篝火炖锅，初音与连" width="480"><br><sub><b>第一人称：篝火炖锅，初音与连</b><br><code>fpv_stew_pot_len</code></sub> |
+| <img src="output/batch36/sp_bee_pov_teto.png" alt="第二人称：蜜蜂视角看草莓园，初音与Teto" width="480"><br><sub><b>第二人称：蜜蜂视角看草莓园，初音与Teto</b><br><code>sp_bee_pov_teto</code></sub> | <img src="output/batch36/tp_feast_garden_all.png" alt="第三人称：灯串花园丰收晚宴全员" width="480"><br><sub><b>第三人称：灯串花园丰收晚宴全员</b><br><code>tp_feast_garden_all</code></sub> |
+| <img src="output/batch36/tp_fishing_cookout_teto_len.png" alt="第三人称：湖畔烧烤煮鱼，初音、Teto与连" width="480"><br><sub><b>第三人称：湖畔烧烤煮鱼，初音、Teto与连</b><br><code>tp_fishing_cookout_teto_len</code></sub> | <img src="output/batch36/tp_bakery_counter_rin_neru.png" alt="第三人称：面包柜台递出甜点，初音与镜音双子" width="480"><br><sub><b>第三人称：面包柜台递出甜点，初音与镜音双子</b><br><code>tp_bakery_counter_rin_neru</code></sub> |
+
+### 🤖 Batch 37 · Tech Mods: AE2 & Mekanism（10 张）
+
+科技模组专题：AE2 存储终端、通用机械反应堆、数字采矿机、自动矿石处理线、数据中心、量子光桥与科技博览会。
+
+提示词：[`prompt/batch37.json`](prompt/batch37.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch37/fpv_ae2_terminal_teto.png" alt="第一人称：触控 AE2 存储终端，初音与Teto" width="480"><br><sub><b>第一人称：触控 AE2 存储终端，初音与Teto</b><br><code>fpv_ae2_terminal_teto</code></sub> | <img src="output/batch37/tp_mekanism_fission_teto_rin.png" alt="第三人称：通用机械反应堆控制室，初音、Teto与铃" width="480"><br><sub><b>第三人称：通用机械反应堆控制室，初音、Teto与铃</b><br><code>tp_mekanism_fission_teto_rin</code></sub> |
+| <img src="output/batch37/sp_helper_drone_pov_neru.png" alt="第二人称：助手无人机视角看工坊，初音与音留" width="480"><br><sub><b>第二人称：助手无人机视角看工坊，初音与音留</b><br><code>sp_helper_drone_pov_neru</code></sub> | <img src="output/batch37/tp_ae2_crafting_cube_len.png" alt="第三人称：AE2 合成立方全息投影，初音与连" width="480"><br><sub><b>第三人称：AE2 合成立方全息投影，初音与连</b><br><code>tp_ae2_crafting_cube_len</code></sub> |
+| <img src="output/batch37/fpv_digital_miner_rin.png" alt="第一人称：数字采矿机扫描矿脉，初音与铃" width="480"><br><sub><b>第一人称：数字采矿机扫描矿脉，初音与铃</b><br><code>fpv_digital_miner_rin</code></sub> | <img src="output/batch37/tp_ore_processing_line_teto_neru.png" alt="第三人称：自动化矿石处理线，初音、Teto与音留" width="480"><br><sub><b>第三人称：自动化矿石处理线，初音、Teto与音留</b><br><code>tp_ore_processing_line_teto_neru</code></sub> |
+| <img src="output/batch37/sp_holo_screen_pov_rin.png" alt="第二人称：全息屏幕视角看控制室，初音与铃" width="480"><br><sub><b>第二人称：全息屏幕视角看控制室，初音与铃</b><br><code>sp_holo_screen_pov_rin</code></sub> | <img src="output/batch37/tp_data_center_teto_len.png" alt="第三人称：夜光数据中心走廊，初音、Teto与连" width="480"><br><sub><b>第三人称：夜光数据中心走廊，初音、Teto与连</b><br><code>tp_data_center_teto_len</code></sub> |
+| <img src="output/batch37/tp_quantum_bridge_neru_len.png" alt="第三人称：量子光桥跨越夜空，初音、音留与连" width="480"><br><sub><b>第三人称：量子光桥跨越夜空，初音、音留与连</b><br><code>tp_quantum_bridge_neru_len</code></sub> | <img src="output/batch37/tp_tech_expo_all.png" alt="第三人称：科技模组博览会全员" width="480"><br><sub><b>第三人称：科技模组博览会全员</b><br><code>tp_tech_expo_all</code></sub> |
+
+### 🐉 Batch 38 · RLCraft Hardcore Survival（10 张）
+
+RLCraft 硬核生存专题：火龙冰龙、骏鹰视角、战斗高塔、海蛇袭船、暗夜营地、小狼视角、巨鸟巢穴与遗落之城。
+
+提示词：[`prompt/batch38.json`](prompt/batch38.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch38/fpv_dragon_fire_fight_teto.png" alt="第一人称：持剑盾迎战火龙，初音与Teto" width="480"><br><sub><b>第一人称：持剑盾迎战火龙，初音与Teto</b><br><code>fpv_dragon_fire_fight_teto</code></sub> | <img src="output/batch38/tp_ice_dragon_peak_len.png" alt="第三人称：雪峰对峙冰龙，初音与连" width="480"><br><sub><b>第三人称：雪峰对峙冰龙，初音与连</b><br><code>tp_ice_dragon_peak_len</code></sub> |
+| <img src="output/batch38/sp_hippogryph_pov_neru.png" alt="第二人称：骏鹰视角看山崖营地，初音与音留" width="480"><br><sub><b>第二人称：骏鹰视角看山崖营地，初音与音留</b><br><code>sp_hippogryph_pov_neru</code></sub> | <img src="output/batch38/tp_battle_tower_trio.png" alt="第三人称：战斗高塔激战，初音、音留与连" width="480"><br><sub><b>第三人称：战斗高塔激战，初音、音留与连</b><br><code>tp_battle_tower_trio</code></sub> |
+| <img src="output/batch38/tp_sea_serpent_dusk_teto_rin.png" alt="第三人称：暮色甲板迎战海蛇，初音、Teto与铃" width="480"><br><sub><b>第三人称：暮色甲板迎战海蛇，初音、Teto与铃</b><br><code>tp_sea_serpent_dusk_teto_rin</code></sub> | <img src="output/batch38/fpv_rlcraft_camp_night_neru.png" alt="第一人称：暗夜森林营地火把，初音与音留" width="480"><br><sub><b>第一人称：暗夜森林营地火把，初音与音留</b><br><code>fpv_rlcraft_camp_night_neru</code></sub> |
+| <img src="output/batch38/sp_wolf_pup_pov_teto.png" alt="第二人称：小狼视角看篝火烤肉，初音与Teto" width="480"><br><sub><b>第二人称：小狼视角看篝火烤肉，初音与Teto</b><br><code>sp_wolf_pup_pov_teto</code></sub> | <img src="output/batch38/tp_roc_aerie_sunset_len.png" alt="第三人称：日落巨鸟巢穴，初音与连" width="480"><br><sub><b>第三人称：日落巨鸟巢穴，初音与连</b><br><code>tp_roc_aerie_sunset_len</code></sub> |
+| <img src="output/batch38/tp_lost_cities_trio.png" alt="第三人称：暮色遗落之城探索，初音、Teto与连" width="480"><br><sub><b>第三人称：暮色遗落之城探索，初音、Teto与连</b><br><code>tp_lost_cities_trio</code></sub> | <img src="output/batch38/tp_dragon_roost_all.png" alt="第三人称：日出龙巢全员集结" width="480"><br><sub><b>第三人称：日出龙巢全员集结</b><br><code>tp_dragon_roost_all</code></sub> |
+
+### ☁️ Batch 39 · SkyFactory & StoneBlock（10 张）
+
+空岛与石头世界专题：浮空小岛、筛矿、小鸡视角、梯田农场、圆石生成器、地下基地、史莱姆视角与石中巨龙。
+
+提示词：[`prompt/batch39.json`](prompt/batch39.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch39/tp_skyblock_island_teto.png" alt="第三人称：晨空小空岛，初音与Teto" width="480"><br><sub><b>第三人称：晨空小空岛，初音与Teto</b><br><code>tp_skyblock_island_teto</code></sub> | <img src="output/batch39/fpv_sky_sieve_len.png" alt="第一人称：空岛筛矿，初音与连" width="480"><br><sub><b>第一人称：空岛筛矿，初音与连</b><br><code>fpv_sky_sieve_len</code></sub> |
+| <img src="output/batch39/sp_chicken_pov_neru.png" alt="第二人称：小鸡视角看空岛收集，初音与音留" width="480"><br><sub><b>第二人称：小鸡视角看空岛收集，初音与音留</b><br><code>sp_chicken_pov_neru</code></sub> | <img src="output/batch39/tp_sky_farm_dawn_rin.png" alt="第三人称：空岛梯田农场迎日出，初音与铃" width="480"><br><sub><b>第三人称：空岛梯田农场迎日出，初音与铃</b><br><code>tp_sky_farm_dawn_rin</code></sub> |
+| <img src="output/batch39/fpv_stoneblock_mine_teto.png" alt="第一人称：石头世界矿洞挖矿，初音与Teto" width="480"><br><sub><b>第一人称：石头世界矿洞挖矿，初音与Teto</b><br><code>fpv_stoneblock_mine_teto</code></sub> | <img src="output/batch39/tp_stoneblock_base_neru_len.png" alt="第三人称：石头世界地下温馨基地，初音、音留与连" width="480"><br><sub><b>第三人称：石头世界地下温馨基地，初音、音留与连</b><br><code>tp_stoneblock_base_neru_len</code></sub> |
+| <img src="output/batch39/sp_slime_pov_rin.png" alt="第二人称：史莱姆视角看矿洞初音与铃" width="480"><br><sub><b>第二人称：史莱姆视角看矿洞初音与铃</b><br><code>sp_slime_pov_rin</code></sub> | <img src="output/batch39/tp_cobble_generator_teto_len.png" alt="第三人称：圆石生成器与机器，初音、Teto与连" width="480"><br><sub><b>第三人称：圆石生成器与机器，初音、Teto与连</b><br><code>tp_cobble_generator_teto_len</code></sub> |
+| <img src="output/batch39/tp_sky_island_village_all.png" alt="第三人称：暮色空岛村庄全员" width="480"><br><sub><b>第三人称：暮色空岛村庄全员</b><br><code>tp_sky_island_village_all</code></sub> | <img src="output/batch39/tp_stoneblock_dragon_trio.png" alt="第三人称：石头世界地下迎战巨龙，初音、Teto与铃" width="480"><br><sub><b>第三人称：石头世界地下迎战巨龙，初音、Teto与铃</b><br><code>tp_stoneblock_dragon_trio</code></sub> |
+
+### 🪄 Batch 40 · Magic Mods: Botania & Thaumcraft（10 张）
+
+魔法模组专题：植物魔法花园、神秘时代研究台、魔镜视角、猩红仪式、奥术工作台、诡异方尖碑、猫头鹰视角与盖亚竞技场。
+
+提示词：[`prompt/batch40.json`](prompt/batch40.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch40/tp_botania_mana_garden_teto.png" alt="第三人称：植物魔法花园，初音与Teto" width="480"><br><sub><b>第三人称：植物魔法花园，初音与Teto</b><br><code>tp_botania_mana_garden_teto</code></sub> | <img src="output/batch40/fpv_thaumcraft_research_rin.png" alt="第一人称：神秘时代研究台，初音与铃" width="480"><br><sub><b>第一人称：神秘时代研究台，初音与铃</b><br><code>fpv_thaumcraft_research_rin</code></sub> |
+| <img src="output/batch40/sp_magic_mirror_pov_neru.png" alt="第二人称：魔镜视角看奥术书房，初音与音留" width="480"><br><sub><b>第二人称：魔镜视角看奥术书房，初音与音留</b><br><code>sp_magic_mirror_pov_neru</code></sub> | <img src="output/batch40/tp_blood_ritual_neru_len.png" alt="第三人称：猩红仪式法阵，初音、音留与连" width="480"><br><sub><b>第三人称：猩红仪式法阵，初音、音留与连</b><br><code>tp_blood_ritual_neru_len</code></sub> |
+| <img src="output/batch40/fpv_arcane_workbench_teto.png" alt="第一人称：奥术工作台刻符，初音与Teto" width="480"><br><sub><b>第一人称：奥术工作台刻符，初音与Teto</b><br><code>fpv_arcane_workbench_teto</code></sub> | <img src="output/batch40/tp_eldritch_obelisk_rin_len.png" alt="第三人称：诡异方尖碑前，初音与镜音双子" width="480"><br><sub><b>第三人称：诡异方尖碑前，初音与镜音双子</b><br><code>tp_eldritch_obelisk_rin_len</code></sub> |
+| <img src="output/batch40/sp_owl_pov_teto.png" alt="第二人称：猫头鹰视角看巫师书房，初音与Teto" width="480"><br><sub><b>第二人称：猫头鹰视角看巫师书房，初音与Teto</b><br><code>sp_owl_pov_teto</code></sub> | <img src="output/batch40/tp_gaia_arena_all.png" alt="第三人称：盖亚魔法竞技场全员" width="480"><br><sub><b>第三人称：盖亚魔法竞技场全员</b><br><code>tp_gaia_arena_all</code></sub> |
+| <img src="output/batch40/tp_mana_pool_dusk_rin_len.png" alt="第三人称：暮色魔力池畔，初音与镜音双子" width="480"><br><sub><b>第三人称：暮色魔力池畔，初音与镜音双子</b><br><code>tp_mana_pool_dusk_rin_len</code></sub> | <img src="output/batch40/tp_arcane_academy_all.png" alt="第三人称：魔法学院大厅全员" width="480"><br><sub><b>第三人称：魔法学院大厅全员</b><br><code>tp_arcane_academy_all</code></sub> |
+
+### 🦕 Batch 41 · Alex's Caves & Mobs（10 张）
+
+Alex's Caves & Mobs 专题：史前洞穴、磁场洞穴、糖果洞穴、剧毒洞穴、深海裂谷、水豚视角、宝箱怪与奇境动物野餐。
+
+提示词：[`prompt/batch41.json`](prompt/batch41.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch41/tp_primordial_cave_teto.png" alt="第三人称：史前洞穴与恐龙，初音与Teto" width="480"><br><sub><b>第三人称：史前洞穴与恐龙，初音与Teto</b><br><code>tp_primordial_cave_teto</code></sub> | <img src="output/batch41/fpv_magnetic_cave_rin.png" alt="第一人称：磁场洞穴探秘，初音与铃" width="480"><br><sub><b>第一人称：磁场洞穴探秘，初音与铃</b><br><code>fpv_magnetic_cave_rin</code></sub> |
+| <img src="output/batch41/sp_sugar_glider_pov_neru.png" alt="第二人称：蜜袋鼯视角看糖果洞穴，初音与音留" width="480"><br><sub><b>第二人称：蜜袋鼯视角看糖果洞穴，初音与音留</b><br><code>sp_sugar_glider_pov_neru</code></sub> | <img src="output/batch41/tp_toxic_cave_neru_len.png" alt="第三人称：剧毒洞穴，初音、音留与连" width="480"><br><sub><b>第三人称：剧毒洞穴，初音、音留与连</b><br><code>tp_toxic_cave_neru_len</code></sub> |
+| <img src="output/batch41/fpv_abyssal_chasm_teto.png" alt="第一人称：深海裂谷潜游，初音与Teto" width="480"><br><sub><b>第一人称：深海裂谷潜游，初音与Teto</b><br><code>fpv_abyssal_chasm_teto</code></sub> | <img src="output/batch41/sp_capybara_pov_rin.png" alt="第二人称：水豚视角看温泉，初音与铃" width="480"><br><sub><b>第二人称：水豚视角看温泉，初音与铃</b><br><code>sp_capybara_pov_rin</code></sub> |
+| <img src="output/batch41/tp_forlorn_hollows_trio.png" alt="第三人称：幽暗菌洞探索，初音、Teto与铃" width="480"><br><sub><b>第三人称：幽暗菌洞探索，初音、Teto与铃</b><br><code>tp_forlorn_hollows_trio</code></sub> | <img src="output/batch41/tp_mimicube_treasure_len.png" alt="第三人称：宝箱怪与金币堆，初音与连" width="480"><br><sub><b>第三人称：宝箱怪与金币堆，初音与连</b><br><code>tp_mimicube_treasure_len</code></sub> |
+| <img src="output/batch41/tp_mob_menagerie_picnic_all.png" alt="第三人称：奇境动物牧场野餐全员" width="480"><br><sub><b>第三人称：奇境动物牧场野餐全员</b><br><code>tp_mob_menagerie_picnic_all</code></sub> | <img src="output/batch41/tp_cave_expedition_all.png" alt="第三人称：巨型洞穴远征全员" width="480"><br><sub><b>第三人称：巨型洞穴远征全员</b><br><code>tp_cave_expedition_all</code></sub> |
+
+### 🚀 Batch 42 · Dimension Mods: Aether, Undergarden & Space（10 张）
+
+维度模组专题：天境浮空岛、飞天猪视角、深暗花园蘑菇林与地下河、月球基地、火星车、太空站与多维度门户大厅。
+
+提示词：[`prompt/batch42.json`](prompt/batch42.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch42/tp_aether_sky_island_teto.png" alt="第三人称：天境金叶浮空岛，初音与Teto" width="480"><br><sub><b>第三人称：天境金叶浮空岛，初音与Teto</b><br><code>tp_aether_sky_island_teto</code></sub> | <img src="output/batch42/fpv_aether_sentry_rin.png" alt="第一人称：天境迎战哨卫方块，初音与铃" width="480"><br><sub><b>第一人称：天境迎战哨卫方块，初音与铃</b><br><code>fpv_aether_sentry_rin</code></sub> |
+| <img src="output/batch42/sp_flying_pig_pov_neru.png" alt="第二人称：飞天猪视角看天境小屋，初音与音留" width="480"><br><sub><b>第二人称：飞天猪视角看天境小屋，初音与音留</b><br><code>sp_flying_pig_pov_neru</code></sub> | <img src="output/batch42/tp_undergarden_gloom_trio.png" alt="第三人称：深暗花园蘑菇林，初音、Teto与铃" width="480"><br><sub><b>第三人称：深暗花园蘑菇林，初音、Teto与铃</b><br><code>tp_undergarden_gloom_trio</code></sub> |
+| <img src="output/batch42/fpv_undergarden_river_rin.png" alt="第一人称：深暗花园地下河划船，初音与铃" width="480"><br><sub><b>第一人称：深暗花园地下河划船，初音与铃</b><br><code>fpv_undergarden_river_rin</code></sub> | <img src="output/batch42/tp_astra_moon_base_len_neru.png" alt="第三人称：月球基地与地球，初音、连与音留" width="480"><br><sub><b>第三人称：月球基地与地球，初音、连与音留</b><br><code>tp_astra_moon_base_len_neru</code></sub> |
+| <img src="output/batch42/fpv_astra_mars_rover_teto.png" alt="第一人称：火星车视角与红色荒原，初音与Teto" width="480"><br><sub><b>第一人称：火星车视角与红色荒原，初音与Teto</b><br><code>fpv_astra_mars_rover_teto</code></sub> | <img src="output/batch42/sp_rover_pov_rin.png" alt="第二人称：月球车视角看插旗，初音与铃" width="480"><br><sub><b>第二人称：月球车视角看插旗，初音与铃</b><br><code>sp_rover_pov_rin</code></sub> |
+| <img src="output/batch42/tp_astra_space_station_teto_len.png" alt="第三人称：太空站玻璃舱，初音、Teto与连" width="480"><br><sub><b>第三人称：太空站玻璃舱，初音、Teto与连</b><br><code>tp_astra_space_station_teto_len</code></sub> | <img src="output/batch42/tp_dimension_hub_all.png" alt="第三人称：多维度传送门大厅全员" width="480"><br><sub><b>第三人称：多维度传送门大厅全员</b><br><code>tp_dimension_hub_all</code></sub> |
+
+### 🎊 Batch 43 · Grand Modpack Finale: 400 Images（10 张）
+
+400 张纪念终章：全模组合影、庆典宴会、相机视角、全模组基地、机械动力列车、格雷科技工厂、宝库猎人、奇幻村庄与夜间花车游行。
+
+提示词：[`prompt/batch43.json`](prompt/batch43.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch43/tp_400_group_photo_all.png" alt="第三人称：400 张纪念全员合照" width="480"><br><sub><b>第三人称：400 张纪念全员合照</b><br><code>tp_400_group_photo_all</code></sub> | <img src="output/batch43/fpv_400_banquet_cake_all.png" alt="第一人称：400 庆典宴会蛋糕，全员" width="480"><br><sub><b>第一人称：400 庆典宴会蛋糕，全员</b><br><code>fpv_400_banquet_cake_all</code></sub> |
+| <img src="output/batch43/sp_400_camera_timer_all.png" alt="第二人称：定时相机视角全员合影" width="480"><br><sub><b>第二人称：定时相机视角全员合影</b><br><code>sp_400_camera_timer_all</code></sub> | <img src="output/batch43/tp_atm_base_teto_neru.png" alt="第三人称：全模组科技实验室，初音、Teto与音留" width="480"><br><sub><b>第三人称：全模组科技实验室，初音、Teto与音留</b><br><code>tp_atm_base_teto_neru</code></sub> |
+| <img src="output/batch43/tp_create_train_rin_len.png" alt="第三人称：机械动力蒸汽列车高架桥，初音与镜音双子" width="480"><br><sub><b>第三人称：机械动力蒸汽列车高架桥，初音与镜音双子</b><br><code>tp_create_train_rin_len</code></sub> | <img src="output/batch43/tp_greggtech_steam_trio.png" alt="第三人称：格雷科技蒸汽工厂，初音、Teto与连" width="480"><br><sub><b>第三人称：格雷科技蒸汽工厂，初音、Teto与连</b><br><code>tp_greggtech_steam_trio</code></sub> |
+| <img src="output/batch43/tp_vault_hunters_all.png" alt="第三人称：宝库猎人地牢开箱全员" width="480"><br><sub><b>第三人称：宝库猎人地牢开箱全员</b><br><code>tp_vault_hunters_all</code></sub> | <img src="output/batch43/tp_dawncraft_village_neru_len.png" alt="第三人称：奇幻中世纪村庄，初音、音留与连" width="480"><br><sub><b>第三人称：奇幻中世纪村庄，初音、音留与连</b><br><code>tp_dawncraft_village_neru_len</code></sub> |
+| <img src="output/batch43/fpv_enigmatica_garden_neru.png" alt="第一人称：魔法科技花园，初音与音留" width="480"><br><sub><b>第一人称：魔法科技花园，初音与音留</b><br><code>fpv_enigmatica_garden_neru</code></sub> | <img src="output/batch43/tp_400_night_parade_all.png" alt="第三人称：400 花车夜间游行全员" width="480"><br><sub><b>第三人称：400 花车夜间游行全员</b><br><code>tp_400_night_parade_all</code></sub> |
 
 ## 📜 说明与免责声明
 

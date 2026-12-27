@@ -1,0 +1,46 @@
+{
+  "batch": 34,
+  "title": "Create: Gears & Steam Factory",
+  "prompts": [
+    {
+      "name": "fpv_gear_factory_teto",
+      "prompt": "First-person Minecraft screenshot inside a Create mod inspired clockwork factory, blocky hand in the foreground holding a brass wrench, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair standing among huge rotating brass cogwheels, shafts, conveyor belts and mechanical presses, warm lantern light with steam and copper pipes, HUD hotbar with tools visible"
+    },
+    {
+      "name": "tp_train_station_dawn_teto_rin",
+      "prompt": "Third-person shot at a wooden train station at dawn, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair waving beside a gleaming brass steam locomotive with a tall smokestack, Create-style mechanical arms loading crates, workshop buildings and pink-gold sunrise light, cheerful adventure mood, Minecraft shaders"
+    },
+    {
+      "name": "sp_mechanical_arm_pov_neru",
+      "prompt": "Second-person point-of-view shot from a brass mechanical arm on a factory catwalk, looking at blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail leaning over the railing and smiling toward the viewer, giant spinning gears and steam pipes behind them, warm workshop lamps, the arm's jointed gripper at the bottom edge, playful factory mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_water_wheel_river_len",
+      "prompt": "Third-person scenic shot at sunset, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Len with short spiky blonde hair standing on a wooden platform beside a giant Create-style water wheel churning a river, wooden gears and shafts leading into a cozy workshop, splashing water and warm golden light, happy engineering mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_contraption_building_rin",
+      "prompt": "First-person Minecraft screenshot in a clockwork workshop, blocky hand in the foreground holding a wrench toward a brass gearbox, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair assembling a mechanical contraption on a workbench, blueprints and small gears around, afternoon sun through dusty windows, HUD hotbar visible"
+    },
+    {
+      "name": "tp_factory_automation_teto",
+      "prompt": "Third-person shot inside a warm Create-style factory, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair watching conveyor belts carry iron ingots and golden sheets past spinning mechanical crafters and presses, brass gears overhead, steam puffs and lantern light, proud excited expressions, Minecraft shaders"
+    },
+    {
+      "name": "sp_goggle_cat_pov_rin",
+      "prompt": "Second-person point-of-view shot from a tamed cat wearing tiny brass goggles perched on a workshop shelf, looking down at blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair adjusting a gear-covered machine together, warm lamps, copper pipes and cogwheels, the cat's paws at the bottom edge, cozy inventive mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_airship_dock_dusk_all",
+      "prompt": "Third-person wide shot at a wooden sky dock at dusk, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Kagamine Rin and Kagamine Len with short blonde hair and Akita Neru with blonde side ponytail standing beside a brass-and-wood mechanical airship with giant propellers and gears, lanterns along the dock, purple-orange clouds, excited adventure mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_factory_night_shift_len_neru",
+      "prompt": "Third-person night shot inside a busy clockwork factory lit by warm lanterns, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Len with short spiky blonde hair and Akita Neru with blonde side ponytail carrying crates beside moving conveyor belts and steam engines, glowing gauges and brass pipes, steam drifting through the golden light, cheerful teamwork, Minecraft shaders"
+    },
+    {
+      "name": "tp_clockwork_stage_teto_rin",
+      "prompt": "Third-person theatrical shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair performing on a grand clockwork stage decorated with spinning brass gears and mechanical music boxes, warm spotlights and floating notes, steam and golden sparks, joyful showtime mood, Minecraft shaders"
+    }
+  ]
+}
