@@ -1,0 +1,46 @@
+{
+  "batch": 32,
+  "title": "Desert, Canyon & Badlands Adventures",
+  "prompts": [
+    {
+      "name": "tp_desert_caravan_dawn_teto",
+      "prompt": "Third-person cinematic shot at dawn, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair leading saddled camels across orange sand dunes, glowing lanterns on the saddles, long shadows on the sand, purple-gold sunrise sky, distant sandstone ruins, adventurous calm mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_desert_well_rin",
+      "prompt": "First-person Minecraft screenshot at a desert well at bright noon, blocky hand in the foreground holding a lantern over the stone well, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair beside the viewer peering down into the cool blue water below, sandstone blocks and cactus, harsh sunlight and deep shadows, HUD hotbar visible"
+    },
+    {
+      "name": "sp_armadillo_pov_neru",
+      "prompt": "Second-person point-of-view shot from an armadillo's eyes on warm sand at dusk, looking up at blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail kneeling with lanterns and smiling down at the viewer, badlands shrubs and orange sandstone pillars, pastel purple-orange dusk sky, the armadillo's little snout and paws at the bottom edge, adorable calm mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_canyon_bridge_sunset_teto_len",
+      "prompt": "Third-person scenic shot at sunset, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Len with short spiky blonde hair crossing a wooden suspension bridge over a deep red rock canyon, glowing lanterns along the ropes, a river winding far below, dramatic orange and violet sunset sky, wind and adventure, Minecraft shaders"
+    },
+    {
+      "name": "tp_oasis_market_dusk_rin_len",
+      "prompt": "Third-person warm dusk shot at a desert oasis night market, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Rin and Kagamine Len with short blonde hair wandering past lantern-lit stalls with carpets, pottery and fruit, turquoise oasis water reflecting the warm lights, sandstone arches and ferns, purple dusk sky, lively festive mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_canyon_lookout_neru",
+      "prompt": "First-person Minecraft screenshot at a wooden canyon lookout at sunrise, blocky hand in the foreground resting on the wooden railing and holding a spyglass, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail beside the viewer pointing at the layered red canyon and a winding river far below, golden sunrise light and long shadows, HUD hotbar visible"
+    },
+    {
+      "name": "tp_badlands_ranch_teto_rin",
+      "prompt": "Third-person afternoon shot at a player-built western ranch in the badlands, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair wearing simple western-style vests and hats, feeding horses and llamas by a wooden barn, hay bales and lanterns, warm dusty golden light on red mesa walls, cheerful ranch life, Minecraft shaders"
+    },
+    {
+      "name": "tp_fossil_excavation_rin",
+      "prompt": "Third-person bright afternoon shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair excavating a huge white bone fossil embedded in desert sandstone, brushes and lanterns on a striped awning, wooden ladders and suspended ropes, warm sunlight and blowing dust, excited discovery, Minecraft shaders"
+    },
+    {
+      "name": "tp_oasis_stars_teto_neru",
+      "prompt": "Third-person night shot at a desert oasis, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Akita Neru with blonde side ponytail sitting around a small campfire with a lantern, turquoise oasis water reflecting stars and warm firelight, sandstone cliffs and ferns, deep blue starry sky, cozy peaceful mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_mesa_sunrise_all",
+      "prompt": "Third-person epic wide shot at sunrise, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Kagamine Rin and Kagamine Len with short blonde hair and Akita Neru with blonde side ponytail standing together on the rim of a badlands mesa, waving and cheering as golden sunlight floods the layered red and orange canyon below, warm wind in their hair, joyful friendship, Minecraft shaders"
+    }
+  ]
+}

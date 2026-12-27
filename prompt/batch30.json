@@ -1,0 +1,46 @@
+{
+  "batch": 30,
+  "title": "Nether & End Realms",
+  "prompts": [
+    {
+      "name": "tp_crimson_tea_teto",
+      "prompt": "Third-person shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair having a tea picnic on a crimson plank platform in the Crimson Forest, glowing shroomlights and huge crimson fungi around, hoglins snuffling below, warm red and magenta light with a lantern on the blanket, happy cozy mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_soul_valley_neru",
+      "prompt": "First-person Minecraft screenshot in a blue Soul Sand Valley, blocky hand in the foreground holding a glowing cyan soul lantern, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail walking beside the viewer past blue soul fire and giant white fossils, ghostly Ghasts floating in the hazy distance, cold blue glow, HUD hotbar visible"
+    },
+    {
+      "name": "sp_strider_pov_len",
+      "prompt": "Second-person point-of-view shot from a Strider's eyes on a glowing lava lake, looking up at blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Len with short spiky blonde hair standing on a basalt shore holding out a warped fungus and smiling, orange lava light reflecting on their faces, Nether fortress silhouette behind, the Strider's front feet at the bottom edge, cute fiery mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_bastion_treasure_neru_len",
+      "prompt": "Third-person adventure shot inside a Bastion Remnant treasure room, blocky Minecraft Hatsune Miku with teal twin-tails, Akita Neru with blonde side ponytail and Kagamine Len with short spiky blonde hair sneaking past gold blocks and chests, lucky gold ingots and a snout banner, gilded blackstone walls, warm lantern light and lava glow, playful heist excitement, Minecraft shaders"
+    },
+    {
+      "name": "tp_end_chorus_picnic_teto_rin",
+      "prompt": "Third-person shot on an End island, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair having a picnic among tall purple chorus plants on end stone, glowing lanterns and end rods, pale yellow-green End sky fading to violet void, scattered chorus fruit, curious happy mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_end_ship_len",
+      "prompt": "First-person Minecraft screenshot aboard an End ship, blocky hand in the foreground holding a pair of elytra wings, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Len with short spiky blonde hair beside the viewer looking out past the purple sails toward distant End city towers in the violet void, glowing end rods and shulker boxes, quiet awe, HUD hotbar visible"
+    },
+    {
+      "name": "tp_lava_falls_teto",
+      "prompt": "Third-person dramatic shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair standing on a dark basalt ledge beside a huge glowing lava waterfall pouring into a fiery lake, drifting ash and embers, lanterns on the ledge, intense orange light versus cool blackstone shadows, awe-struck expressions, Minecraft shaders"
+    },
+    {
+      "name": "sp_enderman_pov_neru",
+      "prompt": "Second-person point-of-view shot from an Enderman's eyes in the End, looking at blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail gently offering a grass block toward the viewer, purple particles floating in the air, end stone and purple chorus plants around, pale void sky, the Enderman's long dark arms at the bottom edge, cautious curious mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_end_gateway_trio",
+      "prompt": "Third-person cinematic shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair standing before a swirling purple End gateway on a floating end stone island, glowing particles and violet light on their faces, obsidian pillars and the void stretching behind, lanterns in their hands, adventurous wonder, Minecraft shaders"
+    },
+    {
+      "name": "tp_nether_hub_all",
+      "prompt": "Third-person wide shot in a grand Nether hub built of blackstone and gold, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Kagamine Rin and Kagamine Len with short blonde hair and Akita Neru with blonde side ponytail gathered around a huge glowing purple portal, lava falls and crimson vines around, lanterns and floating embers, warm orange mixed with violet portal light, epic shared adventure, Minecraft shaders"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "batch": 31,
+  "title": "Rainy Indoor Days",
+  "prompts": [
+    {
+      "name": "tp_wool_crafts_sofa_rin_neru",
+      "prompt": "Third-person cozy interior shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Rin with short blonde hair and Akita Neru with blonde side ponytail sitting on a soft sofa by a rain-streaked window, knitting and sewing colorful wool blankets with yarn balls around, teacups on a low table, warm lamp light against grey rainy afternoon outside, relaxed happy mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_map_puzzle_teto",
+      "prompt": "First-person Minecraft screenshot at a wooden table on a rainy evening, blocky hand in the foreground placing a piece of a blocky map puzzle, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair leaning over the table assembling the map, warm fireplace glow behind, rain streaming down the window, HUD hotbar visible"
+    },
+    {
+      "name": "sp_window_seat_cat_pov_neru",
+      "prompt": "Second-person point-of-view shot from a cat's eyes on a cushioned window seat at dusk, looking at blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail reading books and laughing together under a shared blanket, rain streaking down the glass behind them, warm lamp light, the cat's paws at the bottom edge, cozy magical calm, Minecraft shaders"
+    },
+    {
+      "name": "tp_piano_room_len",
+      "prompt": "Third-person warm interior shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Len with short spiky blonde hair sitting at a blocky piano in a cozy music room, Len playing keys while Miku sings softly, sheet music and potted plants, rain outside tall windows, warm lamps and floating note particles, gentle intimate mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_tea_room_teto_rin",
+      "prompt": "Third-person serene interior shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair kneeling around a low wooden table with a tea set and sweets, a rain-soaked zen garden visible through open shoji-style screens, lanterns and soft grey-green light mixed with warm tea steam, peaceful refined mood, Minecraft shaders"
+    },
+    {
+      "name": "fpv_reading_nook_neru",
+      "prompt": "First-person Minecraft screenshot in a cozy reading nook on a rainy night, blocky hand in the foreground holding an open book and a warm mug, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail reading beside the viewer under blankets, fairy lights and bookshelves, rain on the window, HUD hotbar visible"
+    },
+    {
+      "name": "tp_attic_art_club_all",
+      "prompt": "Third-person creative interior shot in a warm attic art studio on a rainy afternoon, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair, Kagamine Rin and Kagamine Len with short blonde hair and Akita Neru with blonde side ponytail painting at easels around a table covered in brushes and colored paints, rain on the big skylight, warm lamps and floating dust, cheerful focused mood, Minecraft shaders"
+    },
+    {
+      "name": "sp_dog_pov_teto",
+      "prompt": "Second-person point-of-view shot from a tamed dog's eyes under a wooden table, looking up at blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair sharing cookies and tea above, warm wooden floor, rain outside the window, fireplace glow, the dog's paws at the bottom edge, sweet cozy mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_greenhouse_yoga_rin",
+      "prompt": "Third-person calm interior shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair stretching on mats in a lush glass greenhouse while rain patters on the roof, tropical ferns and flowers around, soft grey-green daylight mixed with warm hanging lanterns, peaceful focused expressions, Minecraft shaders"
+    },
+    {
+      "name": "tp_board_game_night_len_neru",
+      "prompt": "Third-person cozy night interior shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Len with short spiky blonde hair and Akita Neru with blonde side ponytail gathered around a wooden table playing a blocky board game with wooden tokens and cards, cups of cocoa and snacks, fireplace and rain-streaked windows, warm lamplight, laughing competitive mood, Minecraft shaders"
+    }
+  ]
+}

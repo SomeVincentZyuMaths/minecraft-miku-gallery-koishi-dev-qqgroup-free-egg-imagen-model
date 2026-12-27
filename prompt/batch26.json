@@ -1,0 +1,46 @@
+{
+  "batch": 26,
+  "title": "Mountain Expeditions",
+  "prompts": [
+    {
+      "name": "tp_alpine_meadow_dawn_rin",
+      "prompt": "Third-person scenic shot at dawn, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair standing in an alpine meadow full of wildflowers above a sea of clouds, a small tent and lantern behind them, mountain goats nearby, pink-gold morning light on snowy peaks, fresh air and wonder, Minecraft shaders"
+    },
+    {
+      "name": "fpv_rope_bridge_climb_teto",
+      "prompt": "First-person Minecraft screenshot climbing a steep mountain cliff in bright morning light, blocky hand in the foreground gripping a rope and iron pickaxe, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair climbing beside the viewer, snowy peaks and valley far below, wind-blown hair, HUD hotbar visible"
+    },
+    {
+      "name": "sp_llama_pov_neru",
+      "prompt": "Second-person point-of-view shot from a pack llama's eyes at a lantern-lit mountain camp at blue hour, looking at blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail unpacking supplies beside a tent and campfire, snowy peaks and early stars behind, warm lantern glow, the llama's woolly snout at the bottom edge, cozy adventure mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_alpenglow_campfire_neru",
+      "prompt": "Third-person sunset shot, blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail sitting by a campfire on a mountain ridge with mugs and blankets, snowy peaks glowing pink and gold with alpenglow, tent and lantern behind, purple dusk sky, warm firelight on happy faces, peaceful mountain evening, Minecraft shaders"
+    },
+    {
+      "name": "tp_cloud_ridge_teto_len",
+      "prompt": "Third-person wide shot at sunrise, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Len with short spiky blonde hair standing on a grassy ridge above a vast sea of clouds, warm lanterns in their hands, first golden rays spilling over the cloud horizon, wind in their hair, awe and friendship, Minecraft shaders"
+    },
+    {
+      "name": "fpv_summit_flag_teto",
+      "prompt": "First-person Minecraft screenshot on a snowy mountain summit at sunrise, blocky hand in the foreground planting a wooden banner pole with a teal flag, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair cheering beside the viewer with lanterns, endless peaks and golden clouds below, bright sunrise, HUD hotbar visible"
+    },
+    {
+      "name": "tp_ice_climb_twilight_rin",
+      "prompt": "Third-person action shot at twilight, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair climbing a towering blue ice cliff with glowing pickaxes, hanging lanterns on ropes, frozen waterfall and snowy ledge, deep blue-purple sky with early stars, cold crisp light and warm lantern accents, adventurous courage, Minecraft shaders"
+    },
+    {
+      "name": "sp_wolf_pov_neru",
+      "prompt": "Second-person point-of-view shot from a tamed wolf's eyes on a mountain trail at night, looking at blocky Minecraft Hatsune Miku with teal twin-tails and Akita Neru with blonde side ponytail sitting on a log by a small campfire with lanterns, starry sky and snowy peaks behind, warm firelight, the wolf's paws at the bottom edge, loyal cozy mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_mountain_lake_noon_rin_len",
+      "prompt": "Third-person bright midday shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kagamine Rin and Kagamine Len with short blonde hair skipping stones at a crystal-clear alpine lake, snowy peaks reflected perfectly in turquoise water, wildflowers and pines around, bright sun and crisp air, joyful laughter, Minecraft shaders"
+    },
+    {
+      "name": "tp_descent_twilight_teto_neru",
+      "prompt": "Third-person shot at twilight, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Akita Neru with blonde side ponytail descending a stone mountain path with glowing lanterns, village lights twinkling far below, purple and orange dusk sky, warm lanterns against cool dusk, tired happy smiles, Minecraft shaders"
+    }
+  ]
+}

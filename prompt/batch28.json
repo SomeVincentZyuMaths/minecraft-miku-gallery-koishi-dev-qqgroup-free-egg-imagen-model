@@ -1,0 +1,46 @@
+{
+  "batch": 28,
+  "title": "Magic & Potions",
+  "prompts": [
+    {
+      "name": "tp_enchanting_tower_night_teto",
+      "prompt": "Third-person night shot atop a tall wizard-like library tower, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair surrounded by floating glowing enchanted books and purple runes, candles and star charts, arched windows open to a starry sky and distant village lights, enchanting table in the center, magical violet glow on their faces, wonder, Minecraft shaders"
+    },
+    {
+      "name": "fpv_cauldron_brew_rin",
+      "prompt": "First-person Minecraft screenshot in a candlelit potion workshop, blocky hand in the foreground stirring a bubbling glowing purple cauldron with a wooden stick, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair adding glowstone dust and nether wart, shelves of colorful bottles, green and purple magical light, HUD hotbar visible"
+    },
+    {
+      "name": "sp_cat_familiar_pov_neru",
+      "prompt": "Second-person point-of-view shot from a black cat's eyes sitting on a shelf in a potion workshop at night, looking at blocky Minecraft Hatsune Miku with teal twin-tails holding up a glowing blue potion toward the viewer while Akita Neru with blonde side ponytail giggles beside her, jars and herbs, warm candles and cyan potion glow, the cat's paws at the bottom edge, cozy magical mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_portal_hall_teto_rin",
+      "prompt": "Third-person cinematic shot in a grand stone portal hall at night, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Rin with short blonde hair standing before tall glowing glass portals in cyan, pink and violet, runes carved in glowing blocks, floating particles, dramatic colored light on their outfits, adventurous magic, Minecraft shaders"
+    },
+    {
+      "name": "tp_amethyst_spell_neru_len",
+      "prompt": "Third-person magical shot inside a sparkling amethyst cavern, blocky Minecraft Hatsune Miku with teal twin-tails, Akita Neru with blonde side ponytail and Kagamine Len with short spiky blonde hair raising glowing amethyst crystals, floating lanterns and swirling purple sparkles around them, giant crystal clusters reflecting violet light, joyful wonder, Minecraft shaders"
+    },
+    {
+      "name": "fpv_candlelit_library_len",
+      "prompt": "First-person Minecraft screenshot in a hidden candlelit library at night, blocky hand in the foreground holding a glowing open enchanted book, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Len with short spiky blonde hair reading floating books among tall dark oak shelves, warm candlelight and drifting magic runes, deep shadows, HUD hotbar visible"
+    },
+    {
+      "name": "tp_mushroom_wizard_hut_teto",
+      "prompt": "Third-person twilight shot, blocky Minecraft Hatsune Miku with teal twin-tails and Kasane Teto with vivid red twin-drill hair outside a crooked giant mushroom wizard hut in a dark forest, glowing potion bottles on the windowsill and a bubbling cauldron by the door, giant luminous mushrooms and fireflies, purple-blue dusk with warm magical lights, whimsical mood, Minecraft shaders"
+    },
+    {
+      "name": "sp_fox_pov_rin",
+      "prompt": "Second-person point-of-view shot from a fox's eyes at a moonlit forest spring, looking at blocky Minecraft Hatsune Miku with teal twin-tails holding a softly glowing lantern over the water while Kagamine Rin with short blonde hair sits beside the spring, glowing blue flowers and fireflies, silver moonlight and warm lantern glow, the fox's paws at the bottom edge, enchanted peaceful mood, Minecraft shaders"
+    },
+    {
+      "name": "tp_potion_garden_night_rin",
+      "prompt": "Third-person night shot in a magical potion garden, blocky Minecraft Hatsune Miku with teal twin-tails and Kagamine Rin with short blonde hair tending glowing nether wart, blue orchids and luminous giant flowers under glass lanterns, floating spores and fireflies, pale moonlight mixing with cyan and magenta plant glow, curious delighted smiles, Minecraft shaders"
+    },
+    {
+      "name": "tp_floating_tea_party_teto_len",
+      "prompt": "Third-person whimsical shot, blocky Minecraft Hatsune Miku with teal twin-tails, Kasane Teto with vivid red twin-drill hair and Kagamine Len with short spiky blonde hair having tea on floating wooden chairs around a floating table with an enchanted glowing teapot and cups, above a sea of clouds under a starry night sky, candles and soft magic sparkles, joyful wonder, Minecraft shaders"
+    }
+  ]
+}

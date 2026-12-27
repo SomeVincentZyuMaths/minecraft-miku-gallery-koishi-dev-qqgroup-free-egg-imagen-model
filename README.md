@@ -1,14 +1,15 @@
 # 🌸 Minecraft × 初音未来 · AI 生图画廊
 
-用 AI 图像模型生成的 **Minecraft 风格初音未来（Hatsune Miku）** 主题图集，共 200 张，全部按批次归档，附完整提示词与可复现脚本。
+用 AI 图像模型生成的 **Minecraft 风格初音未来（Hatsune Miku）** 主题图集，共 300 张，全部按批次归档，附完整提示词与可复现脚本。
 
 - 在线画廊（GitHub Pages）：<https://somevincentzyumaths.github.io/minecraft-miku-gallery-koishi-dev-qqgroup-free-egg-imagen-model/>
-- 生成模型：`gpt-image-2.6-sunburst`（New API 兼容网关 `claudeflare.top`）
+- 生成模型：`gpt-image-2.6-sunburst` 等 6 个可用模型（Batch 24–33 轮换使用 `gpt-image-2.6-sunburst` / `gpt-image-2.6-flare` / `gpt-image-2.5-sunburst` / `gpt-image-2.5-flare` / `gpt-image-2` / `web/gpt-image-2`；New API 兼容网关 `claudeflare.top`）
 - 模型来源：20261224 koishi 开发群（koishi dev QQ group）群友发放的免费鸡蛋生图模型（free egg imagen model）
 - 画面风格：方块/体素化的 Minecraft 世界；初音保留标志性的青色双马尾与 `01` 臂章
 - 机位覆盖：第一人称（POV + HUD）、第二人称（以生物 / 同伴 / 顾客等视角看向初音）、第三人称跟随 / 侧拍 / 低角度 / 高空俯视、等距微缩景观
 - 群系覆盖：樱花林、平原、末地、下界、深暗之域、雪针叶林、蘑菇岛、珊瑚礁、恶地、竹林、苍白之园、试炼密室、沼泽、花海、冰刺之地、灵魂沙峡谷、繁茂洞穴、红树林沼泽、风袭丘陵、热带草原、白桦林、黑森林、诡异森林、滴水石洞穴、玄武岩三角洲、绯红森林、紫颂森林、向日葵平原、草甸、原始松木针叶林等，另有要塞、海底神殿、紫水晶洞、末地城、村庄、林地府邸、树屋、温馨小屋、霓虹都市、夜市、街机厅、地铁、面包房、图书馆、玻璃花房、雪地温泉、猫咖、花店、许愿树等建筑与场景
-- 歌姬角色：初音未来（每张主角），以及重音 Teto、亚北音留、镜音铃、镜音连客串出场（Batch 14–23）
+- 歌姬角色：初音未来（每张主角），以及重音 Teto、亚北音留、镜音铃、镜音连客串出场（Batch 14–33）
+- 运动、天空与幻想场景：跑酷场、Spleef 雪场、赛艇湖、建筑赛、射箭场、牧场、果园、巫师塔与魔药工坊、飞艇与浮空岛、末地与下界、雨天室内、沙漠峡谷与西部牧场、周年庆典等
 
 > 所有图片均由 AI 生成，与 Minecraft（Mojang / Microsoft）及初音未来（Crypton Future Media）官方无关。
 
@@ -40,9 +41,19 @@
 │   ├── batch21.json      # Underwater & Underground（10 张）
 │   ├── batch22.json      # Cozy Hideaways & Celebrations（10 张）
 │   ├── batch23.json      # World Tour & Grand Finale（10 张）
+│   ├── batch24.json      # Minecraft Sports Festival（10 张）
+│   ├── batch25.json      # Tranquil Waters（10 张）
+│   ├── batch26.json      # Mountain Expeditions（10 张）
+│   ├── batch27.json      # Harvest & Countryside（10 张）
+│   ├── batch28.json      # Magic & Potions（10 张）
+│   ├── batch29.json      # Sky Kingdoms & Airships（10 张）
+│   ├── batch30.json      # Nether & End Realms（10 张）
+│   ├── batch31.json      # Rainy Indoor Days（10 张）
+│   ├── batch32.json      # Desert, Canyon & Badlands Adventures（10 张）
+│   ├── batch33.json      # Grand Finale: 300 Images Celebration（10 张）
 ├── scripts/
 │   └── gen_minecraft_miku.py   # 正式出图脚本，读取 prompt/*.json
-├── output/                 # 生成结果：batch01..batch23 子目录（PNG）+ manifest.json 元数据
+├── output/                 # 生成结果：batch01..batch33 子目录（PNG）+ manifest.json 元数据
 ├── site/                   # GitHub Pages 画廊前端（index.html / data.json / thumbs）
 ├── .github/workflows/      # GitHub Pages 自动部署 workflow
 ├── temp/                   # 临时探索脚本与日志（已 gitignore）
@@ -73,7 +84,7 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch 3 --only coral_reef_fp
 uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 ```
 
-当前 `output/` 中共 200 张 PNG，`output/manifest.json` 记录每张图的提示词、模型、尺寸与 token 用量。
+当前 `output/` 中共 300 张 PNG，`output/manifest.json` 记录每张图的提示词、模型、尺寸与 token 用量。
 
 ## 🖼️ 画廊
 
@@ -385,6 +396,146 @@ uv run --no-project scripts/gen_minecraft_miku.py --batch all --dry-run
 | <img src="output/batch23/tp_nether_bridge_trio.png" alt="第三人称：下界熔岩桥三人行，初音、音留与铃" width="480"><br><sub><b>第三人称：下界熔岩桥三人行，初音、音留与铃</b><br><code>tp_nether_bridge_trio</code></sub> | <img src="output/batch23/tp_camel_race_neru_len.png" alt="第三人称：恶地骆驼竞速，初音、音留与连" width="480"><br><sub><b>第三人称：恶地骆驼竞速，初音、音留与连</b><br><code>tp_camel_race_neru_len</code></sub> |
 | <img src="output/batch23/fpv_rowboat_twilight_teto_neru.png" alt="第一人称：暮色湖面划船，初音、Teto与音留" width="480"><br><sub><b>第一人称：暮色湖面划船，初音、Teto与音留</b><br><code>fpv_rowboat_twilight_teto_neru</code></sub> | <img src="output/batch23/tp_mushroom_rain_neru.png" alt="第三人称：蘑菇岛雨中避雨，初音与音留" width="480"><br><sub><b>第三人称：蘑菇岛雨中避雨，初音与音留</b><br><code>tp_mushroom_rain_neru</code></sub> |
 | <img src="output/batch23/tp_lagoon_jump_teto_len.png" alt="第三人称：雨林泻湖跳水，初音、Teto与连" width="480"><br><sub><b>第三人称：雨林泻湖跳水，初音、Teto与连</b><br><code>tp_lagoon_jump_teto_len</code></sub> | <img src="output/batch23/tp_meteor_lake_all.png" alt="第三人称：流星湖畔全员收官" width="480"><br><sub><b>第三人称：流星湖畔全员收官</b><br><code>tp_meteor_lake_all</code></sub> |
+
+### 🏅 Batch 24 · Minecraft Sports Festival（10 张）
+
+运动节主题：跑酷、雪地 Spleef、划船、建筑赛、射箭、钓鱼、夺旗、矿车、泥地障碍与颁奖，全员活力开场。
+
+提示词：[`prompt/batch24.json`](prompt/batch24.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch24/tp_parkour_course_teto_rin.png" alt="第三人称：跑酷赛道飞跃，初音、Teto与铃" width="480"><br><sub><b>第三人称：跑酷赛道飞跃，初音、Teto与铃</b><br><code>tp_parkour_course_teto_rin</code></sub> | <img src="output/batch24/fpv_spleef_arena_len.png" alt="第一人称：雪地 Spleef 竞技场，初音与连" width="480"><br><sub><b>第一人称：雪地 Spleef 竞技场，初音与连</b><br><code>fpv_spleef_arena_len</code></sub> |
+| <img src="output/batch24/sp_boat_race_referee_rin.png" alt="第二人称：赛艇终点裁判视角，初音与铃" width="480"><br><sub><b>第二人称：赛艇终点裁判视角，初音与铃</b><br><code>sp_boat_race_referee_rin</code></sub> | <img src="output/batch24/tp_build_battle_teto_len.png" alt="第三人称：建筑大赛方块对决，初音、Teto与连" width="480"><br><sub><b>第三人称：建筑大赛方块对决，初音、Teto与连</b><br><code>tp_build_battle_teto_len</code></sub> |
+| <img src="output/batch24/tp_archery_contest_neru.png" alt="第三人称：村庄射箭比赛，初音与音留" width="480"><br><sub><b>第三人称：村庄射箭比赛，初音与音留</b><br><code>tp_archery_contest_neru</code></sub> | <img src="output/batch24/fpv_fishing_derby_teto.png" alt="第一人称：湖畔钓鱼大赛，初音与Teto" width="480"><br><sub><b>第一人称：湖畔钓鱼大赛，初音与Teto</b><br><code>fpv_fishing_derby_teto</code></sub> |
+| <img src="output/batch24/tp_capture_flag_teto_neru_len.png" alt="第三人称：草地夺旗赛冲刺，初音、Teto、音留与连" width="480"><br><sub><b>第三人称：草地夺旗赛冲刺，初音、Teto、音留与连</b><br><code>tp_capture_flag_teto_neru_len</code></sub> | <img src="output/batch24/tp_minecart_race_len_neru.png" alt="第三人称：矿车竞速，初音、连与音留" width="480"><br><sub><b>第三人称：矿车竞速，初音、连与音留</b><br><code>tp_minecart_race_len_neru</code></sub> |
+| <img src="output/batch24/tp_mud_run_teto_rin.png" alt="第三人称：雨中泥地障碍赛，初音、Teto与铃" width="480"><br><sub><b>第三人称：雨中泥地障碍赛，初音、Teto与铃</b><br><code>tp_mud_run_teto_rin</code></sub> | <img src="output/batch24/tp_medal_ceremony_all.png" alt="第三人称：运动节颁奖台全员庆祝" width="480"><br><sub><b>第三人称：运动节颁奖台全员庆祝</b><br><code>tp_medal_ceremony_all</code></sub> |
+
+### 🛶 Batch 25 · Tranquil Waters（10 张）
+
+静水慢游：晨雾划船、金色独木舟、青蛙视角、河岸野餐、雨桥、激流、瀑布彩虹、海龟视角、冰河滑冰、码头鱼市。
+
+提示词：[`prompt/batch25.json`](prompt/batch25.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch25/tp_rowing_dawn_teto.png" alt="第三人称：晨雾湖面划船，初音与Teto" width="480"><br><sub><b>第三人称：晨雾湖面划船，初音与Teto</b><br><code>tp_rowing_dawn_teto</code></sub> | <img src="output/batch25/fpv_canoe_golden_len.png" alt="第一人称：金色河面独木舟，初音与连" width="480"><br><sub><b>第一人称：金色河面独木舟，初音与连</b><br><code>fpv_canoe_golden_len</code></sub> |
+| <img src="output/batch25/sp_frog_pov_rin.png" alt="第二人称：青蛙视角看码头上的初音与铃" width="480"><br><sub><b>第二人称：青蛙视角看码头上的初音与铃</b><br><code>sp_frog_pov_rin</code></sub> | <img src="output/batch25/tp_riverbank_picnic_neru.png" alt="第三人称：河边树荫野餐，初音与音留" width="480"><br><sub><b>第三人称：河边树荫野餐，初音与音留</b><br><code>tp_riverbank_picnic_neru</code></sub> |
+| <img src="output/batch25/tp_rainy_bridge_rin.png" alt="第三人称：雨夜廊桥提灯，初音与铃" width="480"><br><sub><b>第三人称：雨夜廊桥提灯，初音与铃</b><br><code>tp_rainy_bridge_rin</code></sub> | <img src="output/batch25/fpv_paddle_rapids_teto.png" alt="第一人称：激流皮划艇，初音与Teto" width="480"><br><sub><b>第一人称：激流皮划艇，初音与Teto</b><br><code>fpv_paddle_rapids_teto</code></sub> |
+| <img src="output/batch25/tp_waterfall_boat_rainbow_len.png" alt="第三人称：瀑布彩虹下木船，初音与连" width="480"><br><sub><b>第三人称：瀑布彩虹下木船，初音与连</b><br><code>tp_waterfall_boat_rainbow_len</code></sub> | <img src="output/batch25/sp_turtle_pov_neru.png" alt="第二人称：海龟视角看夕阳浅滩的初音与音留" width="480"><br><sub><b>第二人称：海龟视角看夕阳浅滩的初音与音留</b><br><code>sp_turtle_pov_neru</code></sub> |
+| <img src="output/batch25/tp_frozen_river_skate_teto_len.png" alt="第三人称：暮色冰河滑冰，初音、Teto与连" width="480"><br><sub><b>第三人称：暮色冰河滑冰，初音、Teto与连</b><br><code>tp_frozen_river_skate_teto_len</code></sub> | <img src="output/batch25/tp_pier_fish_market_rin_len.png" alt="第三人称：晨光码头鱼市，初音与镜音双子" width="480"><br><sub><b>第三人称：晨光码头鱼市，初音与镜音双子</b><br><code>tp_pier_fish_market_rin_len</code></sub> |
+
+### 🏔️ Batch 26 · Mountain Expeditions（10 张）
+
+高山远征：云上花甸、悬崖攀岩、羊驼与狼的视角、晚霞篝火、山脊日出、雪峰插旗、冰瀑攀冰、星夜营地、高山湖、暮色下山。
+
+提示词：[`prompt/batch26.json`](prompt/batch26.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch26/tp_alpine_meadow_dawn_rin.png" alt="第三人称：云海之上高山花甸，初音与铃" width="480"><br><sub><b>第三人称：云海之上高山花甸，初音与铃</b><br><code>tp_alpine_meadow_dawn_rin</code></sub> | <img src="output/batch26/fpv_rope_bridge_climb_teto.png" alt="第一人称：悬崖攀岩，初音与Teto" width="480"><br><sub><b>第一人称：悬崖攀岩，初音与Teto</b><br><code>fpv_rope_bridge_climb_teto</code></sub> |
+| <img src="output/batch26/sp_llama_pov_neru.png" alt="第二人称：羊驼视角看蓝调营地，初音与音留" width="480"><br><sub><b>第二人称：羊驼视角看蓝调营地，初音与音留</b><br><code>sp_llama_pov_neru</code></sub> | <img src="output/batch26/tp_alpenglow_campfire_neru.png" alt="第三人称：雪峰晚霞篝火，初音与音留" width="480"><br><sub><b>第三人称：雪峰晚霞篝火，初音与音留</b><br><code>tp_alpenglow_campfire_neru</code></sub> |
+| <img src="output/batch26/tp_cloud_ridge_teto_len.png" alt="第三人称：云海山脊迎日出，初音、Teto与连" width="480"><br><sub><b>第三人称：云海山脊迎日出，初音、Teto与连</b><br><code>tp_cloud_ridge_teto_len</code></sub> | <img src="output/batch26/fpv_summit_flag_teto.png" alt="第一人称：雪峰登顶插旗，初音与Teto" width="480"><br><sub><b>第一人称：雪峰登顶插旗，初音与Teto</b><br><code>fpv_summit_flag_teto</code></sub> |
+| <img src="output/batch26/tp_ice_climb_twilight_rin.png" alt="第三人称：暮色冰瀑攀冰，初音与铃" width="480"><br><sub><b>第三人称：暮色冰瀑攀冰，初音与铃</b><br><code>tp_ice_climb_twilight_rin</code></sub> | <img src="output/batch26/sp_wolf_pov_neru.png" alt="第二人称：狼视角看星空营地，初音与音留" width="480"><br><sub><b>第二人称：狼视角看星空营地，初音与音留</b><br><code>sp_wolf_pov_neru</code></sub> |
+| <img src="output/batch26/tp_mountain_lake_noon_rin_len.png" alt="第三人称：正午高山湖泊打水漂，初音与镜音双子" width="480"><br><sub><b>第三人称：正午高山湖泊打水漂，初音与镜音双子</b><br><code>tp_mountain_lake_noon_rin_len</code></sub> | <img src="output/batch26/tp_descent_twilight_teto_neru.png" alt="第三人称：暮色下山石阶提灯，初音、Teto与音留" width="480"><br><sub><b>第三人称：暮色下山石阶提灯，初音、Teto与音留</b><br><code>tp_descent_twilight_teto_neru</code></sub> |
+
+### 🚜 Batch 27 · Harvest & Countryside（10 张）
+
+丰收乡野：牧场、捡蛋、奶牛视角、果园、花冠、菜园浇水、干草车、兔子视角、山丘野餐、丰收月篝火。
+
+提示词：[`prompt/batch27.json`](prompt/batch27.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch27/tp_animal_ranch_morning_teto.png" alt="第三人称：清晨牧场喂鸡羊，初音与Teto" width="480"><br><sub><b>第三人称：清晨牧场喂鸡羊，初音与Teto</b><br><code>tp_animal_ranch_morning_teto</code></sub> | <img src="output/batch27/fpv_farm_egg_collect_rin.png" alt="第一人称：农场捡鸡蛋，初音与铃" width="480"><br><sub><b>第一人称：农场捡鸡蛋，初音与铃</b><br><code>fpv_farm_egg_collect_rin</code></sub> |
+| <img src="output/batch27/sp_cow_pov_teto.png" alt="第二人称：奶牛视角看初音与Teto喂麦" width="480"><br><sub><b>第二人称：奶牛视角看初音与Teto喂麦</b><br><code>sp_cow_pov_teto</code></sub> | <img src="output/batch27/tp_orchard_harvest_afternoon_neru.png" alt="第三人称：秋日果园摘苹果，初音与音留" width="480"><br><sub><b>第三人称：秋日果园摘苹果，初音与音留</b><br><code>tp_orchard_harvest_afternoon_neru</code></sub> |
+| <img src="output/batch27/tp_flower_crowns_porch_rin_len.png" alt="第三人称：乡间门廊编花冠，初音与镜音双子" width="480"><br><sub><b>第三人称：乡间门廊编花冠，初音与镜音双子</b><br><code>tp_flower_crowns_porch_rin_len</code></sub> | <img src="output/batch27/fpv_veg_garden_watering_neru.png" alt="第一人称：晨雾菜园浇水，初音与音留" width="480"><br><sub><b>第一人称：晨雾菜园浇水，初音与音留</b><br><code>fpv_veg_garden_watering_neru</code></sub> |
+| <img src="output/batch27/tp_hayride_dusk_all.png" alt="第三人称：暮色干草车全员出游" width="480"><br><sub><b>第三人称：暮色干草车全员出游</b><br><code>tp_hayride_dusk_all</code></sub> | <img src="output/batch27/sp_rabbit_pov_rin.png" alt="第二人称：兔子视角看菜园里的初音与铃" width="480"><br><sub><b>第二人称：兔子视角看菜园里的初音与铃</b><br><code>sp_rabbit_pov_rin</code></sub> |
+| <img src="output/batch27/tp_picnic_hill_golden_teto_len.png" alt="第三人称：金色山丘野餐，初音、Teto与连" width="480"><br><sub><b>第三人称：金色山丘野餐，初音、Teto与连</b><br><code>tp_picnic_hill_golden_teto_len</code></sub> | <img src="output/batch27/tp_harvest_moon_bonfire_neru.png" alt="第三人称：丰收月夜篝火，初音与音留" width="480"><br><sub><b>第三人称：丰收月夜篝火，初音与音留</b><br><code>tp_harvest_moon_bonfire_neru</code></sub> |
+
+### 🔮 Batch 28 · Magic & Potions（10 张）
+
+魔法与药水：附魔塔、魔药坩埚、黑猫视角、彩色传送门、紫水晶施法、烛光图书馆、蘑菇巫师屋、狐狸视角、夜光药草园、漂浮茶会。
+
+提示词：[`prompt/batch28.json`](prompt/batch28.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch28/tp_enchanting_tower_night_teto.png" alt="第三人称：星夜附魔塔，初音与Teto" width="480"><br><sub><b>第三人称：星夜附魔塔，初音与Teto</b><br><code>tp_enchanting_tower_night_teto</code></sub> | <img src="output/batch28/fpv_cauldron_brew_rin.png" alt="第一人称：熬制紫色药水，初音与铃" width="480"><br><sub><b>第一人称：熬制紫色药水，初音与铃</b><br><code>fpv_cauldron_brew_rin</code></sub> |
+| <img src="output/batch28/sp_cat_familiar_pov_neru.png" alt="第二人称：黑猫视角看药水工坊的初音与音留" width="480"><br><sub><b>第二人称：黑猫视角看药水工坊的初音与音留</b><br><code>sp_cat_familiar_pov_neru</code></sub> | <img src="output/batch28/tp_portal_hall_teto_rin.png" alt="第三人称：彩色传送门大厅，初音、Teto与铃" width="480"><br><sub><b>第三人称：彩色传送门大厅，初音、Teto与铃</b><br><code>tp_portal_hall_teto_rin</code></sub> |
+| <img src="output/batch28/tp_amethyst_spell_neru_len.png" alt="第三人称：紫水晶洞施法，初音、音留与连" width="480"><br><sub><b>第三人称：紫水晶洞施法，初音、音留与连</b><br><code>tp_amethyst_spell_neru_len</code></sub> | <img src="output/batch28/fpv_candlelit_library_len.png" alt="第一人称：烛光秘藏图书馆，初音与连" width="480"><br><sub><b>第一人称：烛光秘藏图书馆，初音与连</b><br><code>fpv_candlelit_library_len</code></sub> |
+| <img src="output/batch28/tp_mushroom_wizard_hut_teto.png" alt="第三人称：暮色蘑菇巫师小屋，初音与Teto" width="480"><br><sub><b>第三人称：暮色蘑菇巫师小屋，初音与Teto</b><br><code>tp_mushroom_wizard_hut_teto</code></sub> | <img src="output/batch28/sp_fox_pov_rin.png" alt="第二人称：狐狸视角看月夜泉边的初音与铃" width="480"><br><sub><b>第二人称：狐狸视角看月夜泉边的初音与铃</b><br><code>sp_fox_pov_rin</code></sub> |
+| <img src="output/batch28/tp_potion_garden_night_rin.png" alt="第三人称：夜光药草园，初音与铃" width="480"><br><sub><b>第三人称：夜光药草园，初音与铃</b><br><code>tp_potion_garden_night_rin</code></sub> | <img src="output/batch28/tp_floating_tea_party_teto_len.png" alt="第三人称：云海漂浮茶会，初音、Teto与连" width="480"><br><sub><b>第三人称：云海漂浮茶会，初音、Teto与连</b><br><code>tp_floating_tea_party_teto_len</code></sub> |
+
+### 🎈 Batch 29 · Sky Kingdoms & Airships（10 张）
+
+天空王国：云海飞艇全员、飞艇舵轮、幻翼视角、浮空城堡、雷暴航行、鞘翅穿云、云端垂钓、恶魂视角、天桥、热气球竞速。
+
+提示词：[`prompt/batch29.json`](prompt/batch29.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch29/tp_airship_crew_all.png" alt="第三人称：云海飞艇全员合影" width="480"><br><sub><b>第三人称：云海飞艇全员合影</b><br><code>tp_airship_crew_all</code></sub> | <img src="output/batch29/fpv_airship_wheel_teto.png" alt="第一人称：飞艇舵轮远眺浮空岛，初音与Teto" width="480"><br><sub><b>第一人称：飞艇舵轮远眺浮空岛，初音与Teto</b><br><code>fpv_airship_wheel_teto</code></sub> |
+| <img src="output/batch29/sp_phantom_pov_rin.png" alt="第二人称：幻翼视角看暮色飞艇，初音与铃" width="480"><br><sub><b>第二人称：幻翼视角看暮色飞艇，初音与铃</b><br><code>sp_phantom_pov_rin</code></sub> | <img src="output/batch29/tp_sky_castle_sunset_neru.png" alt="第三人称：夕阳浮空城堡阳台，初音与音留" width="480"><br><sub><b>第三人称：夕阳浮空城堡阳台，初音与音留</b><br><code>tp_sky_castle_sunset_neru</code></sub> |
+| <img src="output/batch29/tp_skyship_storm_len.png" alt="第三人称：雷暴夜飞艇航行，初音与连" width="480"><br><sub><b>第三人称：雷暴夜飞艇航行，初音与连</b><br><code>tp_skyship_storm_len</code></sub> | <img src="output/batch29/fpv_cloud_swim_rin.png" alt="第一人称：鞘翅穿云飞行，初音与铃" width="480"><br><sub><b>第一人称：鞘翅穿云飞行，初音与铃</b><br><code>fpv_cloud_swim_rin</code></sub> |
+| <img src="output/batch29/tp_sky_fishing_dawn_teto.png" alt="第三人称：晨空浮岛云端垂钓，初音与Teto" width="480"><br><sub><b>第三人称：晨空浮岛云端垂钓，初音与Teto</b><br><code>tp_sky_fishing_dawn_teto</code></sub> | <img src="output/batch29/sp_ghast_pov_neru.png" alt="第二人称：恶魂视角看星夜浮空平台，初音与音留" width="480"><br><sub><b>第二人称：恶魂视角看星夜浮空平台，初音与音留</b><br><code>sp_ghast_pov_neru</code></sub> |
+| <img src="output/batch29/tp_sky_bridge_sunset_teto_len.png" alt="第三人称：暮色浮岛天桥，初音、Teto与连" width="480"><br><sub><b>第三人称：暮色浮岛天桥，初音、Teto与连</b><br><code>tp_sky_bridge_sunset_teto_len</code></sub> | <img src="output/batch29/tp_balloon_race_dawn_len.png" alt="第三人称：晨光热气球竞速，初音与连" width="480"><br><sub><b>第三人称：晨光热气球竞速，初音与连</b><br><code>tp_balloon_race_dawn_len</code></sub> |
+
+### 🌋 Batch 30 · Nether & End Realms（10 张）
+
+下界与末地：绯红森林茶会、灵魂沙峡谷、炽足兽视角、堡垒寻宝、末地紫颂野餐、末地船、熔岩瀑布、末影人视角、末地折跃门、下界大厅全员。
+
+提示词：[`prompt/batch30.json`](prompt/batch30.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch30/tp_crimson_tea_teto.png" alt="第三人称：绯红森林茶会，初音与Teto" width="480"><br><sub><b>第三人称：绯红森林茶会，初音与Teto</b><br><code>tp_crimson_tea_teto</code></sub> | <img src="output/batch30/fpv_soul_valley_neru.png" alt="第一人称：蓝调灵魂沙峡谷提灯，初音与音留" width="480"><br><sub><b>第一人称：蓝调灵魂沙峡谷提灯，初音与音留</b><br><code>fpv_soul_valley_neru</code></sub> |
+| <img src="output/batch30/sp_strider_pov_len.png" alt="第二人称：炽足兽视角看初音与连喂菌" width="480"><br><sub><b>第二人称：炽足兽视角看初音与连喂菌</b><br><code>sp_strider_pov_len</code></sub> | <img src="output/batch30/tp_bastion_treasure_neru_len.png" alt="第三人称：堡垒遗迹寻宝，初音、音留与连" width="480"><br><sub><b>第三人称：堡垒遗迹寻宝，初音、音留与连</b><br><code>tp_bastion_treasure_neru_len</code></sub> |
+| <img src="output/batch30/tp_end_chorus_picnic_teto_rin.png" alt="第三人称：末地紫颂林野餐，初音、Teto与铃" width="480"><br><sub><b>第三人称：末地紫颂林野餐，初音、Teto与铃</b><br><code>tp_end_chorus_picnic_teto_rin</code></sub> | <img src="output/batch30/fpv_end_ship_len.png" alt="第一人称：末地船甲板手持鞘翅，初音与连" width="480"><br><sub><b>第一人称：末地船甲板手持鞘翅，初音与连</b><br><code>fpv_end_ship_len</code></sub> |
+| <img src="output/batch30/tp_lava_falls_teto.png" alt="第三人称：下界熔岩瀑布，初音与Teto" width="480"><br><sub><b>第三人称：下界熔岩瀑布，初音与Teto</b><br><code>tp_lava_falls_teto</code></sub> | <img src="output/batch30/sp_enderman_pov_neru.png" alt="第二人称：末影人视角看初音与音留递草方块" width="480"><br><sub><b>第二人称：末影人视角看初音与音留递草方块</b><br><code>sp_enderman_pov_neru</code></sub> |
+| <img src="output/batch30/tp_end_gateway_trio.png" alt="第三人称：末地折跃门三人组，初音、Teto与铃" width="480"><br><sub><b>第三人称：末地折跃门三人组，初音、Teto与铃</b><br><code>tp_end_gateway_trio</code></sub> | <img src="output/batch30/tp_nether_hub_all.png" alt="第三人称：下界大厅传送门全员" width="480"><br><sub><b>第三人称：下界大厅传送门全员</b><br><code>tp_nether_hub_all</code></sub> |
+
+### ☔ Batch 31 · Rainy Indoor Days（10 张）
+
+雨天室内：窗边编织、拼地图、猫咪视角、琴房、茶室、阅读角、阁楼画室全员、狗狗视角、玻璃花房瑜伽、桌游夜。
+
+提示词：[`prompt/batch31.json`](prompt/batch31.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch31/tp_wool_crafts_sofa_rin_neru.png" alt="第三人称：雨天窗边织毛线，初音、铃与音留" width="480"><br><sub><b>第三人称：雨天窗边织毛线，初音、铃与音留</b><br><code>tp_wool_crafts_sofa_rin_neru</code></sub> | <img src="output/batch31/fpv_map_puzzle_teto.png" alt="第一人称：雨夜拼地图，初音与Teto" width="480"><br><sub><b>第一人称：雨夜拼地图，初音与Teto</b><br><code>fpv_map_puzzle_teto</code></sub> |
+| <img src="output/batch31/sp_window_seat_cat_pov_neru.png" alt="第二人称：猫视角看窗边共读的初音与音留" width="480"><br><sub><b>第二人称：猫视角看窗边共读的初音与音留</b><br><code>sp_window_seat_cat_pov_neru</code></sub> | <img src="output/batch31/tp_piano_room_len.png" alt="第三人称：雨天琴房弹唱，初音与连" width="480"><br><sub><b>第三人称：雨天琴房弹唱，初音与连</b><br><code>tp_piano_room_len</code></sub> |
+| <img src="output/batch31/tp_tea_room_teto_rin.png" alt="第三人称：雨天茶室品茶，初音、Teto与铃" width="480"><br><sub><b>第三人称：雨天茶室品茶，初音、Teto与铃</b><br><code>tp_tea_room_teto_rin</code></sub> | <img src="output/batch31/fpv_reading_nook_neru.png" alt="第一人称：雨夜阅读角，初音与音留" width="480"><br><sub><b>第一人称：雨夜阅读角，初音与音留</b><br><code>fpv_reading_nook_neru</code></sub> |
+| <img src="output/batch31/tp_attic_art_club_all.png" alt="第三人称：雨天阁楼画室全员创作" width="480"><br><sub><b>第三人称：雨天阁楼画室全员创作</b><br><code>tp_attic_art_club_all</code></sub> | <img src="output/batch31/sp_dog_pov_teto.png" alt="第二人称：狗狗视角看桌边喝茶的初音与Teto" width="480"><br><sub><b>第二人称：狗狗视角看桌边喝茶的初音与Teto</b><br><code>sp_dog_pov_teto</code></sub> |
+| <img src="output/batch31/tp_greenhouse_yoga_rin.png" alt="第三人称：雨中玻璃花房瑜伽，初音与铃" width="480"><br><sub><b>第三人称：雨中玻璃花房瑜伽，初音与铃</b><br><code>tp_greenhouse_yoga_rin</code></sub> | <img src="output/batch31/tp_board_game_night_len_neru.png" alt="第三人称：雨夜桌游，初音、连与音留" width="480"><br><sub><b>第三人称：雨夜桌游，初音、连与音留</b><br><code>tp_board_game_night_len_neru</code></sub> |
+
+### 🏜️ Batch 32 · Desert, Canyon & Badlands Adventures（10 张）
+
+沙漠峡谷与恶地：骆驼商队、水井、犰狳视角、峡谷吊桥、绿洲夜市、观景台、西部牧场、化石挖掘、绿洲星夜、台地日出全员。
+
+提示词：[`prompt/batch32.json`](prompt/batch32.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch32/tp_desert_caravan_dawn_teto.png" alt="第三人称：晨光沙漠骆驼商队，初音与Teto" width="480"><br><sub><b>第三人称：晨光沙漠骆驼商队，初音与Teto</b><br><code>tp_desert_caravan_dawn_teto</code></sub> | <img src="output/batch32/fpv_desert_well_rin.png" alt="第一人称：正午沙漠水井探看，初音与铃" width="480"><br><sub><b>第一人称：正午沙漠水井探看，初音与铃</b><br><code>fpv_desert_well_rin</code></sub> |
+| <img src="output/batch32/sp_armadillo_pov_neru.png" alt="第二人称：犰狳视角看暮色沙地的初音与音留" width="480"><br><sub><b>第二人称：犰狳视角看暮色沙地的初音与音留</b><br><code>sp_armadillo_pov_neru</code></sub> | <img src="output/batch32/tp_canyon_bridge_sunset_teto_len.png" alt="第三人称：日落红岩峡谷吊桥，初音、Teto与连" width="480"><br><sub><b>第三人称：日落红岩峡谷吊桥，初音、Teto与连</b><br><code>tp_canyon_bridge_sunset_teto_len</code></sub> |
+| <img src="output/batch32/tp_oasis_market_dusk_rin_len.png" alt="第三人称：暮色绿洲夜市，初音与镜音双子" width="480"><br><sub><b>第三人称：暮色绿洲夜市，初音与镜音双子</b><br><code>tp_oasis_market_dusk_rin_len</code></sub> | <img src="output/batch32/fpv_canyon_lookout_neru.png" alt="第一人称：日出峡谷观景台望远，初音与音留" width="480"><br><sub><b>第一人称：日出峡谷观景台望远，初音与音留</b><br><code>fpv_canyon_lookout_neru</code></sub> |
+| <img src="output/batch32/tp_badlands_ranch_teto_rin.png" alt="第三人称：恶地西部牧场，初音、Teto与铃" width="480"><br><sub><b>第三人称：恶地西部牧场，初音、Teto与铃</b><br><code>tp_badlands_ranch_teto_rin</code></sub> | <img src="output/batch32/tp_fossil_excavation_rin.png" alt="第三人称：沙漠化石挖掘，初音与铃" width="480"><br><sub><b>第三人称：沙漠化石挖掘，初音与铃</b><br><code>tp_fossil_excavation_rin</code></sub> |
+| <img src="output/batch32/tp_oasis_stars_teto_neru.png" alt="第三人称：绿洲星夜篝火，初音、Teto与音留" width="480"><br><sub><b>第三人称：绿洲星夜篝火，初音、Teto与音留</b><br><code>tp_oasis_stars_teto_neru</code></sub> | <img src="output/batch32/tp_mesa_sunrise_all.png" alt="第三人称：恶地台地日出全员" width="480"><br><sub><b>第三人称：恶地台地日出全员</b><br><code>tp_mesa_sunrise_all</code></sub> |
+
+### 🎉 Batch 33 · Grand Finale: 300 Images Celebration（10 张）
+
+300 张纪念终章：全员 300 合照、蛋糕、相机视角、提灯游行、天台举杯、海滩篝火、果园灯舞、日落列车、绵羊视角、晨光漫天孔明灯。
+
+提示词：[`prompt/batch33.json`](prompt/batch33.json)
+
+| | |
+| :---: | :---: |
+| <img src="output/batch33/tp_300_group_photo_all.png" alt="第三人称：300 张纪念全员大合照" width="480"><br><sub><b>第三人称：300 张纪念全员大合照</b><br><code>tp_300_group_photo_all</code></sub> | <img src="output/batch33/fpv_celebration_cake_all.png" alt="第一人称：庆典蛋糕桌前全员端蛋糕" width="480"><br><sub><b>第一人称：庆典蛋糕桌前全员端蛋糕</b><br><code>fpv_celebration_cake_all</code></sub> |
+| <img src="output/batch33/sp_camera_timer_pov_all.png" alt="第二人称：定时相机视角全员合影" width="480"><br><sub><b>第二人称：定时相机视角全员合影</b><br><code>sp_camera_timer_pov_all</code></sub> | <img src="output/batch33/tp_lantern_parade_all.png" alt="第三人称：星夜提灯游行全员" width="480"><br><sub><b>第三人称：星夜提灯游行全员</b><br><code>tp_lantern_parade_all</code></sub> |
+| <img src="output/batch33/tp_rooftop_toast_teto_neru.png" alt="第三人称：日落天台举杯，初音、Teto与音留" width="480"><br><sub><b>第三人称：日落天台举杯，初音、Teto与音留</b><br><code>tp_rooftop_toast_teto_neru</code></sub> | <img src="output/batch33/fpv_beach_bonfire_toast_rin_len.png" alt="第一人称：星夜海滩篝火举杯，初音、铃与连" width="480"><br><sub><b>第一人称：星夜海滩篝火举杯，初音、铃与连</b><br><code>fpv_beach_bonfire_toast_rin_len</code></sub> |
+| <img src="output/batch33/tp_orchard_fairy_lights_rin_len.png" alt="第三人称：灯串果园夜舞，初音与镜音双子" width="480"><br><sub><b>第三人称：灯串果园夜舞，初音与镜音双子</b><br><code>tp_orchard_fairy_lights_rin_len</code></sub> | <img src="output/batch33/tp_train_window_sunset_len_neru.png" alt="第三人称：日落列车车窗边，初音、连与音留" width="480"><br><sub><b>第三人称：日落列车车窗边，初音、连与音留</b><br><code>tp_train_window_sunset_len_neru</code></sub> |
+| <img src="output/batch33/sp_sheep_pov_teto.png" alt="第二人称：绵羊视角看初音与Teto" width="480"><br><sub><b>第二人称：绵羊视角看初音与Teto</b><br><code>sp_sheep_pov_teto</code></sub> | <img src="output/batch33/tp_anniversary_lanterns_all.png" alt="第三人称：晨曦漫天孔明灯全员收官" width="480"><br><sub><b>第三人称：晨曦漫天孔明灯全员收官</b><br><code>tp_anniversary_lanterns_all</code></sub> |
 
 ## 📜 说明与免责声明
 
